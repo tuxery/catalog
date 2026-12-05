@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { parseDeb822, parseDebtags } from "./deb822";
+import { parseDeb822, parseDeb822Stanzas, parseDebtags } from "./deb822";
 
 const FIXTURE = `Package: 0ad
 Version: 0.27.0-2+b1
@@ -39,13 +39,21 @@ describe("parseDeb822", () => {
   });
 });
 
+describe("parseDeb822Stanzas", () => {
+  it("keeps each field's whole value, continuation lines included", () => {
+    const [stanza] = parseDeb822Stanzas(FIXTURE);
+    expect(stanza?.fields.Depends).toBe("0ad-data (>= 0.27.0), libc6 (>= 2.39),");
+    expect(stanza?.values.Depends).toBe(
+      "0ad-data (>= 0.27.0), libc6 (>= 2.39),\nlibstdc++6 (>= 14)",
+    );
+  });
+});
+
 describe("parseDebtags", () => {
   it("reconstructs a Tag field that wraps across a continuation line", () => {
-    const raw = `Package: 0ad
-Tag: game::strategy, interface::graphical, interface::x11, role::program,
- uitoolkit::sdl, uitoolkit::wxwidgets, use::gameplaying`;
+    const [stanza] = parseDeb822Stanzas(FIXTURE);
 
-    expect(parseDebtags(raw)).toEqual([
+    expect(parseDebtags(stanza?.values.Tag)).toEqual([
       "game::strategy",
       "interface::graphical",
       "interface::x11",
@@ -57,11 +65,13 @@ Tag: game::strategy, interface::graphical, interface::x11, role::program,
   });
 
   it("handles a Tag field that fits on a single line", () => {
-    const raw = "Package: bare\nTag: implemented-in::c, role::program";
-    expect(parseDebtags(raw)).toEqual(["implemented-in::c", "role::program"]);
+    expect(parseDebtags("implemented-in::c, role::program")).toEqual([
+      "implemented-in::c",
+      "role::program",
+    ]);
   });
 
   it("returns an empty array when there's no Tag field", () => {
-    expect(parseDebtags("Package: bare\nVersion: 1")).toEqual([]);
+    expect(parseDebtags(undefined)).toEqual([]);
   });
 });

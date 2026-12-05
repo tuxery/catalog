@@ -1,86 +1,72 @@
+import { parseDeb822 as parseDeb822Document } from "helpers4/package";
 import type { FormalSignals } from "../types";
 import { positiveInt } from "./epoch";
 import { compactFormal, debRelationNames, relationName } from "./formal";
 
-/**
- * One deb822 stanza, both parsed and raw. `fields` drops continuation
- * lines the same way `parseDeb822` always has (see its doc comment); `raw`
- * keeps the stanza's original text so a caller can still recover a
- * multi-line field's full value when it needs to — see `parseDebtags`.
- */
+/** One deb822 stanza, its fields keyed by their own spelling (`Package`, `Installed-Size`). */
 export interface Deb822Stanza {
+  /**
+   * Each field's first line only: for `Description`, exactly the short
+   * summary a store wants. What every connector reads.
+   */
   fields: Record<string, string>;
-  raw: string;
+  /**
+   * Each field's whole value, continuation lines joined with `\n`, for
+   * the rare field that wraps and is read whole (Debian's `Tag:`, see
+   * `parseDebtags`).
+   */
+  values: Record<string, string>;
 }
 
 /**
- * Parses deb822-format stanzas — used by Debian's `Packages` files and by
- * derivatives like Ubuntu that publish the exact same format — keeping
- * each stanza's raw text alongside its parsed field map. Continuation
- * lines (long descriptions, multi-line `Depends`/`Tag` fields) are
- * skipped entirely from `fields`; only the first line of each field ends
- * up there, which for `Description` is exactly the short summary a store
- * would want anyway. `raw` is for the rare caller that needs more than
- * that first line (e.g. Debian's `Tag:` field, which commonly wraps).
+ * Parses a deb822 document (Debian's `Packages` files, and the
+ * derivatives like Ubuntu that publish the exact same format) with
+ * helpers4's parser: Debian Policy §5.1, comments and `\r\n` included, a
+ * repeated field's last occurrence wins. Stanzas with no field are dropped.
  */
 export function parseDeb822Stanzas(text: string): Deb822Stanza[] {
   const stanzas: Deb822Stanza[] = [];
 
-  for (const block of text.split(/\r?\n\r?\n+/)) {
+  for (const { entries } of parseDeb822Document(text)) {
+    if (entries.length === 0) continue;
     const fields: Record<string, string> = {};
-
-    for (const line of block.split(/\r?\n/)) {
-      if (line === "" || /^[ \t]/.test(line)) continue;
-      const separatorIndex = line.indexOf(":");
-      if (separatorIndex === -1) continue;
-      fields[line.slice(0, separatorIndex)] = line.slice(separatorIndex + 1).trim();
+    const values: Record<string, string> = {};
+    for (const { name, value } of entries) {
+      values[name] = value;
+      fields[name] = value.split("\n", 1)[0] ?? "";
     }
-
-    if (Object.keys(fields).length > 0) stanzas.push({ fields, raw: block });
+    stanzas.push({ fields, values });
   }
 
   return stanzas;
 }
 
 /**
- * Parses deb822-format stanzas into plain field maps — see
- * `parseDeb822Stanzas` for the full stanza shape (fields + raw text) this
- * is a thin projection of, kept around since it's still what most callers
- * (every one that doesn't need a multi-line field) actually want.
+ * Parses a deb822 document into plain field maps, each field's first line
+ * only (see `parseDeb822Stanzas`). What most connectors want.
  */
 export function parseDeb822(text: string): Record<string, string>[] {
   return parseDeb822Stanzas(text).map((stanza) => stanza.fields);
 }
 
-// Debian's own archive-wide Debtags database gets embedded directly into
-// its Packages files as a `Tag:` field (e.g. "game::strategy,
-// interface::graphical, ..., use::gameplaying") -- verified live
-// 2026-09-04: absent from Ubuntu/Mint's Packages.gz (their archives strip
-// it), but present on ~37% of Debian stable main's ~68.7k packages
-// (25,607 of them). Real, per-package classification signal, comparable
-// to GOG's genres or AUR's Keywords -- but wraps across continuation
-// lines on the majority of real entries (see the fixture in
-// deb822.spec.ts), which `parseDeb822`'s field map silently truncates to
-// whatever fits on the first line. Read from `raw` instead so the full
-// list survives.
-const TAG_FIELD_PATTERN = /^Tag:[ \t]*(.*(?:\n[ \t].*)*)/m;
-
 /**
- * Extracts a stanza's full `Tag:` value (Debian's Debtags) from its raw
- * text, reconstructing continuation lines `parseDeb822`'s field map would
- * otherwise drop — see the module-level comment above. Pure — no I/O.
+ * Splits a `Tag:` value into its tags. Debian embeds its own archive-wide
+ * Debtags database in its Packages files this way (e.g. "game::strategy,
+ * interface::graphical, ..., use::gameplaying"; verified live 2026-09-04
+ * on ~37% of Debian stable main's packages, stripped from Ubuntu's and
+ * Mint's). The value usually wraps across continuation lines, so pass it
+ * whole (`Deb822Stanza.values.Tag`). Pure, no I/O.
  */
-export function parseDebtags(raw: string): string[] {
-  const match = raw.match(TAG_FIELD_PATTERN);
-  if (!match?.[1]) return [];
+export function parseDebtags(tag: string | undefined): string[] {
+  if (!tag) return [];
 
-  return match[1]
+  return tag
     .split("\n")
     .map((line) => line.trim())
     .join(" ")
     .split(",")
-    .map((tag) => tag.trim())
-    .filter((tag) => tag.length > 0);
+    .map((name) => name.trim())
+    .filter((name) => name.length > 0);
 }
 
 /** A Packages stanza's `Installed-Size` (KiB) in bytes, `undefined` when absent or not a positive whole number. */

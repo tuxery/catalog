@@ -1,8 +1,8 @@
 {
   "source": "rpm-rpmfusion",
-  "fetchedAt": "2026-11-28T12:43:55.250Z",
+  "fetchedAt": "2026-12-05T12:57:26.785Z",
   "url": "https://download1.rpmfusion.org/free/fedora/releases/45/Everything/x86_64/os, https://download1.rpmfusion.org/nonfree/fedora/releases/45/Everything/x86_64/os, https://download1.rpmfusion.org/free/fedora/updates/45/x86_64, https://download1.rpmfusion.org/nonfree/fedora/updates/45/x86_64",
-  "entryCount": 535,
+  "entryCount": 536,
   "release": "45",
   "arch": "x86_64"
 }

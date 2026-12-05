@@ -1,8 +1,8 @@
 {
   "source": "pacman-arch",
-  "fetchedAt": "2026-11-28T12:42:35.112Z",
+  "fetchedAt": "2026-12-05T12:55:52.178Z",
   "url": "https://geo.mirror.pkgbuild.com/{core,extra,multilib}/os/x86_64/*.db",
-  "entryCount": 15786,
+  "entryCount": 15802,
   "repos": [
     "core",
     "extra",

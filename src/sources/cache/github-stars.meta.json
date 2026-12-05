@@ -1,10 +1,10 @@
 {
   "source": "github-stars",
-  "fetchedAt": "2026-11-28T13:19:06.164Z",
+  "fetchedAt": "2026-12-05T13:32:52.290Z",
   "url": "https://api.github.com/graphql",
-  "entryCount": 103303,
-  "repositoriesReferenced": 104917,
+  "entryCount": 104171,
+  "repositoriesReferenced": 105852,
   "repositoriesQueried": 40000,
-  "repositoriesMissing": 1614,
-  "cursor": "qiskit/qiskit-aer"
+  "repositoriesMissing": 1681,
+  "cursor": "bats-core/bats-core"
 }

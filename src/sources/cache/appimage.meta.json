@@ -1,9 +1,9 @@
 {
   "source": "appimage",
-  "fetchedAt": "2026-11-28T12:41:05.437Z",
+  "fetchedAt": "2026-12-05T12:53:43.420Z",
   "url": "https://appimage.github.io/feed.json",
-  "entryCount": 3200,
-  "totalFeedItems": 3666,
-  "versionsResolved": 3033,
-  "deadReposDropped": 89
+  "entryCount": 4181,
+  "totalFeedItems": 4684,
+  "versionsResolved": 3961,
+  "deadReposDropped": 101
 }

@@ -55,7 +55,7 @@ export function parsePackages(text: string, component: string): DebianCacheEntry
     .filter((stanza): stanza is typeof stanza & { fields: { Package: string } } =>
       Boolean(stanza.fields.Package),
     )
-    .map(({ fields, raw }) => ({
+    .map(({ fields, values }) => ({
       name: fields.Package,
       description: fields.Description ?? "",
       version: fields.Version ?? "unknown",
@@ -64,7 +64,7 @@ export function parsePackages(text: string, component: string): DebianCacheEntry
       section: fields.Section || undefined,
       installedSizeBytes: debInstalledSizeBytes(fields),
       formal: debFormalSignals(fields),
-      hasGameCategory: hasGameDebtag(parseDebtags(raw)),
+      hasGameCategory: hasGameDebtag(parseDebtags(values.Tag)),
     }));
 }
 

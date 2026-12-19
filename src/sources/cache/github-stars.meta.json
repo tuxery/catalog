@@ -1,10 +1,10 @@
 {
   "source": "github-stars",
-  "fetchedAt": "2026-11-28T13:19:06.164Z",
+  "fetchedAt": "2026-12-19T10:35:10.770Z",
   "url": "https://api.github.com/graphql",
-  "entryCount": 103303,
-  "repositoriesReferenced": 104917,
+  "entryCount": 105344,
+  "repositoriesReferenced": 107027,
   "repositoriesQueried": 40000,
-  "repositoriesMissing": 1614,
-  "cursor": "qiskit/qiskit-aer"
+  "repositoriesMissing": 1683,
+  "cursor": "augustinwinther/structured-uib"
 }

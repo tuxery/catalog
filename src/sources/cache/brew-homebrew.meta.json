@@ -1,14 +1,14 @@
 {
   "source": "brew-homebrew",
-  "fetchedAt": "2026-11-28T12:51:09.979Z",
+  "fetchedAt": "2026-12-19T10:07:40.216Z",
   "url": "https://formulae.brew.sh/api/formula.json, https://formulae.brew.sh/api/cask.json",
-  "entryCount": 8771,
-  "formulaeTotal": 8747,
-  "formulaeKept": 8415,
-  "casksTotal": 7856,
-  "casksOnLinux": 2967,
-  "casksKept": 356,
+  "entryCount": 8820,
+  "formulaeTotal": 8794,
+  "formulaeKept": 8448,
+  "casksTotal": 7945,
+  "casksOnLinux": 2991,
+  "casksKept": 372,
   "analyticsUrl": "https://formulae.brew.sh/api/analytics/install-on-request/homebrew-core/30d.json",
-  "analyticsStart": "2026-10-29",
-  "analyticsEnd": "2026-11-28"
+  "analyticsStart": "2026-11-19",
+  "analyticsEnd": "2026-12-19"
 }

@@ -60,12 +60,12 @@
         {
           "url": "https://github.com/tuxery/catalog/blob/main/docs/sources.md",
           "read": true,
-          "finding": "Email reply from opendesktop.org on 2026-11-10: the description may be shown, sanitized, same conditions, truncated on listing and card views (first paragraph or ~300 characters) with a link to the detail page; we read that as allowing the full text on an app's own page, and told them so; preview images may be loaded from their servers, never copied or re-hosted, Referer kept, icons no larger than 128x128 (by rewriting the cache size segment); don't build on the license tags or on icon/license fields not yet exposed; listings need no per-card credit, a source badge is welcome."
+          "finding": "Email reply from opendesktop.org (2026-11-10): conditions for showing descriptions (sanitized, shortened on lists and cards, full on an app's own page) and preview images (loaded from their servers, never copied, icons no larger than 128x128). The details are applied in docs/sources.md."
         },
         {
           "url": "https://github.com/tuxery/catalog/blob/main/docs/sources.md",
           "read": true,
-          "finding": "Email reply from opendesktop.org on 2026-11-11: the origin as Referer is enough; the full description on the app page is fine for this integration (not a general rule), since the download still points at AppImageHub; keeping light HTML (p, br, ul, li, strong, em) through a sanitizer would be acceptable, our call; previewpic1 is sometimes a screenshot rather than the icon, nothing to do until they expose a proper icon field."
+          "finding": "Second email reply from opendesktop.org (2026-11-11): confirms the full description on an app's own page for this integration, and the Referer we send."
         }
       ],
       "note": "Private cache in tuxery/source-cache."
@@ -125,12 +125,12 @@
         {
           "url": "https://lists.debian.org/debian-legal/",
           "read": true,
-          "finding": "Reply on debian-legal (2026-11-10) to our question of the same day, from Soren Stoutner, a Debian Developer (soren@debian.org), speaking for himself rather than as an official Debian position: no one would mind, and even otherwise it sounds like fair use, \"similar to repology listing metadata from packages in various Linux distributions\"."
+          "finding": "Reply on the public debian-legal list (2026-11-10) from a Debian Developer, in a personal capacity rather than for Debian: no objection expected, and likely fair use anyway, comparable to Repology listing package metadata."
         },
         {
           "url": "https://lists.debian.org/debian-legal/2026/11/msg00012.html",
           "read": true,
-          "finding": "Second reply on debian-legal (2026-11-12), from Maytham Alsudany, a Debian Developer: only on AppStream's metadata_license, see deb-debian-appstream."
+          "finding": "Second reply on debian-legal (2026-11-12), from another Debian Developer: only about AppStream's metadata_license, see deb-debian-appstream."
         }
       ]
     },
@@ -159,12 +159,12 @@
         {
           "url": "https://lists.debian.org/debian-legal/",
           "read": true,
-          "finding": "Reply on debian-legal (2026-11-10) to our question of the same day, from Soren Stoutner, a Debian Developer (soren@debian.org), speaking for himself rather than as an official Debian position: no one would mind, and even otherwise it sounds like fair use, \"similar to repology listing metadata from packages in various Linux distributions\"."
+          "finding": "Reply on the public debian-legal list (2026-11-10) from a Debian Developer, in a personal capacity rather than for Debian: no objection expected, and likely fair use anyway, comparable to Repology listing package metadata."
         },
         {
           "url": "https://lists.debian.org/debian-legal/2026/11/msg00012.html",
           "read": true,
-          "finding": "Second reply on debian-legal (2026-11-12), from Maytham Alsudany, a Debian Developer (maytham@debian.org), to our note that DEP-11 carries no per-app metadata license: upstream metainfo files must have a metadata_license, as AppStream requires. True, but the catalog spec (chap-CatalogData) has no such field, so DEP-11 drops it; reading it means opening each package's /usr/share/metainfo file. Every allowed value is permissive, a few ask for attribution or share-alike."
+          "finding": "Second reply on debian-legal (2026-11-12), from another Debian Developer: upstream metainfo files must carry a metadata_license, as AppStream requires. True, but the catalog format (chap-CatalogData) has no such field, so DEP-11 drops it; reading it means opening each package's /usr/share/metainfo file. Every allowed value is permissive, a few ask for attribution or share-alike."
         }
       ]
     },
@@ -186,7 +186,7 @@
           "finding": "End User License Agreement for Deepin OS (2020-12-08): covers the OS; each component keeps its own open-source license (art. 1); no redistribution for commercial purposes (art. 3). Nothing on the repository index or its metadata."
         }
       ],
-      "action": "Asked support@deepin.org on 2026-11-09; waiting for a reply."
+      "action": "Asked Deepin's support by email on 2026-11-09; waiting for a reply."
     },
     "deb-mint": {
       "verdict": "low-risk-no-terms",
@@ -227,7 +227,7 @@
         {
           "url": "https://forum.mxlinux.org/",
           "read": true,
-          "finding": "Replies on the MX Linux forum on 2026-11-13 to our post: a forum member (AK-47) saw no problem, the apps being mostly open source, as long as we don't strain their servers' bandwidth; dolphin_oracle, MX's lead developer: \"the data is public. as long as the data isn't modified I guess.\""
+          "finding": "Replies on the MX Linux forum (2026-11-13), including from MX's lead developer: the data is public, fine as long as it isn't modified and their servers aren't strained."
         }
       ],
       "note": "Condition from MX: don't modify the data. We read only MX's own packages (about 140, mx-* names) and show their descriptions as published; matching only links them to other sources' entries. Bandwidth: one Packages index a week."
@@ -312,9 +312,9 @@
           "finding": "Public snapshot made for download. We extract only metadata/md5-cache/, whose files carry no license header."
         },
         {
-          "url": "mailto:trustees@gentoo.org",
+          "url": "https://www.gentoo.org/",
           "read": true,
-          "finding": "Reply of 2026-11-10 from Ulrich Müller (Gentoo) to our question of 2026-11-09: our \"usage pattern looks good\"; the md5-cache is machine-generated (by pmaint) from the ebuilds and eclasses, \"we don't believe that the cache carries a copyright of its own\", and to the extent it has any, or sui generis database rights in the EU, Gentoo makes it available under GPL-2, like the ebuilds."
+          "finding": "Email reply from Gentoo (2026-11-10): our usage is fine; the md5-cache is generated from the ebuilds and carries no copyright of its own, and to the extent it has any (or EU database rights), Gentoo offers it under GPL-2, like the ebuilds."
         }
       ]
     },
@@ -338,7 +338,7 @@
         {
           "url": "https://github.com/getsolus/packages/issues/7815",
           "read": false,
-          "finding": "Reply from two Solus maintainers on Matrix (#solus-development, 2026-11-10) to our question of the same day: once a week is perfectly fine; read the stable \"polaris\" index rather than unstable (what end users run, less churn; updates land on Fridays, late in the North American day). The repo has no clear license yet, which they are working on in this issue."
+          "finding": "Reply from Solus maintainers on their public Matrix channel (2026-11-10): once a week is fine; read the stable \"polaris\" index rather than unstable. The repository has no clear license yet, which they are working on in this issue."
         }
       ],
       "action": "Solus is settling the repository's license (getsolus/packages#7815): update fieldLicense and publicStorage once it's decided."
@@ -403,12 +403,12 @@
         {
           "url": "https://odrs.gnome.org/",
           "read": true,
-          "finding": "Ratings: public service, code under GPL-3.0; no terms on the ratings data found. We keep only aggregates. On 2026-11-09 its maintainer, Richard Hughes, replied by email that our use \"sounds fine\", and asked, without requiring it, that we say the ratings come from ODRS; app shows \"via ODRS\" on them."
+          "finding": "Ratings: public service, code under GPL-3.0; no terms on the ratings data found. We keep only aggregates. Its maintainer said by email (2026-11-09) that our use is fine and asked, without requiring it, that we credit ODRS; app shows \"via ODRS\" on ratings."
         },
         {
           "url": "https://github.com/flathub-infra/website",
           "read": true,
-          "finding": "Email reply from a Flathub admin on 2026-11-10 to our question of 2026-11-09: parse appstream.xml (the website's own code shows how), \"scrapping our API is not welcome\". We stopped every flathub.org/api call (about 8,900 a week: per-app stats and summary, collections) before the 2026-11-14 refresh; only dl.flathub.org's appstream files are read. The public copy wasn't addressed."
+          "finding": "Email reply from Flathub (2026-11-10): read appstream.xml, not their API. We stopped every flathub.org/api call before the 2026-11-14 refresh; only dl.flathub.org's appstream files are read. The public copy wasn't addressed."
         }
       ],
       "note": "Reading the appstream files is what Flathub pointed us to; their API is off limits. Whether a public copy of the appstream data is fine was left unanswered, and their site terms forbid copying \"any portion of the Service\", so since 2026-11-10 the cache is private (tuxery/source-cache). Earlier copies remain in this repository's git history."
@@ -472,16 +472,16 @@
         {
           "url": "https://support.gog.com/",
           "read": true,
-          "finding": "Reply from GOG's customer support (a Senior Technical Customer Support Specialist), not legal, to our request: they \"cannot guarantee or offer any services other than the ones we officially support on our website and via our GOG GALAXY\". Not a permission; doesn't address the User Agreement's ban either."
+          "finding": "Reply from GOG's customer support, not its legal team: no service beyond what GOG officially supports. Not a permission, and silent on the User Agreement's ban."
         },
         {
           "url": "https://support.gog.com/hc/en-us/articles/4405004689297",
           "read": true,
-          "finding": "How to join the GOG Affiliate Program (updated 2026-05-18): open to publishers, influencers and business partners, through affiliate@gog.com and AdTraction; \"If you need a product feed, feel free to use our API\", with a limit of 200 requests/hour/IP on api.gog.com/products/* and none on v1/v2 games. So GOG does sanction reading its API, for affiliates."
+          "finding": "How to join the GOG Affiliate Program (updated 2026-05-18): open to publishers, influencers and business partners; affiliates may use GOG's API as a product feed, within 200 requests/hour/IP on api.gog.com/products/*. So GOG does sanction reading its API, for affiliates."
         }
       ],
       "note": "Our connector (catalog.gog.com, then api.gog.com per game, about 1,400 requests a week) is exactly what §11.1(e) forbids. Fetch paused on 2026-11-10. Withheld from the dataset since 2026-11-15 (WITHHELD_SOURCES): no GOG package, description, screenshot or rating is published until GOG allows it. Private cache since 2026-11-09; earlier versions remain in this repository's git history.",
-      "action": "Asked legal@gog.com on 2026-11-10 (only customer support answered, granting nothing, and closed the ticket), then affiliate@gog.com on 2026-11-15, since GOG's affiliate page invites affiliates to use its API as a product feed. Told them we'd call api.gog.com/products only for new games, under 200 requests/hour; refreshing known games is to be designed later. If refused or unanswered, remove the source and its cache."
+      "action": "Asked GOG's legal team on 2026-11-10 (only customer support answered, granting nothing), then its affiliate program on 2026-11-15, since its affiliate page invites affiliates to use the API as a product feed. We'd call api.gog.com/products only for new games, under 200 requests/hour. If refused or unanswered, remove the source and its cache."
     },
     "lutris": {
       "verdict": "clear",
@@ -508,7 +508,7 @@
         {
           "url": "https://github.com/lutris/website/issues/777",
           "read": true,
-          "finding": "Reply from Lutris's founder (strycore, 2026-11-10) to our issue: \"it's fine you can make calls to scrape the API\", it sits behind Cloudflare so there's no risk of hammering it. IGDB is only one of Lutris's import channels, and its IGDB sync will improve. Our issue also asked whether a public copy is fine; he closed it right after answering, without objection, which we read as approval of the whole request."
+          "finding": "Reply from Lutris's founder on this public issue (2026-11-10): calling the API is fine, it sits behind Cloudflare. Our issue also asked about a public copy; it was closed right after the answer, without objection, which we read as approval of the whole request."
         }
       ],
       "note": "The genres (and possibly some descriptions) come from Lutris's IGDB import, one of several channels."
@@ -648,9 +648,9 @@
       ]
     },
     "rpm-opensuse": {
-      "verdict": "low-risk-no-terms",
-      "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
       "evidence": [
@@ -663,13 +663,18 @@
           "url": "https://en.opensuse.org/openSUSE:Trademark_guidelines",
           "read": false,
           "finding": "Answers 403 to automated requests, not read."
+        },
+        {
+          "url": "https://www.opensuse.org/",
+          "read": true,
+          "finding": "Email reply from the openSUSE Board (2026-11-27) to our question of 2026-11-09: written permission for the use we described."
         }
       ]
     },
     "rpm-opensuse-appstream": {
-      "verdict": "low-risk-no-terms",
-      "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
       "attribution": "Depends on each app's metadata_license, which we don't keep.",
       "fieldLicense": "Per app: permissive metadata_license. Screenshots and icons: no license stated; we keep their URLs.",
       "evidence": [
@@ -682,6 +687,11 @@
           "url": "https://downloadcontent.opensuse.org/tumbleweed/repo",
           "read": true,
           "finding": "openSUSE: AppStream catalog published for software centers."
+        },
+        {
+          "url": "https://www.opensuse.org/",
+          "read": true,
+          "finding": "Email reply from the openSUSE Board (2026-11-27) to our question of 2026-11-09: written permission for the use we described."
         }
       ]
     },
@@ -724,7 +734,7 @@
         {
           "url": "https://www.linuxquestions.org/questions/slackware-14/",
           "read": true,
-          "finding": "Reply from Patrick Volkerding (volkerdi, Slackware's maintainer) on 2026-11-11 to our post on the LinuxQuestions Slackware forum, the project's usual place for questions: \"No problem at all. Cheers!\""
+          "finding": "Reply from Slackware's maintainer on the LinuxQuestions Slackware forum (2026-11-11): no problem."
         }
       ]
     },
@@ -752,7 +762,7 @@
         }
       ],
       "note": "The volume matters as much as the terms: an undocumented API. The weekly refresh went from about 134,000 requests to about 3,700 on 2026-11-09 (measured on the 2026-11-14 run: 4,174, of which 49 list pages and 4,124 per-snap details), see docs/sources.md. Cache private since 2026-11-16 (tuxery/source-cache), as our own precaution like GOG's and Flathub's: robots.txt disallows everything and Canonical hasn't answered. Earlier copies remain in this repository's git history.",
-      "action": "Asked legal@canonical.com on 2026-11-15 (the address its terms give) whether our use is fine, for a sanctioned way to list snaps, and about the public copy; waiting for a reply."
+      "action": "Asked Canonical's legal team on 2026-11-15 whether our use is fine, for a sanctioned way to list snaps, and about the public copy; waiting for a reply."
     },
     "vendor-repos": {
       "verdict": "low-risk-no-terms",

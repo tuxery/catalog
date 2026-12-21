@@ -2088,15 +2088,6 @@
     ]
   },
   {
-    "product": "GitHub Desktop",
-    "anchors": [
-      {
-        "source": "flatpak-flathub",
-        "appId": "io.github.shiftey.Desktop"
-      }
-    ]
-  },
-  {
     "product": "Extensions",
     "anchors": [
       {

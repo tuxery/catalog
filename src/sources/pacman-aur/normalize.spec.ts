@@ -94,4 +94,24 @@ describe("aur normalize", () => {
 
     expect(normalize([entry])[0]?.risk).toBeUndefined();
   });
+
+  it("attaches the package's own VAUR check, kept even for an older reviewed version", () => {
+    const check = {
+      checker: "vaur" as const,
+      version: "12.4.0-1",
+      status: "safe" as const,
+      score: 1,
+      reviewedBy: ["gpt-6.2-sol high"],
+      url: "https://vaur.butterfly.so/packages/yay",
+    };
+    const entries: AurCacheEntry[] = [
+      { name: "yay", description: "AUR helper", version: "12.5.0-1" },
+      { name: "paru", description: "AUR helper", version: "2.1.0-1" },
+    ];
+
+    const [yay, paru] = normalize(entries, new Map([["yay", check]]));
+
+    expect(yay?.checks).toEqual([check]);
+    expect(paru?.checks).toBeUndefined();
+  });
 });

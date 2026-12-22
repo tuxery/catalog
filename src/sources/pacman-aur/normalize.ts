@@ -1,14 +1,23 @@
 import { nameAxes } from "../_shared/name-axes";
-import type { SourcedPackage } from "../types";
+import type { PackageCheck, SourcedPackage } from "../types";
 import type { AurCacheEntry } from "./types";
 
-export function normalize(entries: AurCacheEntry[]): SourcedPackage[] {
+/**
+ * Cache rows to `SourcedPackage`s. `checks` are outside reviews of the
+ * packages' recipes by package name (VAUR's, `../vaur`), attached as they
+ * are: the reviewed version may differ from the package's.
+ */
+export function normalize(
+  entries: AurCacheEntry[],
+  checks: ReadonlyMap<string, PackageCheck> = new Map(),
+): SourcedPackage[] {
   return entries.map((entry) => {
     // Build tokens AUR's submission guidelines reserve for an alternate
     // build of the same software (`-git`, `-bin`, `-beta`, ...) — see
     // docs/product-families.md. match/group.ts folds these into the
     // unsuffixed project's app.
     const { risk, flavors } = nameAxes(entry.name);
+    const check = checks.get(entry.name);
 
     return {
       source: "pacman-aur",
@@ -30,6 +39,7 @@ export function normalize(entries: AurCacheEntry[]): SourcedPackage[] {
       // is built from source on the user's machine from a community recipe,
       // which none of the provenance values describes yet.
       provenance: flavors ? "community-repack" : undefined,
+      checks: check ? [check] : undefined,
     };
   });
 }

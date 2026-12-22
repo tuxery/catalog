@@ -29,6 +29,7 @@
     "fast-xml-parser": "^5.12.1",
     "helpers4": "^3.1.12",
     "plist": "^5.1.2",
+    "smol-toml": "^1.9.1",
     "spdx-expression-parse": "^5.0.0",
     "spdx-license-ids": "^3.0.24",
     "tar": "^8.1.2",

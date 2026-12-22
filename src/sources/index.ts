@@ -1,5 +1,8 @@
 export type {
   FormalSignals,
+  PackageCheck,
+  PackageCheckerId,
+  PackageCheckStatus,
   PackageSourceId,
   ProjectLinks,
   ProjectLinkType,

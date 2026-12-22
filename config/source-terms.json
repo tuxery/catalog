@@ -764,6 +764,26 @@
       "note": "The volume matters as much as the terms: an undocumented API. The weekly refresh went from about 134,000 requests to about 3,700 on 2026-11-09 (measured on the 2026-11-14 run: 4,174, of which 49 list pages and 4,124 per-snap details), see docs/sources.md. Cache private since 2026-11-16 (tuxery/source-cache), as our own precaution like GOG's and Flathub's: robots.txt disallows everything and Canonical hasn't answered. Earlier copies remain in this repository's git history.",
       "action": "Asked Canonical's legal team on 2026-11-15 whether our use is fine, for a sanctioned way to list snaps, and about the public copy; waiting for a reply."
     },
+    "vaur": {
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
+      "attribution": "\"Reviewed by VAUR (automated LLM review)\" with a link to the package's page, https://vaur.butterfly.so/packages/<name>.",
+      "fieldLicense": "No license chosen yet (the repository has no license file; its maintainer is open to CC BY 4.0): the reviews are reused under the email permission below. Scores, verdicts and findings are written by VAUR's models and reviewers.",
+      "evidence": [
+        {
+          "url": "https://github.com/bflycomputer/vaur",
+          "read": true,
+          "finding": "Public repository of per-package reviews (packages/<status>/<pkgbase>/review.toml and the reviewed recipe). No license file and no terms on reuse."
+        },
+        {
+          "url": "https://vaur.butterfly.so",
+          "read": true,
+          "finding": "Written permission from Butterfly (VAUR's maintainer) by email, 2026-12-21: pull the reviews from GitHub weekly, store them, and republish the findings on our AUR package pages, credited \"Reviewed by VAUR (automated LLM review)\" with a link to the package's VAUR page."
+        }
+      ],
+      "note": "Not a package source: its reviews are attached to pacman-aur packages by name. A sparse clone of the GitHub repository, not the site's API."
+    },
     "vendor-repos": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",

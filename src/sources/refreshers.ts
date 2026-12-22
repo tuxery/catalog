@@ -30,6 +30,7 @@ import { fetchSolus } from "./eopkg-solus/fetch";
 import { fetchUbuntu } from "./deb-ubuntu/fetch";
 import { fetchUbuntuAppstream } from "./deb-ubuntu-appstream/fetch";
 import { fetchVendorRepos } from "./vendor-repos/fetch";
+import { fetchVaur } from "./vaur/fetch";
 import { fetchVoid } from "./xbps-void/fetch";
 import { fetchWikidata } from "./wikidata/fetch";
 import { readNdjson } from "./_shared/ndjson";
@@ -61,6 +62,9 @@ export const REFRESHERS: Record<string, (cachePath: string) => Promise<number>> 
   "appimage-manual": fetchManualAppImages,
   appimagehub: fetchAppImageHub,
   "pacman-aur": fetchAur,
+  // Not a package source: VAUR's security reviews of AUR recipes, which
+  // `pacman-aur` attaches to its packages by name.
+  vaur: fetchVaur,
   "deb-debian": fetchDebian,
   "deb-ubuntu": fetchUbuntu,
   "rpm-fedora": fetchFedora,

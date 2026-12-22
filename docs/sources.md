@@ -54,6 +54,7 @@ table is the map, the Project is the tracked work.
 | 9c  | Fedora AppStream      | Everything           | Enrichment | 1,102   | ⚠️          | Implemented | [30]  |
 | 9d  | Arch AppStream        | core+extra+multilib  | Enrichment | 1,389   | ⚠️          | Implemented | [31]  |
 | 9e  | GitHub stars          | —                    | Enrichment | 100,789 | ✅          | Implemented | [35]  |
+| 9f  | VAUR reviews          | AUR recipes          | Enrichment | 122,445 | ✅          | Implemented | [36]  |
 | 10  | Vendor repos          | hand-vetted list     | Native     | 15      | ❌          | Implemented | [32]  |
 | 11  | Homebrew (Linux)      | homebrew-core        | Native     | 8,401   | ✅          | Implemented | [34]  |
 | 11  | Homebrew (Linux)      | homebrew-cask        | Any        | 346     | ✅          | Implemented | [34]  |
@@ -823,6 +824,36 @@ homebrew-core/30d.json` for popularity: three GETs a week, no
     they count as one more source of `popularity` (see "Aggregated
     trends/popularity" below).
     `src/sources/github-stars/fetch.ts`.
+
+36. **VAUR reviews** — not a package source: VAUR
+    (github.com/bflycomputer/vaur) reviews the security of AUR recipes
+    with LLMs, one folder per package base, `packages/<status>/<pkgbase>/`
+    holding `review.toml` (`score` 1-10, `reviewed_by`, `findings`) and the
+    reviewed recipe. `safe` and `unsafe` are published after a human
+    looked at the verdict, `held` waits for that review (provisional).
+    `unsafe` isn't always dangerous: `zen-browser-twilight-bin` is there
+    at score 3 because its checksums stopped matching (it won't build).
+    VAUR's site labels scores 1-2 None, 3-4 Low, 5-6 Medium, 7-8 High,
+    9-10 Critical. Fetched as a blobless, sparse, shallow clone of the
+    repository (only each folder's `review.toml` and `recipe/.SRCINFO`,
+    ~3 minutes), not through the site's API. 2026-12-21: 122,445 reviews
+    (120,900 safe, 910 unsafe, 635 held) covering 130,348 package names;
+    130,075 of them are in our AUR cache (128,404 safe, 949 unsafe, 722
+    held, 273 not), and 582 of our 130,657 AUR packages have no review.
+    `pacman-aur` attaches each package's review as one entry of
+    `SourcedPackage.checks` (`PackageCheck`: `checker: "vaur"`, the
+    reviewed `version`, `status`, `score`, `reviewedBy`, `findings`, `url`),
+    which reaches the store in `packages_json`. The reviewed version
+    (`[epoch:]pkgver-pkgrel` from the pkgbase section of `.SRCINFO`, as
+    VAUR computes it) is kept even when the AUR has moved on (1,921 names
+    on 2026-12-21), so a page can say the current version isn't reviewed
+    yet. A name goes to one review at most, as on VAUR's own listing: a
+    name in two folders of one status to none, a held name also safe or
+    unsafe to that verdict. Republished with permission from VAUR's
+    maintainer (`config/source-terms.json`), credited "Reviewed by VAUR
+    (automated LLM review)" with a link to
+    `https://vaur.butterfly.so/packages/<name>`.
+    `src/sources/vaur/fetch.ts`.
 
 ## Wikidata: identity links, not packages
 

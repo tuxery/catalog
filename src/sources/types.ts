@@ -330,6 +330,55 @@ export interface SourcedPackage {
   installedSizeBytes?: number;
   /** See `FormalSignals`. Used by the curator only — the store doesn't publish it. */
   formal?: FormalSignals;
+  /**
+   * Outside reviews of this package's recipe, one per checker — see
+   * `PackageCheck`. VAUR's security review of AUR recipes only today
+   * (`src/sources/vaur/`). `undefined` when no checker looked at it,
+   * which says nothing either way.
+   */
+  checks?: PackageCheck[];
+}
+
+/** Who ran a `PackageCheck`: one id per checker. */
+export type PackageCheckerId = "vaur";
+
+/**
+ * Where a check stands. `safe` and `unsafe` are the checker's published
+ * verdict, confirmed by a human; `held` is an automated verdict still
+ * waiting for that human review, so provisional. `unsafe` isn't always
+ * dangerous: VAUR also lists a recipe that no longer builds (checksums
+ * that stopped matching) there — `score` and `findings` say which.
+ */
+export type PackageCheckStatus = "safe" | "unsafe" | "held";
+
+/**
+ * One checker's review of one package at one version: an entry of
+ * `SourcedPackage.checks`, kept generic so other checkers can join VAUR
+ * later. Keyed by (package, `version`): the reviewed version is kept even
+ * when the package has moved on since, so a page can say the current
+ * version hasn't been reviewed yet rather than show nothing.
+ */
+export interface PackageCheck {
+  checker: PackageCheckerId;
+  /**
+   * The version the checker reviewed, in the source's own format (AUR:
+   * `[epoch:]pkgver-pkgrel`, comparable with `SourcedPackage.version`).
+   * `undefined` when the reviewed recipe states none cleanly.
+   */
+  version?: string;
+  status: PackageCheckStatus;
+  /**
+   * The checker's own danger score. VAUR: 1 to 10, labelled on its site
+   * 1-2 None, 3-4 Low, 5-6 Medium, 7-8 High, 9-10 Critical. `undefined`
+   * when the checker gave none.
+   */
+  score?: number;
+  /** Who or what ran the review, as the checker names them (VAUR: models with their reasoning effort, `"claude-mythos-5-2 xhigh"`). */
+  reviewedBy?: string[];
+  /** What the review found, one plain sentence each, as the checker wrote them. `undefined` when nothing. */
+  findings?: string[];
+  /** The checker's own page for this package, the attribution link. */
+  url: string;
 }
 
 /**

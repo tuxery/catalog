@@ -183,6 +183,17 @@ that doesn't mean the app isn't translated.
 `%ISIZE%`, Debian's `Installed-Size`) measures something else and stays
 on each package for the app to show per install method.
 
+### Checks
+
+`SourcedPackage.checks` lists outside reviews of one package's recipe,
+one `PackageCheck` per checker: VAUR's security review of AUR recipes
+today ([sources.md](sources.md), note 36). Each is keyed by the version
+it reviewed, kept when the package has moved on since, so the app can
+compare it with the package's `version` and say the current one isn't
+reviewed yet. Checks stay on the package (`packages_json`): a review of
+one recipe says nothing about the app's other packages, so there is no
+app-level field and nothing to rank.
+
 ### Fields that stay manual
 
 `features`, `aiFeatures`, `inAppPurchases`, `gdprCompliant`,

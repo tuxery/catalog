@@ -89,8 +89,8 @@ const GITHUB_STARS_SOURCE = "github-stars";
  * `MatchedApp` group's display fields (name, description, homepage) are
  * drawn from — Flathub/Snapcraft tend to have the most human-readable
  * metadata (proper app names, real summaries), native distro packages the
- * least (terse descriptions, packager-style names). Sources not listed
- * here fall back to array order.
+ * least (terse descriptions, packager-style names). A group with none of
+ * these sources is named by `pickMostShared`.
  */
 const SOURCE_PRIORITY: PackageSourceId[] = [
   "flatpak-flathub",
@@ -116,9 +116,31 @@ function pickByPriority(packages: SourcedPackage[]): SourcedPackage {
     const match = packages.find((pkg) => pkg.source === source);
     if (match) return match;
   }
-  const [first] = packages;
-  if (!first) throw new Error("enrichApps: a MatchedApp group had no packages");
-  return first;
+  return pickMostShared(packages);
+}
+
+/**
+ * The package carrying the name most sources use, for a group no
+ * `SOURCE_PRIORITY` source is in. Array order used to decide, and the AUR
+ * comes first in it: Waybar was shown as "waybar-active-last" and mako as
+ * its fork "mako-boi-git". Only the product's own packages vote (no track,
+ * risk or flavor) while there are any, one vote per source; a tie keeps
+ * array order. Among the winners, one with a homepage goes first.
+ */
+function pickMostShared(packages: SourcedPackage[]): SourcedPackage {
+  const plain = packages.filter((pkg) => !pkg.track && !pkg.risk && !pkg.flavors?.length);
+  const defaults = packages.filter((pkg) => !isBuildVariant(pkg));
+  const pool = [plain, defaults, packages].find((candidates) => candidates.length > 0) ?? [];
+  const sourcesByName = new Map<string, Set<PackageSourceId>>();
+  for (const pkg of pool) {
+    const key = pkg.name.toLowerCase();
+    sourcesByName.set(key, (sourcesByName.get(key) ?? new Set()).add(pkg.source));
+  }
+  const votes = (pkg: SourcedPackage) => sourcesByName.get(pkg.name.toLowerCase())?.size ?? 0;
+  const most = Math.max(...pool.map(votes));
+  const winner = pool.find((pkg) => votes(pkg) === most);
+  if (!winner) throw new Error("enrichApps: a MatchedApp group had no packages");
+  return pool.find((pkg) => pkg.name === winner.name && pkg.homepage) ?? winner;
 }
 
 /**

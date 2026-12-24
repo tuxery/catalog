@@ -59,6 +59,8 @@ export interface AppRecord {
   ageBracket?: number;
   languages?: string[];
   screenshots?: string[];
+  /** See `CatalogApp.screenshotsOrigin`. */
+  screenshotsOrigin?: { source: string } | { page: string; automatic?: true };
   /** See `CatalogApp.links`. */
   links?: Record<string, string>;
   /** See `CatalogApp.releases`. */
@@ -209,6 +211,7 @@ const INSERT_COLUMNS = [
   "kudos_json",
   "age_bracket",
   "subcategory",
+  "screenshots_origin_json",
 ];
 
 function appsTableSql(tableName: string): string {
@@ -263,7 +266,8 @@ function appsTableSql(tableName: string): string {
       brand_colors_json TEXT,
       kudos_json TEXT,
       age_bracket INTEGER,
-      subcategory TEXT
+      subcategory TEXT,
+      screenshots_origin_json TEXT
     )
   `;
 }
@@ -1228,6 +1232,7 @@ function toRow(app: AppRecord): unknown[] {
     toJsonColumn(app.kudos),
     app.ageBracket ?? null,
     app.subcategory ?? null,
+    toJsonColumn(app.screenshotsOrigin),
   ];
 }
 

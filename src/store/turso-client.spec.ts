@@ -93,7 +93,7 @@ describe("createTursoClient", () => {
     );
   });
 
-  it("writes companions, their counts, relations, brand colors and kudos as JSON columns, then the age bracket and the subcategory", async () => {
+  it("writes companions, their counts, relations, brand colors and kudos as JSON columns, then the age bracket, the subcategory and the screenshots' origin", async () => {
     const { batch, client } = fakeClient(false);
     const tursoClient = createTursoClient({ url: "file::memory:" }, client);
     const companions = [{ name: "vlc-plugin-x", kind: "plugin", description: "", packages: [] }];
@@ -114,13 +114,14 @@ describe("createTursoClient", () => {
           kudos: ["HiDpiIcon"],
           ageBracket: 7,
           subcategory: "Calculators & Converters",
+          screenshotsOrigin: { page: "https://vlc.example/", automatic: true },
         },
       ],
     });
 
     const insertBatch = batch.mock.calls[0]?.[0] as { args: unknown[] }[];
     const args = insertBatch[0]?.args;
-    expect(args?.slice(-7)).toEqual([
+    expect(args?.slice(-8)).toEqual([
       JSON.stringify(companions),
       JSON.stringify({ plugin: 1 }),
       JSON.stringify(relations),
@@ -128,6 +129,7 @@ describe("createTursoClient", () => {
       JSON.stringify(["HiDpiIcon"]),
       7,
       "Calculators & Converters",
+      JSON.stringify({ page: "https://vlc.example/", automatic: true }),
     ]);
   });
 

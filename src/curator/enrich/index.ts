@@ -31,6 +31,7 @@ import {
   pickLicense,
   pickReleases,
   pickRichField,
+  pickScreenshots,
 } from "./field-priority";
 import { loadCategoryRules, matchCategoryRule, type CategoryRuleEntry } from "./category-rules";
 import {
@@ -1057,7 +1058,7 @@ export function enrichApps(
       developer: pickRichField("developer", app.packages, (pkg) => pkg.developer),
       publisher: pickRichField("publisher", app.packages, (pkg) => pkg.publisher),
       longDescription,
-      screenshots: pickRichField("screenshots", app.packages, (pkg) => pkg.screenshots),
+      ...pickScreenshots(app.packages),
       videos: pickRichField("videos", app.packages, (pkg) => pkg.videos),
       ageRating,
       ageBracket: ageBracket(ageRating?.value),

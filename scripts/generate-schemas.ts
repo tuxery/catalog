@@ -18,6 +18,7 @@ import { SubcategoriesSchema } from "../src/curator/enrich/subcategory";
 import { CompatWarningsListSchema } from "../src/curator/enrich/compat-warnings";
 import { EnrichSuitesListSchema } from "../src/curator/enrich/suite";
 import { DisplayNamesListSchema } from "../src/curator/enrich/display-name";
+import { ScreenshotOverridesListSchema } from "../src/curator/enrich/screenshot-overrides";
 import { LlmClassificationsListSchema } from "../src/curator/enrich/llm-classifications";
 import { LlmModelsListSchema } from "../src/curator/enrich/llm-models";
 import { FamilyCompanionsListSchema, FamilyRelationsListSchema } from "../src/curator/family/types";
@@ -74,6 +75,10 @@ const SCHEMAS: { schema: z.ZodType; outFile: string }[] = [
   {
     schema: DisplayNamesListSchema,
     outFile: "../src/curator/enrich/enrich-display-names.schema.json",
+  },
+  {
+    schema: ScreenshotOverridesListSchema,
+    outFile: "../src/curator/enrich/enrich-screenshots.schema.json",
   },
   {
     schema: CategoryRulesListSchema,

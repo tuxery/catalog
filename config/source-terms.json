@@ -779,7 +779,7 @@
         {
           "url": "https://vaur.butterfly.so",
           "read": true,
-          "finding": "Written permission from Butterfly (VAUR's maintainer) by email, 2026-12-21: pull the reviews from GitHub weekly, store them, and republish the findings on our AUR package pages, credited \"Reviewed by VAUR (automated LLM review)\" with a link to the package's VAUR page."
+          "finding": "Email reply from Butterfly, VAUR's maintainer (2026-12-21), to our question of the same day: written permission for the use we described (weekly pull from GitHub, storage, findings shown on our AUR package pages with the credit and link above, reviewed version shown)."
         }
       ],
       "note": "Not a package source: its reviews are attached to pacman-aur packages by name. A sparse clone of the GitHub repository, not the site's API."

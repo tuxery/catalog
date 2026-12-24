@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "host": {
+        "type": "string",
+        "description": "The homepage's host as the sources give it, without \"www.\", e.g. \"rdesktop.org\"."
+      },
+      "replacement": {
+        "type": "string",
+        "format": "uri",
+        "description": "The project's page to link instead: its current site or its repository."
+      },
+      "reason": {
+        "type": "string",
+        "description": "What the old address shows now and when it was checked — auditable later."
+      }
+    },
+    "required": ["host", "replacement", "reason"],
+    "additionalProperties": false
+  },
+  "title": "Enrich: homepage fixes",
+  "description": "Homepages that no longer belong to the project (expired domain now showing ads or for sale) or never did, replaced on every package linking there, whatever its source."
+}

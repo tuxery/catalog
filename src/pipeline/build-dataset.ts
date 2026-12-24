@@ -7,6 +7,7 @@ import {
   type CatalogApp,
 } from "../curator";
 import { applyDisplayNames, loadDisplayNames } from "../curator/enrich/display-name";
+import { fixHomepages, loadHomepageFixes } from "../curator/enrich/homepage-fixes";
 import {
   applyScreenshotOverrides,
   loadScreenshotOverrides,
@@ -64,7 +65,7 @@ export async function buildDataset(options: BuildDatasetOptions = {}): Promise<D
   const candidates = filterPackages(packages);
   const kept = new Set(candidates);
   const filteredOut = packages.filter((pkg) => !kept.has(pkg));
-  const matched = groupPackages(candidates);
+  const matched = fixHomepages(groupPackages(candidates), loadHomepageFixes());
   const enriched = enrichApps(
     matched,
     undefined,

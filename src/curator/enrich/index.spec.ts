@@ -112,6 +112,40 @@ describe("enrichApps", () => {
     expect(app?.name).toBe("example-aur");
   });
 
+  it("names a group without a priority source as most sources do, not after an AUR variant", () => {
+    const [app] = enrichApps([
+      {
+        id: "pacman-aur:waybar-git",
+        packages: [
+          pkg({ source: "pacman-aur", name: "waybar-active-last", flavors: ["active-last"] }),
+          pkg({ source: "pacman-aur", name: "waybar-git", risk: "git" }),
+          pkg({ source: "deb-debian", name: "waybar", homepage: undefined }),
+          pkg({ source: "pacman-arch", name: "waybar", homepage: "https://waybar.example" }),
+        ],
+      },
+    ]);
+
+    expect(app?.name).toBe("waybar");
+    expect(app?.homepage).toBe("https://waybar.example");
+  });
+
+  it("counts a name once per source, so one source's many packages don't outvote the others", () => {
+    const [app] = enrichApps([
+      {
+        id: "pacman-aur:pass-git",
+        packages: [
+          pkg({ source: "nix-nixpkgs", name: "password-store" }),
+          pkg({ source: "nix-nixpkgs", name: "password-store" }),
+          pkg({ source: "nix-nixpkgs", name: "password-store" }),
+          pkg({ source: "deb-debian", name: "pass" }),
+          pkg({ source: "pacman-arch", name: "pass" }),
+        ],
+      },
+    ]);
+
+    expect(app?.name).toBe("pass");
+  });
+
   it("falls back to a lower-priority source's description when the priority source's is blank", () => {
     const matched: MatchedApp[] = [
       {

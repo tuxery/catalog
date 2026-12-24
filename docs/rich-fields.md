@@ -70,7 +70,10 @@ version and download size.
 | `permissions`            | Flathub                                                                                                                                                                           | The Flatpak's own sandbox. Partial, see [Permissions](#permissions) |
 
 Not in this table: name, short description and homepage come from the
-group's representative (`SOURCE_PRIORITY` in `enrich/index.ts`);
+group's representative: the best `SOURCE_PRIORITY` source, else a package
+with the name most sources use, build variants not voting
+(`pickMostShared` in `enrich/index.ts`). `config/enrich-display-names.json`
+and `config/enrich-homepage-fixes.json` correct what is still wrong;
 `category` has its own chain (`pickCategoryLabel`); `rating`,
 `popularity`, `installsTotal` and `storeCollections` aggregate every
 package instead of picking one.

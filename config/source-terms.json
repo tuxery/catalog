@@ -5,9 +5,10 @@
     "apk-alpine": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. We asked on its development mailing list on 2026-11-10 and have no answer recorded; we won't press busy maintainers for one.",
       "evidence": [
         {
           "url": "https://dl-cdn.alpinelinux.org/alpine/latest-stable",
@@ -103,9 +104,10 @@
     "deb-debian": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request.",
       "evidence": [
         {
           "url": "https://deb.debian.org/debian/dists",
@@ -137,9 +139,10 @@
     "deb-debian-appstream": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": "Depends on each app's metadata_license, which we don't keep.",
       "fieldLicense": "Per app: permissive metadata_license. Screenshots and icons: no license stated; we keep their URLs.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. The longer descriptions are upstream AppStream text, which must carry a permissive metadata_license.",
       "evidence": [
         {
           "url": "https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html",
@@ -171,9 +174,10 @@
     "deb-deepin": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. We asked by email on 2026-11-09 and have no answer recorded; we won't press busy maintainers for one.",
       "evidence": [
         {
           "url": "https://community-packages.deepin.com/deepin/dists",
@@ -185,15 +189,15 @@
           "read": true,
           "finding": "End User License Agreement for Deepin OS (2020-12-08): covers the OS; each component keeps its own open-source license (art. 1); no redistribution for commercial purposes (art. 3). Nothing on the repository index or its metadata."
         }
-      ],
-      "action": "Asked Deepin's support by email on 2026-11-09; waiting for a reply."
+      ]
     },
     "deb-mint": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. We asked by email on 2026-11-09 and have no answer recorded; we won't press busy maintainers for one.",
       "evidence": [
         {
           "url": "http://packages.linuxmint.com",
@@ -235,9 +239,10 @@
     "deb-popos": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. We asked in a public issue (pop-os/repo-release#726) on 2026-11-09 and have no answer recorded; we won't press busy maintainers for one.",
       "evidence": [
         {
           "url": "https://apt.pop-os.org/release/dists",
@@ -254,9 +259,10 @@
     "deb-ubuntu": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. We asked through Canonical, by email on 2026-11-15 and have no answer recorded; we won't press busy maintainers for one.",
       "evidence": [
         {
           "url": "https://archive.ubuntu.com/ubuntu/dists",
@@ -273,9 +279,10 @@
     "deb-ubuntu-appstream": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": "Depends on each app's metadata_license, which we don't keep.",
       "fieldLicense": "Per app: permissive metadata_license. Screenshots and icons: no license stated; we keep their URLs.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. The longer descriptions are upstream AppStream text, which must carry a permissive metadata_license.",
       "evidence": [
         {
           "url": "https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html",
@@ -319,16 +326,16 @@
       ]
     },
     "eopkg-solus": {
-      "verdict": "low-risk-no-terms",
-      "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
-      "attribution": null,
-      "fieldLicense": "Repository recipes under several licenses per file (SPDX identifiers); no license stated for the built index.",
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
+      "attribution": "Keep the GPL-2 and MPL-2.0 notices with any copy (src/sources/cache/LICENSES/, since 2026-12-24).",
+      "fieldLicense": "Open licenses, file by file: GPL-2 for older recipes, MPL-2.0 for new contributions.",
       "evidence": [
         {
           "url": "https://github.com/getsolus/packages/blob/main/LICENSE.md",
           "read": true,
-          "finding": "Files are licensed per time and manner of contribution, indicated with SPDX identifiers."
+          "finding": "Read 2026-12-22. Files are under one or more licenses depending on when and how they were contributed; new contributions are MPL-2.0, alongside the file's existing license if it has one."
         },
         {
           "url": "https://packages.getsol.us/polaris/eopkg-index.xml.zst",
@@ -337,18 +344,18 @@
         },
         {
           "url": "https://github.com/getsolus/packages/issues/7815",
-          "read": false,
-          "finding": "Reply from Solus maintainers on their public Matrix channel (2026-11-10): once a week is fine; read the stable \"polaris\" index rather than unstable. The repository has no clear license yet, which they are working on in this issue."
+          "read": true,
+          "finding": "Reply from Solus maintainers on their public Matrix channel (2026-11-10): once a week is fine; read the stable \"polaris\" index rather than unstable. This issue, read 2026-12-22, collects contributors' agreement to move older recipes to MPL-2.0; one contribution stays under GPL-2 or later. Open either way."
         }
-      ],
-      "action": "Solus is settling the repository's license (getsolus/packages#7815): update fieldLicense and publicStorage once it's decided."
+      ]
     },
     "flatpak-appcenter": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": "Depends on each app's metadata_license, which we don't keep.",
       "fieldLicense": "Per app: permissive metadata_license. Screenshots and icons: no license stated; we keep their URLs.",
+      "note": "Ratings come from ODRS, see flatpak-flathub. Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. We asked in a public discussion on 2026-11-10 and have no answer recorded; we won't press busy maintainers for one. The longer descriptions are upstream AppStream text, which must carry a permissive metadata_license.",
       "evidence": [
         {
           "url": "https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html",
@@ -365,8 +372,7 @@
           "read": false,
           "finding": "404: no terms page at this address."
         }
-      ],
-      "note": "Ratings come from ODRS, see flatpak-flathub."
+      ]
     },
     "flatpak-flathub": {
       "verdict": "clear",
@@ -481,7 +487,7 @@
         }
       ],
       "note": "Our connector (catalog.gog.com, then api.gog.com per game, about 1,400 requests a week) is exactly what §11.1(e) forbids. Fetch paused on 2026-11-10. Withheld from the dataset since 2026-11-15 (WITHHELD_SOURCES): no GOG package, description, screenshot or rating is published until GOG allows it. Private cache since 2026-11-09; earlier versions remain in this repository's git history.",
-      "action": "Asked GOG's legal team on 2026-11-10 (only customer support answered, granting nothing), then its affiliate program on 2026-11-15, since its affiliate page invites affiliates to use the API as a product feed. We'd call api.gog.com/products only for new games, under 200 requests/hour. If refused or unanswered, remove the source and its cache."
+      "action": "Asked GOG's legal team on 2026-11-10 (only customer support answered, granting nothing), then its affiliate program on 2026-11-15, since its affiliate page invites affiliates to use the API as a product feed. We'd call api.gog.com/products only for new games, under 200 requests/hour. No answer recorded. Decided 2026-12-24: if there is none by 2027-01-15, remove the source and its cache; Wikidata (CC0) can still tell which games have a GOG page."
     },
     "lutris": {
       "verdict": "clear",
@@ -533,11 +539,11 @@
       ]
     },
     "pacman-arch": {
-      "verdict": "low-risk-no-terms",
-      "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
-      "attribution": null,
-      "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
+      "attribution": "pkgstats' figures: credit pkgstats.archlinux.de and its CC BY-SA 4.0 license, and share what is derived from them under the same license (src/sources/cache/README.md, since 2026-12-24).",
+      "fieldLicense": "0BSD on the package sources the index is built from. Popularity: derived from pkgstats, CC BY-SA 4.0.",
       "evidence": [
         {
           "url": "https://geo.mirror.pkgbuild.com",
@@ -550,18 +556,24 @@
           "finding": "No clause on automated access or on reusing package metadata."
         },
         {
+          "url": "https://rfc.archlinux.page/0040-license-package-sources/",
+          "read": true,
+          "finding": "Read 2026-12-22. RFC 40: Arch licenses its package sources (PKGBUILDs, descriptions included) under 0BSD, which asks for nothing in return. RFC 52 (2025) treats it as in force. For the AUR it only makes 0BSD a condition for moving to the official repositories."
+        },
+        {
           "url": "https://pkgstats.archlinux.de/",
-          "read": false,
-          "finding": "Popularity API: site unreachable from here, not read."
+          "read": true,
+          "finding": "Read 2026-12-22. The page's own metadata declares its dataset under CC BY-SA 4.0 and names the API we call as its download. We keep a percentile per package (`popularity`), which is derived from it."
         }
       ]
     },
     "pacman-arch-appstream": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": "Depends on each app's metadata_license, which we don't keep.",
       "fieldLicense": "Per app: permissive metadata_license. Screenshots and icons: no license stated; we keep their URLs.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. The longer descriptions are upstream AppStream text, which must carry a permissive metadata_license.",
       "evidence": [
         {
           "url": "https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html",
@@ -581,16 +593,16 @@
       ]
     },
     "pacman-aur": {
-      "verdict": "low-risk-no-terms",
-      "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
-      "attribution": null,
-      "fieldLicense": "Contributions default to GPL-3.0 where a project names no license; the terms don't name AUR metadata.",
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
+      "attribution": "Keep the GPL-3 notice with any copy (src/sources/cache/LICENSES/, since 2026-12-24).",
+      "fieldLicense": "GPL-3.0 by default for contributions that name no license (Arch's terms, 5.2); newer recipes are often 0BSD.",
       "evidence": [
         {
           "url": "https://terms.archlinux.org/docs/terms-of-service/",
           "read": true,
-          "finding": "No clause on automated access or metadata. 5.2 covers contributed software."
+          "finding": "No clause on automated access. 5.2: a contribution to a project that states no license is licensed under the GNU GPL version 3. We read that as covering AUR recipes, descriptions included."
         },
         {
           "url": "https://wiki.archlinux.org/title/Aurweb_RPC_interface",
@@ -601,15 +613,20 @@
           "url": "https://aur.archlinux.org/robots.txt",
           "read": true,
           "finding": "Doesn't disallow the metadata dump the connector uses; Crawl-delay: 2."
+        },
+        {
+          "url": "https://rfc.archlinux.page/0040-license-package-sources/",
+          "read": true,
+          "finding": "Read 2026-12-22. RFC 40: Arch licenses its package sources (PKGBUILDs, descriptions included) under 0BSD, which asks for nothing in return. RFC 52 (2025) treats it as in force. For the AUR it only makes 0BSD a condition for moving to the official repositories."
         }
       ]
     },
     "rpm-fedora": {
-      "verdict": "low-risk-no-terms",
-      "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
       "attribution": null,
-      "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "fieldLicense": "MIT without attribution by default on the spec files the summaries come from, unless one says otherwise.",
       "evidence": [
         {
           "url": "https://dl.fedoraproject.org/pub/fedora",
@@ -617,18 +634,19 @@
           "finding": "Fedora: public package index made for package managers. No terms on reusing its metadata found."
         },
         {
-          "url": "https://docs.fedoraproject.org/en-US/legal/",
-          "read": false,
-          "finding": "Blocked by an anti-bot page, not read."
+          "url": "https://gitlab.com/fedora/legal/fedora-legal-docs/-/raw/main/modules/ROOT/pages/misc.adoc",
+          "read": true,
+          "finding": "Read 2026-12-22 (source of docs.fedoraproject.org/en-US/legal/misc/). Unless a spec file says otherwise, it is available under the MIT license, to the extent it is copyrightable, and that default is equivalent to MIT No Attribution."
         }
       ]
     },
     "rpm-fedora-appstream": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": "Depends on each app's metadata_license, which we don't keep.",
       "fieldLicense": "Per app: permissive metadata_license. Screenshots and icons: no license stated; we keep their URLs.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. The longer descriptions are upstream AppStream text, which must carry a permissive metadata_license.",
       "evidence": [
         {
           "url": "https://www.freedesktop.org/software/appstream/docs/chap-Metadata.html",
@@ -698,9 +716,10 @@
     "rpm-rpmfusion": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Each package's own license; no license stated for the index itself.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. We asked on its developers' mailing list on 2026-11-10 and have no answer recorded; we won't press busy maintainers for one.",
       "evidence": [
         {
           "url": "https://download1.rpmfusion.org/free/fedora",
@@ -767,9 +786,10 @@
     "vendor-repos": {
       "verdict": "low-risk-no-terms",
       "automatedFetch": "public-mirror-no-terms",
-      "publicStorage": "unclear",
+      "publicStorage": "public-index",
       "attribution": null,
       "fieldLicense": "Vendor-written package text, often for proprietary software. Not audited vendor by vendor.",
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request.",
       "evidence": [
         {
           "url": "https://github.com/tuxery/catalog/blob/main/src/sources/vendor-repos/vendors.ndjson",

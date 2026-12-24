@@ -3,5 +3,15 @@
     "appId": "gimp",
     "name": "GIMP",
     "reason": "Flathub and Snapcraft list it as \"GNU Image Manipulation Program\", the expansion of its acronym; the project itself, its website (gimp.org) and AppImageHub all call it GIMP."
+  },
+  {
+    "appId": "pacman-aur:mc-git",
+    "name": "Midnight Commander",
+    "reason": "The AppStream feed names the package after its editor's desktop entry (\"Midnight Commander editor\"); the package is the whole file manager, called Midnight Commander on midnight-commander.org."
+  },
+  {
+    "appId": "pacman-aur:mate-control-center-git",
+    "name": "MATE Control Center",
+    "reason": "The AppStream feed names the package after one of its tools (\"MATE Font Viewer\"); the package is the MATE desktop's Control Center."
   }
 ]

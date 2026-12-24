@@ -1,0 +1,17 @@
+[
+  {
+    "host": "nsnake.alexdantas.net",
+    "replacement": "https://github.com/alexdantas/nSnake",
+    "reason": "The author's domain expired and now redirects to unrelated ad pages (checked 2026-12-25). The author's GitHub repository is the project's remaining page."
+  },
+  {
+    "host": "rdesktop.org",
+    "replacement": "https://github.com/rdesktop/rdesktop",
+    "reason": "The domain now shows a parking page (checked 2026-12-25). The project's GitHub repository is its remaining page."
+  },
+  {
+    "host": "clawrun.sh",
+    "replacement": "https://www.zeroclaw.com/",
+    "reason": "The ZeroClaw snap links ClawRun, another project that deploys ZeroClaw agents. ZeroClaw's own site is zeroclaw.com (checked 2026-12-25)."
+  }
+]

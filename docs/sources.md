@@ -6,6 +6,31 @@ Status here should stay in sync with the "connector" cards on the
 [Tuxery GitHub Project](https://github.com/orgs/tuxery/projects/1) — this
 table is the map, the Project is the tracked work.
 
+## When we ask a source
+
+Maintainers are few and already get too much mail, much of it caused by AI.
+So we read the terms first, and write only when the answer changes what we
+do (owner decision, 2026-12-24). A source is **validated** by one of:
+
+1. **Its license or terms**, read by us, allow the use. No message.
+2. **A written yes** from the people who run it.
+3. **A public index with no license**, made to be downloaded by package
+   managers (`publicStorage: "public-index"`), if we read it lightly (about
+   once a week, whole files, no per-package calls), keep facts and short
+   descriptions, and remove a source's data on request. Longer AppStream
+   descriptions are fine too: AppStream requires a permissive
+   `metadata_license` on them. No message.
+
+We do ask first when a source's terms or robots.txt forbid what we'd do, when
+reading it means many requests to a small service, or when it holds
+people's own writing under no license. One message, one follow-up at most;
+silence isn't a yes. Prefer a route that costs the source nothing: a GitHub
+mirror, a published dump, Wikidata.
+
+Every case is recorded, with what we read and when, in
+[`config/source-terms.json`](../config/source-terms.json), which
+tuxery.store shows on each source's page.
+
 ## Support matrix
 
 | #   | Source                | Component            | Format     | Count   | Exhaustive? | Status      | Notes |
@@ -101,7 +126,7 @@ because a paragraph per cell made the table unreadable.
    repository's git history.
 
    - **The list, about 48 requests.** `api/v1/snaps/search?scope=wide&
-confinement=strict,classic`, unlike v2's `find`, is paged: 47 pages of 250
+     confinement=strict,classic`, unlike v2's `find`, is paged: 47 pages of 250
      (the server's ceiling) held 11,583 snaps on 2026-11-09, with the listing's
      rich fields, no extra call needed (the publisher and whether Canonical
      verified them, the Markdown description, the SPDX-ish license, icon,
@@ -203,7 +228,7 @@ confinement=strict,classic`, unlike v2's `find`, is paged: 47 pages of 250
    its 68,755 packages (~37%). Real bug found in the process: `Tag:`
    commonly wraps across a continuation line (e.g.
    `Tag: game::strategy, ..., role::program,\n uitoolkit::sdl, ...,
-use::gameplaying`), which `_shared/deb822.ts`'s field map silently
+   use::gameplaying`), which `_shared/deb822.ts`'s field map silently
    truncated to whatever fit on the first line — correct behavior for
    `Description` (exactly the short summary wanted there) but wrong for
    `Tag`. Fixed via `parseDeb822Stanzas`, a new export alongside the
@@ -213,7 +238,7 @@ use::gameplaying`), which `_shared/deb822.ts`'s field map silently
    `deb-debian/fetch.ts` then flags the `game::*` facet and the
    cross-cutting `use::gameplaying` tag. Verified against the refreshed
    live cache: 790 of 69,843 Debian packages now carry `hasGameCategory:
-true`.
+   true`.
 9. **Ubuntu** (main + universe + restricted + multiverse) — same deb822
    mechanism as Debian (it's a derivative), amd64 only, current stable
    suite only (resolute/26.04 as of writing — resolved live via
@@ -304,7 +329,7 @@ true`.
     Fedora do (packages are "fat", headers/libs/binaries all in one
     `.txz`), so the existing name-pattern filter has far less to catch —
     its package "series" (the short component code in `PACKAGE
-LOCATION`, e.g. `l` for libraries, `kde`, `y` for games) is a real
+    LOCATION`, e.g. `l` for libraries, `kde`, `y` for games) is a real
     signal where the name alone isn't. Two trees are fetched: `-current`
     (rolling, the default line) and `slackware64-15.0`, the numbered stable
     release, as track `15.0` (tuxery/catalog#67). `src/sources/slackware/fetch.ts`.
@@ -487,7 +512,8 @@ research writeup.
     does (about 1,400 requests a week). `REFRESHERS` calls nothing, and
     `WITHHELD_SOURCES` keeps every GOG package out of the dataset: a game
     that other sources also carry stays listed without its GOG option, a
-    GOG-only one is not listed. Until GOG answers (config/source-terms.json).
+    GOG-only one is not listed. If GOG hasn't answered by 2027-01-15, the
+    source and its cache are removed (config/source-terms.json).
 24. **Lutris** — lutris.net/api/installers, real, public, unauthenticated.
     Its `/api/games` endpoint (347k+ entries) looked more promising at
     first glance but turned out to be mostly an IGDB mirror — most
@@ -506,7 +532,7 @@ research writeup.
     methods for the same game, not different games), the first one kept.
     No separate game description exists either — the closest available
     text is the chosen installer's own description (e.g. `Play
-"RollerCoaster Tycoon 2" CD edition on Linux!"`), which is what gets
+    "RollerCoaster Tycoon 2" CD edition on Linux!"`), which is what gets
     used. `src/sources/lutris/fetch.ts`.
 
     Real bug, found live (2026-08-25): `normalize.ts` used to set
@@ -550,7 +576,7 @@ research writeup.
     between weekly refreshes, and it wouldn't do anything a `homepage`
     link pointing at pCloud's own install page doesn't already do. A
     separate `Evaluate Portable Linux Apps (portable-linux-apps.github.io)
-as a second AppImage source` card was investigated and rejected for
+    as a second AppImage source` card was investigated and rejected for
     the general case (its `apps.json` has no download URL at all; the
     real installer is `ivan-hc/AM`, which resolves each app's download by
     running a bespoke third-party shell script per app — no safe,
@@ -711,7 +737,7 @@ as a second AppImage source` card was investigated and rejected for
     use, but names, summaries and versions are written by its uploaders
     and can't be relicensed. Its cache is therefore not in this repository
     but in the private `tuxery/source-cache` (`src/sources/_shared/
-cache-path.ts`), the data is never part of an open-data export, and no
+    cache-path.ts`), the data is never part of an open-data export, and no
     (signed, expiring) download URL is kept. Without that checkout
     the source reads as empty; a remote `pnpm seed` refuses to publish
     without it rather than deleting its apps. The 72 store categories map to
@@ -738,7 +764,7 @@ cache-path.ts`), the data is never part of an open-data export, and no
     (formulae.brew.sh/docs/api/): `api/formula.json` (every formula of
     homebrew/core, 8,731 on 2026-11-15) and `api/cask.json` (every cask of
     homebrew/cask, 7,834), plus `api/analytics/install-on-request/
-homebrew-core/30d.json` for popularity: three GETs a week, no
+    homebrew-core/30d.json` for popularity: three GETs a week, no
     per-package request. No terms or rate limit on the API page,
     robots.txt disallows nothing, both repositories are BSD-2-Clause (the
     notices ship in `src/sources/cache/LICENSES/`, see

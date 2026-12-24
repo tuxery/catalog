@@ -29,6 +29,13 @@ describe("config/source-terms.json", () => {
     expect(new Set(forbidden)).toEqual(RESTRICTED_SOURCES);
   });
 
+  it("settles every source's public storage (docs/sources.md, 'When we ask a source')", () => {
+    const unsettled = Object.entries(terms.sources)
+      .filter(([, r]) => !["allowed", "public-index", "forbidden"].includes(r.publicStorage))
+      .map(([source]) => source);
+    expect(unsettled).toEqual([]);
+  });
+
   it("agrees with WITHHELD_SOURCES on whose terms forbid collecting the data", () => {
     const forbidden = Object.entries(terms.sources)
       .filter(([, record]) => record.automatedFetch === "forbidden-by-text")

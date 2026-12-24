@@ -289,6 +289,9 @@ terms in code, config, comments and cards.
   `turso auth api-tokens mint turso-stats --org tuxery --read-only`. To
   find _which_ query is expensive, use the Turso CLI's `db inspect`
   subcommand with `--queries` — the Platform API has no per-query route.
+- Don't suggest writing to a source's maintainers by default: read its terms
+  first, and follow "When we ask a source" in
+  [`docs/sources.md`](docs/sources.md).
 - Don't wire real upstream network calls into a `src/sources` connector as
   a side effect of unrelated work — per-source rate limits, caching, and
   error handling need deliberate design (see `flathub/fetch.ts` for the

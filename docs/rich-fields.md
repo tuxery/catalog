@@ -75,6 +75,26 @@ group's representative (`SOURCE_PRIORITY` in `enrich/index.ts`);
 `popularity`, `installsTotal` and `storeCollections` aggregate every
 package instead of picking one.
 
+### Screenshots
+
+`config/enrich-screenshots.json` adds to what the sources give, one entry
+per app and action:
+
+- `use` shows images linked from the project's own page. A human's pick
+  replaces the source's set. An LLM's find (`addedBy: "llm"`) only fills
+  an app that has none, since a wrong image is worse than no image.
+- `hide` drops wrong images from a source, some or all of them.
+- `none` records a search without result, so the next one skips the app.
+
+Images come from the project's own site or repository, linked and never
+copied, and are removed on request. A doubtful one waits for a human
+instead of being published with a warning.
+
+`screenshotsOrigin` says where the shown set comes from: `{ source }` for
+a catalog source, `{ page }` for an override, plus `automatic` while no
+human has looked at an LLM's find. It names the place, not "the
+publisher": a store listing isn't always the developer's own.
+
 ### License
 
 Upstream's own declaration (`<project_license>`) beats the packagers',

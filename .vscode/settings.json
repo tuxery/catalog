@@ -17,6 +17,10 @@
       "url": "./src/curator/enrich/enrich-app-store-tags.schema.json"
     },
     {
+      "fileMatch": ["/config/enrich-screenshots.json"],
+      "url": "./src/curator/enrich/enrich-screenshots.schema.json"
+    },
+    {
       "fileMatch": ["/config/match-force.json"],
       "url": "./src/curator/match/match-force.schema.json"
     },

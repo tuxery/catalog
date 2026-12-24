@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "oneOf": [
+      {
+        "type": "object",
+        "properties": {
+          "appId": {
+            "type": "string",
+            "description": "The app's catalog id, as in its page URL, e.g. \"gimp\"."
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+            "description": "The day the images (or their absence) were last checked."
+          },
+          "model": {
+            "description": "The model that searched, when an LLM did.",
+            "type": "string"
+          },
+          "action": {
+            "type": "string",
+            "const": "use",
+            "description": "Show these images. A human's pick replaces any source's; an LLM's find only fills an app no source has screenshots for."
+          },
+          "images": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "description": "Direct links to the images, in display order. For a repository, pin the commit: a branch link breaks when the file moves."
+          },
+          "page": {
+            "type": "string",
+            "format": "uri",
+            "description": "The project's own page the images are shown on, credited under them."
+          },
+          "addedBy": {
+            "type": "string",
+            "enum": ["human", "llm"],
+            "description": "Who picked the images."
+          },
+          "reviewed": {
+            "description": "Set to true once a human has looked at an LLM's find: the site stops saying it was found automatically. Its rank doesn't change.",
+            "type": "boolean"
+          }
+        },
+        "required": ["appId", "checkedOn", "action", "images", "page", "addedBy"],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "appId": {
+            "type": "string",
+            "description": "The app's catalog id, as in its page URL, e.g. \"gimp\"."
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+            "description": "The day the images (or their absence) were last checked."
+          },
+          "model": {
+            "description": "The model that searched, when an LLM did.",
+            "type": "string"
+          },
+          "action": {
+            "type": "string",
+            "const": "hide",
+            "description": "Never show these images, whatever source they come from."
+          },
+          "images": {
+            "description": "The images to drop, as the source links them. Leave out to drop all of them.",
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            }
+          },
+          "reason": {
+            "type": "string",
+            "description": "What is wrong with them — required so it's auditable later."
+          }
+        },
+        "required": ["appId", "checkedOn", "action", "reason"],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "appId": {
+            "type": "string",
+            "description": "The app's catalog id, as in its page URL, e.g. \"gimp\"."
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+            "description": "The day the images (or their absence) were last checked."
+          },
+          "model": {
+            "description": "The model that searched, when an LLM did.",
+            "type": "string"
+          },
+          "action": {
+            "type": "string",
+            "const": "none",
+            "description": "Searched, nothing usable found: the next search round skips this app."
+          }
+        },
+        "required": ["appId", "checkedOn", "action"],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "title": "Enrich: screenshots",
+  "description": "Screenshots picked by hand or found by an LLM on a project's own pages, source images to hide, and apps already searched without result. Only links are kept, never the images."
+}

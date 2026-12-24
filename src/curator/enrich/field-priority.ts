@@ -169,6 +169,15 @@ export function pickRichField<T>(
   return best === undefined ? undefined : getField(best);
 }
 
+/** One source's whole screenshot set, with that source to credit it. */
+export function pickScreenshots(
+  packages: SourcedPackage[],
+): Pick<CatalogApp, "screenshots" | "screenshotsOrigin"> {
+  const [best] = rankedCandidates("screenshots", packages, (pkg) => pkg.screenshots);
+  if (best === undefined) return {};
+  return { screenshots: best.screenshots, screenshotsOrigin: { source: best.source } };
+}
+
 /** What sources put in a license field when they don't know it — a real license, even "custom" or a `LicenseRef-`, never matches. */
 const LICENSE_PLACEHOLDER =
   /^(?:unknown|unset|other(?: open source)?|none|n\/?a|noassertion|unspecified)$/i;

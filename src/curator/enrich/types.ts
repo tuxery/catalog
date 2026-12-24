@@ -3,6 +3,7 @@ import type { HiddenType } from "./category";
 import type { Companion, CompanionKind, Relation } from "../family/types";
 import type { AgeBracket } from "./age-bracket";
 import type { DataConfidence } from "./data-confidence";
+import type { ScreenshotsOrigin } from "./screenshot-overrides";
 
 /**
  * The unified app record the website consumes — one per `MatchedApp`
@@ -142,8 +143,10 @@ export interface CatalogApp {
   languages?: string[];
   /** Flathub's download size in bytes (`/api/v2/summary/<appId>`, the `stable` branch's `download_size`). Distros' installed sizes stay per package (`SourcedPackage.installedSizeBytes`): they measure something else. */
   approxSizeBytes?: number;
-  /** Screenshot image URLs — populated by Flathub/AppCenter's AppStream `<screenshots>`. */
+  /** Screenshot image URLs: one source's whole set (`FIELD_PRIORITY`), or `config/enrich-screenshots.json`'s. */
   screenshots?: string[];
+  /** Where `screenshots` come from: the source, or the project page an override took them from. Set exactly when `screenshots` is. */
+  screenshotsOrigin?: ScreenshotsOrigin;
   /** Video files, one per screenshot that has one — see `SourcedPackage.videos`. */
   videos?: string[];
   /**

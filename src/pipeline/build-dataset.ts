@@ -7,6 +7,10 @@ import {
   type CatalogApp,
 } from "../curator";
 import { applyDisplayNames, loadDisplayNames } from "../curator/enrich/display-name";
+import {
+  applyScreenshotOverrides,
+  loadScreenshotOverrides,
+} from "../curator/enrich/screenshot-overrides";
 import type { LlmClassificationEntry } from "../curator/enrich/llm-classifications";
 import {
   readGithubStars,
@@ -74,6 +78,7 @@ export async function buildDataset(options: BuildDatasetOptions = {}): Promise<D
   );
   // Before families: companion and relation signals read the product's name.
   applyDisplayNames(enriched, loadDisplayNames());
+  applyScreenshotOverrides(enriched, loadScreenshotOverrides());
   const families = attachFamilies(enriched, [...addons, ...filteredOut]);
   const visible = families.filter((app) => !app.excluded && !app.companionOf);
   // Only published apps get stars; everything else pointing to the same

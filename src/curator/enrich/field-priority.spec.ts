@@ -8,6 +8,7 @@ import {
   pickLicense,
   pickReleases,
   pickRichField,
+  pickScreenshots,
 } from "./field-priority";
 
 function pkg(overrides: Partial<SourcedPackage>): SourcedPackage {
@@ -19,6 +20,23 @@ function pkg(overrides: Partial<SourcedPackage>): SourcedPackage {
     ...overrides,
   };
 }
+
+describe("pickScreenshots", () => {
+  it("credits the source the whole set comes from", () => {
+    const packages = [
+      pkg({ source: "flatpak-flathub", screenshots: [] }),
+      pkg({ source: "gog", screenshots: ["https://gog/1.png"] }),
+    ];
+    expect(pickScreenshots(packages)).toEqual({
+      screenshots: ["https://gog/1.png"],
+      screenshotsOrigin: { source: "gog" },
+    });
+  });
+
+  it("gives neither when no source has any", () => {
+    expect(pickScreenshots([pkg({})])).toEqual({});
+  });
+});
 
 describe("pickRichField", () => {
   it("follows the field's own order, not the representative's", () => {

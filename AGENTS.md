@@ -101,7 +101,10 @@ an outside service (`scripts/classify-llm.ts` and `scripts/triage-llm.ts` skip a
 such a package, `hasRestrictedPackage`, and `pnpm sample` leaves it out). One
 exception, approved by the owner on 2026-11-18: `pnpm classify-llm
 --restricted-category` sends a To Classify app's name and description to the
-LLM to get its type and category, and keeps nothing else (no `reason`). Moving
+LLM to get its type and category, and keeps nothing else (no `reason`). A
+second one, approved on 2026-12-24: the search for official screenshots
+(`config/enrich-screenshots.json`) may give an LLM such an app's name and
+homepage, never its description. Moving
 a source doesn't clean what is already public: its file stays in this
 repository's git history, and hand-written `config/` reasons may quote it.
 

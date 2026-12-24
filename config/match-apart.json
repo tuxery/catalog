@@ -3047,5 +3047,204 @@
       }
     ],
     "reason": "openSUSE's freeciv AppStream lists only Freeciv's ruleset editor and server (grouped with the ruleset editor in match-force.json), not the game the other freeciv packages install. Found by the homepage's all-ages games row (2026-11-17), where the game showed as \"Freeciv ruleset editor\"."
+  },
+  {
+    "a": [
+      {
+        "source": "lutris",
+        "appId": "nox-gog-opennox"
+      }
+    ],
+    "b": [
+      {
+        "source": "deb-debian",
+        "appId": "nox"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "nox"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "nox"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "nox"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "dev-python/nox"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "nox"
+      }
+    ],
+    "reason": "Lutris's is the 2000 game Nox (OpenNox engine); the distributions' are the Python test tool and nixpkgs' Nix helper. Found by the 2026-12-24 screenshot search."
+  },
+  {
+    "a": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "nox"
+      }
+    ],
+    "b": [
+      {
+        "source": "deb-debian",
+        "appId": "nox"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "nox"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "nox"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "nox"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "dev-python/nox"
+      }
+    ],
+    "reason": "nixpkgs' nox is madjar's Nix package helper; the others are the Python test automation tool (nox.thea.codes)."
+  },
+  {
+    "a": [
+      {
+        "source": "lutris",
+        "appId": "z-zod-engine-appimage"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "z-git"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "z"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "z"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "z"
+      }
+    ],
+    "reason": "Lutris's is the 1996 strategy game Z (Zod Engine); the distributions' are shell tools. Found by the 2026-12-24 screenshot search."
+  },
+  {
+    "a": [
+      {
+        "source": "rpm-opensuse",
+        "appId": "z"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "z-git"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "z"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "z"
+      }
+    ],
+    "reason": "openSUSE's z is Kinzler's compression front end; the others are rupa's directory jump list."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "diff-pdf-git"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "diff-pdf"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "diff-pdf"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "diff-pdf"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "diff-pdf"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "diff-pdf"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "diff-pdf"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "diff-pdf"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "app-text/diff-pdf"
+      }
+    ],
+    "b": [
+      {
+        "source": "deb-debian",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "pacman-arch-appstream",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "deb-debian-appstream",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "deb-ubuntu-appstream",
+        "appId": "diffpdf"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "app-text/diffpdf"
+      }
+    ],
+    "reason": "diff-pdf is vslavik's tool, DiffPDF is Qtrac's Qt application: two programs whose names normalize to the same one. Found by the 2026-12-24 screenshot search."
   }
 ]

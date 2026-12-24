@@ -442,5 +442,4237 @@
     "appId": "pacman-aur:xfce4-panel-git",
     "action": "none",
     "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:marco-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mate-desktop/mate-desktop.org/6f6ce4b81a93d2802b27963c3832f2cf05e0f6a8/static/images/screenshot.jpg"
+    ],
+    "page": "https://mate-desktop.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:matlab",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mathworks/matlab-proxy/5dba3bf07bddac29a9cd77d8f8e9a83e9075fb73/img/MATLAB_Desktop.png"
+    ],
+    "page": "https://github.com/mathworks/matlab-proxy",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "minicom",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "minio",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:mplayer",
+    "action": "use",
+    "images": ["https://mplayerhq.hu/images/screenshots/gui-preview-01.jpg"],
+    "page": "https://mplayerhq.hu/design7/screen.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nbsdgames-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/abakh/junk/86dd720b725aac33f0b7eb5a3ed2c07006e2a7ab/newer_screenshot.png"
+    ],
+    "page": "https://github.com/abakh/nbsdgames",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:notmuch",
+    "action": "use",
+    "images": [
+      "https://notmuchmail.org/screenshots/notmuch-hello.png",
+      "https://notmuchmail.org/screenshots/notmuch-help.png"
+    ],
+    "page": "https://notmuchmail.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:onboard",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/onboard-osk/onboard/09aa3bd9be8901f2d1bcac4034fefcd1393d4de9/Onboard.gif",
+      "https://raw.githubusercontent.com/onboard-osk/onboard/09aa3bd9be8901f2d1bcac4034fefcd1393d4de9/help/C/figures/onboard_compact_nightshade_prediction.png"
+    ],
+    "page": "https://github.com/onboard-osk/onboard",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:onedriver",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pacman-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pdfsam",
+    "action": "use",
+    "images": [
+      "https://pdfsam.org/imgs/features/basic-merge-pdf.webp",
+      "https://pdfsam.org/imgs/features/basic-split-by-size.webp",
+      "https://raw.githubusercontent.com/torakiki/pdfsam/bb49b8710d1605da8e6cdc3d723d967af485c1ef/pdfsam-docs/graphics/pdfsam-merge.gif"
+    ],
+    "page": "https://pdfsam.org/pdfsam-basic/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "peco",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/peco/peco.github.io/0f7400290a6c75784ae02c23d76645001d5d97ee/images/peco-demo-multiple-selection.gif",
+      "https://raw.githubusercontent.com/peco/peco.github.io/0f7400290a6c75784ae02c23d76645001d5d97ee/images/peco-demo-multiple-queries.gif"
+    ],
+    "page": "https://github.com/peco/peco",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:juce-tools",
+    "action": "use",
+    "images": [
+      "https://juce.com/wp-content/uploads/2024/12/tutorial_new_projucer_project_screenshot2.png",
+      "https://juce.com/wp-content/uploads/2024/12/tutorial_new_projucer_project_screenshot1.png"
+    ],
+    "page": "https://juce.com/tutorials/tutorial_new_projucer_project/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pasystray-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:qlipper",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:rage-git",
+    "action": "use",
+    "images": [
+      "https://www.enlightenment.org/_media/aa/shot-2021-12-21_14-52-41.png",
+      "https://www.enlightenment.org/_media/aa/shot-2021-12-21_14-53-38.png",
+      "https://www.enlightenment.org/_media/aa/shot-2021-12-21_14-51-02.png"
+    ],
+    "page": "https://www.enlightenment.org/about-rage",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:raysession",
+    "action": "use",
+    "images": [
+      "https://codeberg.org/Houston4444/RaySession/raw/commit/dd7721597139b7b1c97357130e9553ff91d4433c/resources/screenshots/Screenshot_20211203_173011.png",
+      "https://codeberg.org/Houston4444/RaySession/raw/commit/dd7721597139b7b1c97357130e9553ff91d4433c/resources/screenshots/Screenshot_20211203_162333.png"
+    ],
+    "page": "https://codeberg.org/Houston4444/RaySession",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:ricochet",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:rxvt-unicode-cvs",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:sakura",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:snapper-gui-git",
+    "action": "use",
+    "images": ["https://i.imgur.com/ck9indK.png"],
+    "page": "https://github.com/ricardomv/snapper-gui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:stoken-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:subtitleeditor",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/kitone/subtitleeditor/bc5de25468f24cd7d1cfc35b8a227702381b436b/docs/screenshoot.png"
+    ],
+    "page": "https://github.com/kitone/subtitleeditor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:synapse",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:remind",
+    "action": "use",
+    "images": [
+      "https://dianne.skoll.ca/imgs/tkremind-light.png",
+      "https://dianne.skoll.ca/imgs/tkremind-dark.png"
+    ],
+    "page": "https://dianne.skoll.ca/projects/remind/screenshot.php",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:toxic-git",
+    "action": "use",
+    "images": ["https://tox.chat/theme/img/client/toxic_linux.png"],
+    "page": "https://tox.chat/clients.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mintstick",
+    "action": "use",
+    "images": [
+      "https://linuxmint-installation-guide.readthedocs.io/en/latest/_images/mintstick.png"
+    ],
+    "page": "https://linuxmint-installation-guide.readthedocs.io/en/latest/burn.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "uxplay",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:visualvm-git",
+    "action": "use",
+    "images": ["https://visualvm.github.io/images/visualvm_screenshot_20.png"],
+    "page": "https://visualvm.github.io/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vulkan-caps-viewer-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/SaschaWillems/VulkanCapsViewer/a156fd2f482533915cef2fb3443900ab54da8e21/images/windows.png"
+    ],
+    "page": "https://github.com/SaschaWillems/VulkanCapsViewer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nethack-x11",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xfce4-terminal-git",
+    "action": "use",
+    "images": [
+      "https://docs.xfce.org/_media/apps/xfce4-terminal/terminal-multiple-tabs.png",
+      "https://docs.xfce.org/_media/apps/xfce4-terminal/terminal-preferences-appearance.png"
+    ],
+    "page": "https://docs.xfce.org/apps/xfce4-terminal/getting-started",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:gpsd",
+    "action": "use",
+    "images": ["https://gpsd.io/gpsd1.png"],
+    "page": "https://gpsd.io/xgps-sample.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:xjadeo",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/x42/xjadeo/cc977680758a58ed35a4ee9e9408fa31bd9a4de7/doc/static/ss3.jpg"
+    ],
+    "page": "https://github.com/x42/xjadeo/tree/cc977680758a58ed35a4ee9e9408fa31bd9a4de7/doc/static",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:yubikey-manager",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:alsa-utils-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "appimagehub:2127170",
+    "action": "use",
+    "images": ["https://encroissant.org/showcase.webp"],
+    "page": "https://encroissant.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "appimagehub:1663159",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/artemsen/swayimg/9d4724fe3d3bd9a5e5952d2334983982f1c5678a/.github/viewer.png"
+    ],
+    "page": "https://github.com/artemsen/swayimg",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:print-manager",
+    "action": "use",
+    "images": ["https://cdn.kde.org/screenshots/print-manager/print-manager.png"],
+    "page": "https://invent.kde.org/plasma/print-manager",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:spacebar",
+    "action": "use",
+    "images": [
+      "https://plasma-mobile.org/2021/12/07/plasma-mobile-gear-21-12/spacebar2.png",
+      "https://plasma-mobile.org/2021/12/07/plasma-mobile-gear-21-12/spacebar3.png"
+    ],
+    "page": "https://plasma-mobile.org/2021/12/07/plasma-mobile-gear-21-12/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cmatrix-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/abishekvashok/cmatrix/5c082c64a1296859a11bee60c8c086655953a416/data/img/capture_bold_font.png",
+      "https://raw.githubusercontent.com/abishekvashok/cmatrix/5c082c64a1296859a11bee60c8c086655953a416/data/img/capture_orig.gif"
+    ],
+    "page": "https://github.com/abishekvashok/cmatrix",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:atop",
+    "action": "use",
+    "images": [
+      "https://www.atoptool.nl/images/screenshots/barmode.png",
+      "https://www.atoptool.nl/images/screenshots/memory.png",
+      "https://www.atoptool.nl/images/screenshots/generic.png"
+    ],
+    "page": "https://www.atoptool.nl/screenshots.php",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "atuin",
+    "action": "use",
+    "images": ["https://atuin-demos.pages.dev/search-dark.webp"],
+    "page": "https://github.com/atuinsh/atuin",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:awesome-git",
+    "action": "use",
+    "images": ["https://awesomewm.org/images/screen.png"],
+    "page": "https://awesomewm.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mtr-git",
+    "action": "use",
+    "images": [
+      "https://www.bitwizard.nl/mtr/mtr-text.gif",
+      "https://www.bitwizard.nl/mtr/mtr-graphical.gif"
+    ],
+    "page": "https://www.bitwizard.nl/mtr/screenshots.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:testdisk-git",
+    "action": "use",
+    "images": [
+      "https://www.cgsecurity.org/mw/images/First_results.png",
+      "https://www.cgsecurity.org/mw/images/Menus.png"
+    ],
+    "page": "https://www.cgsecurity.org/wiki/TestDisk_Step_By_Step",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ai-chat-bin",
+    "action": "use",
+    "images": ["https://www.chatbar.top/_next/static/media/screenshot-full.a6ed1601.jpg"],
+    "page": "https://www.chatbar.top/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "zeroclaw",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "cline",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/cline/cline/9989d14323e87ca176c90916100e9437751b9129/docs/assets/clinepass/clinepass-cli.png",
+      "https://raw.githubusercontent.com/cline/cline/9989d14323e87ca176c90916100e9437751b9129/docs/assets/clinepass/clinepass-ide-extension.png"
+    ],
+    "page": "https://github.com/cline/cline/tree/9989d14323e87ca176c90916100e9437751b9129/docs/assets",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:calamares",
+    "action": "use",
+    "images": [
+      "https://calamares.codeberg.page/images/2020/neon_welcome.webp",
+      "https://calamares.codeberg.page/images/2023/kaos_summary.webp",
+      "https://calamares.codeberg.page/images/2020/arco_netinstall.webp"
+    ],
+    "page": "https://calamares.codeberg.page/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fuzzel-git",
+    "action": "use",
+    "images": [
+      "https://codeberg.org/dnkl/fuzzel/raw/commit/613c38a8ee01632b63d1954e5037ca6a8a3fa82d/doc/screenshot.png"
+    ],
+    "page": "https://codeberg.org/dnkl/fuzzel",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kew-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "colmap",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:ispell",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:cscope",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cubyz",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/PixelGuys/Cubyz-Wiki/40fb2ce23cf98c330757fd6d1ed5921e70a110d5/docs/images/screenshots/screenshot1.png",
+      "https://raw.githubusercontent.com/PixelGuys/Cubyz-Wiki/40fb2ce23cf98c330757fd6d1ed5921e70a110d5/docs/images/screenshots/screenshot3.png"
+    ],
+    "page": "https://github.com/PixelGuys/Cubyz-Wiki/tree/40fb2ce23cf98c330757fd6d1ed5921e70a110d5/docs/images/screenshots",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ace-of-penguins",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ncdu-git",
+    "action": "use",
+    "images": [
+      "https://dev.yorhel.nl/img/ncdudone-2.png",
+      "https://dev.yorhel.nl/img/ncduconfirm-2.png"
+    ],
+    "page": "https://dev.yorhel.nl/ncdu/scr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "openshell",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/NVIDIA/OpenShell/fb8147069f8dbfb023206bc1dc02fe3bd20bbf72/fern/assets/images/openshell-terminal.png"
+    ],
+    "page": "https://github.com/NVIDIA/OpenShell/blob/fb8147069f8dbfb023206bc1dc02fe3bd20bbf72/fern/assets/images/openshell-terminal.png",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xfce4-screensaver-git",
+    "action": "use",
+    "images": [
+      "https://docs.xfce.org/_media/apps/xfce4-screensaver/xfce4-screensaver-preferences-screensaver-tab.png",
+      "https://docs.xfce.org/_media/apps/xfce4-screensaver/xfce4-screensaver-unlock-dialog.png"
+    ],
+    "page": "https://docs.xfce.org/apps/xfce4-screensaver/start",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xfce4-session-git",
+    "action": "use",
+    "images": [
+      "https://docs.xfce.org/_media/xfce/xfce4-session/xfce4-session-preferences-autostart.png",
+      "https://docs.xfce.org/_media/xfce/xfce4-session/xfce4-session-preferences-general.png"
+    ],
+    "page": "https://docs.xfce.org/xfce/xfce4-session/preferences",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xfce4-settings-git",
+    "action": "use",
+    "images": [
+      "https://docs.xfce.org/_media/xfce/xfce4-settings/display-multi.png",
+      "https://docs.xfce.org/_media/xfce/xfce4-settings/appearance1.png"
+    ],
+    "page": "https://docs.xfce.org/xfce/xfce4-settings/display",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xfwm4-git",
+    "action": "use",
+    "images": [
+      "https://cdn.xfce.org/about/screenshots/4.20-1.png",
+      "https://docs.xfce.org/_media/xfce/xfwm4/xfwm4-settings-style.png",
+      "https://docs.xfce.org/_media/xfce/xfwm4/xfwm4-tweaks-compositor.png"
+    ],
+    "page": "https://docs.xfce.org/xfce/xfwm4/preferences",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dokuwiki-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:duc",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/zevv/duc/c42b0382f17b65a9b1a98fde384d1abb6de677e3/img/ui.png"
+    ],
+    "page": "https://duc.zevv.nl/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dupeguru",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:woof",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_basic.png",
+      "https://raw.githubusercontent.com/wiki/fabiangreffrath/woof/images/gamepad_weapon_slots.png"
+    ],
+    "page": "https://github.com/fabiangreffrath/woof/wiki/Gamepad",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fluxbox-git",
+    "action": "use",
+    "images": [
+      "https://fluxbox.org/screenshots/screenshot_zan.png",
+      "https://fluxbox.org/screenshots/screenshot_bobbens.png"
+    ],
+    "page": "https://fluxbox.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:katana",
+    "action": "use",
+    "images": [
+      "https://www.foundry.com/sites/default/files/styles/hero_1440_x_825_/public/2020-10/k4_artist_01_04_flexibleUI.jpg?itok=jlufsbty",
+      "https://www.foundry.com/sites/default/files/styles/hero_1440_x_825_/public/2020-10/k4_lookdev_01_01_NMC.jpg?itok=DPtYBrY_",
+      "https://www.foundry.com/sites/default/files/styles/hero_1440_x_825_/public/2026-02/UsdGaffer%20node%20-%201440x825.jpg?itok=cmctw17d"
+    ],
+    "page": "https://www.foundry.com/products/katana/features",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kmscon-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:paprefs",
+    "action": "use",
+    "images": ["https://freedesktop.org/software/pulseaudio/paprefs/screenshot.png"],
+    "page": "https://freedesktop.org/software/pulseaudio/paprefs/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "designcraft",
+    "action": "use",
+    "images": ["https://getartcraft.com/images/apps/designcraft/hero.webp"],
+    "page": "https://getartcraft.com/apps/designcraft",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "effectcraft",
+    "action": "use",
+    "images": [
+      "https://getartcraft.com/images/apps/effectcraft/hero.webp",
+      "https://getartcraft.com/images/apps/effectcraft/graph-editor.webp"
+    ],
+    "page": "https://getartcraft.com/apps/effectcraft",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "lightcraft",
+    "action": "use",
+    "images": [
+      "https://getartcraft.com/images/apps/lightcraft/library.webp",
+      "https://getartcraft.com/images/apps/lightcraft/masking.webp",
+      "https://getartcraft.com/images/apps/lightcraft/hero.webp"
+    ],
+    "page": "https://getartcraft.com/apps/lightcraft",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pat-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:imv-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:w3m",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:agentgateway-bin",
+    "action": "use",
+    "images": ["https://agentgateway.dev/img/homepage/ui/llm-models.webp"],
+    "page": "https://agentgateway.dev/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:agentsview-bin",
+    "action": "use",
+    "images": [
+      "https://www.agentsview.io/docs/assets/generated/screenshots/dashboard.png",
+      "https://www.agentsview.io/docs/assets/generated/screenshots/message-viewer.png",
+      "https://www.agentsview.io/docs/assets/generated/screenshots/search-results.png"
+    ],
+    "page": "https://github.com/kenn-io/agentsview",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:airgeddon",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/40c6beb3082aaf3144e14185b79f8e7e3ec00f78/imgs/wiki/airgeddon_scrs3.png",
+      "https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/40c6beb3082aaf3144e14185b79f8e7e3ec00f78/imgs/wiki/airgeddon_scrs7.png",
+      "https://raw.githubusercontent.com/v1s1t0r1sh3r3/airgeddon/40c6beb3082aaf3144e14185b79f8e7e3ec00f78/imgs/wiki/airgeddon_scrs1.png"
+    ],
+    "page": "https://github.com/v1s1t0r1sh3r3/airgeddon/wiki",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:amdgpu_top-git",
+    "action": "use",
+    "images": [
+      "https://github.com/Umio-Yasuno/amdgpu_top/assets/53935716/e3ff372e-86f9-4b82-b3c9-910b638a3c90",
+      "https://github.com/user-attachments/assets/2e9afa33-12cc-48fd-981e-8c3c40af541b",
+      "https://github.com/Umio-Yasuno/amdgpu_top/assets/53935716/66c3fb7e-cb23-4a19-ab10-2bb9919a1a8a"
+    ],
+    "page": "https://github.com/Umio-Yasuno/amdgpu_top",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:amethyst-mod-manager",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/ChrisDKN/Amethyst-Mod-Manager/7b2ccf3695cce3267e25d5faf169f02dad4bf638/src/icons/ui.png",
+      "https://github.com/user-attachments/assets/437b40ee-9653-465f-b991-478040a14db3",
+      "https://github.com/user-attachments/assets/54931441-aae7-4c2a-ba8a-aa886bc3b961"
+    ],
+    "page": "https://github.com/ChrisDKN/Amethyst-Mod-Manager",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:amfora-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/makew0rld/amfora/0e9026b58a398bd5ef7c50b34c6117996a987925/demo-large.gif"
+    ],
+    "page": "https://github.com/makew0rld/amfora",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:anime4kcpp-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:appimagelauncher",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/TheAssassin/AppImageLauncher/589f7176db127f3836a99a1e2d24cb2668033462/resources/doc/screenshot.png"
+    ],
+    "page": "https://github.com/TheAssassin/AppImageLauncher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:arnis",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/louis-e/arnis/90be654b7cc451c45ed8eefc3d51b1f63c3e3de2/assets/git/gui.png"
+    ],
+    "page": "https://github.com/louis-e/arnis",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:atac-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Julien-cpsn/ATAC/f976ee50ec8dd81ca35f895f07f31ae5311f1db1/gifs/mqtt.gif",
+      "https://raw.githubusercontent.com/Julien-cpsn/ATAC/f976ee50ec8dd81ca35f895f07f31ae5311f1db1/gifs/websocket.gif"
+    ],
+    "page": "https://github.com/Julien-cpsn/ATAC",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:authelia",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/authelia/authelia/f3f6325190d0300312c1098ea2530b2dcb1af0a4/docs/content/blog/release-notes-4.39/passkeys.png",
+      "https://raw.githubusercontent.com/authelia/authelia/f3f6325190d0300312c1098ea2530b2dcb1af0a4/docs/content/blog/release-notes-4.39/password_2fa.png",
+      "https://raw.githubusercontent.com/authelia/authelia/f3f6325190d0300312c1098ea2530b2dcb1af0a4/docs/content/blog/release-notes-4.39/oled.png"
+    ],
+    "page": "https://github.com/authelia/authelia/tree/f3f6325190d0300312c1098ea2530b2dcb1af0a4/docs/content/blog/release-notes-4.39",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:azote",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/20579136/170864580-840e1c27-702d-40f4-a98c-a460826b805c.png"
+    ],
+    "page": "https://github.com/nwg-piotr/azote",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:b4-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/DanielLavrushin/b4/8b4be719c0565cd233ccdbcc947b325a07994907/docs/static/img/dashboard/20261003220000.png",
+      "https://raw.githubusercontent.com/DanielLavrushin/b4/8b4be719c0565cd233ccdbcc947b325a07994907/docs/static/img/discovery/20261222003900.png"
+    ],
+    "page": "https://github.com/DanielLavrushin/b4/tree/8b4be719c0565cd233ccdbcc947b325a07994907/docs/static/img",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:backlog.md",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/MrLesk/Backlog.md/828ac7ab3f74ee4949ff230015126ee97b9fc525/.github/assets/flow-dark.webp",
+      "https://raw.githubusercontent.com/MrLesk/Backlog.md/828ac7ab3f74ee4949ff230015126ee97b9fc525/.github/assets/stats-dark.webp",
+      "https://raw.githubusercontent.com/MrLesk/Backlog.md/828ac7ab3f74ee4949ff230015126ee97b9fc525/.github/assets/tui-dark.gif"
+    ],
+    "page": "https://github.com/MrLesk/Backlog.md",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:backrest",
+    "action": "use",
+    "images": [
+      "https://f000.backblazeb2.com/file/gshare/screenshots/backrest-1.11.1-dashboard.png",
+      "https://f000.backblazeb2.com/file/gshare/screenshots/backrest-1.11.1-browse-snapshot.png",
+      "https://f000.backblazeb2.com/file/gshare/screenshots/backrest-1.11.1-add-plan.png"
+    ],
+    "page": "https://github.com/garethgeorge/backrest",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:bacon",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Canop/bacon/63c3314541205cb8867c4ba8b19a5bfd4db7a65c/doc/screenshot.png",
+      "https://raw.githubusercontent.com/Canop/bacon/63c3314541205cb8867c4ba8b19a5bfd4db7a65c/website/src/img/vi-and-bacon.png"
+    ],
+    "page": "https://github.com/Canop/bacon",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:bedrock-on-linux-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Wyze3306/BedrockOnLinux/154c4f775ca5fcbae741d21d8629ce44cef09c44/screenshot.png",
+      "https://raw.githubusercontent.com/Wyze3306/BedrockOnLinux/154c4f775ca5fcbae741d21d8629ce44cef09c44/site/img/addons.webp",
+      "https://raw.githubusercontent.com/Wyze3306/BedrockOnLinux/154c4f775ca5fcbae741d21d8629ce44cef09c44/site/img/mods.webp"
+    ],
+    "page": "https://wyze3306.github.io/BedrockOnLinux/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:bemenu-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:bettbox",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch:bluetui",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:bpftop",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/jfernandez/bpftop/2e13fd5240b96a6b0e7b5d0364dcd3bc43f30864/bpftop.gif"
+    ],
+    "page": "https://github.com/jfernandez/bpftop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:broot-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Canop/broot/6b2e50923107e988784a9266b2081b9bdaa8bbe9/website/src/img/20230930-overview.png",
+      "https://raw.githubusercontent.com/Canop/broot/6b2e50923107e988784a9266b2081b9bdaa8bbe9/website/src/img/20230930-preview.png",
+      "https://raw.githubusercontent.com/Canop/broot/6b2e50923107e988784a9266b2081b9bdaa8bbe9/website/src/img/20230930-git.png"
+    ],
+    "page": "https://github.com/Canop/broot",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:bspwm-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:btdu",
+    "action": "use",
+    "images": ["https://dump.cy.md/e17c462459de465a66f2d511f3201866/btdu_0_6.png"],
+    "page": "https://github.com/CyberShadow/btdu",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:caelestia-shell",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cake-wallet",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:calibre-web",
+    "action": "use",
+    "images": [
+      "https://github.com/janeczku/calibre-web/wiki/images/main_screen.png",
+      "https://github.com/janeczku/calibre-web/wiki/images/caliblur_main_screen.png"
+    ],
+    "page": "https://github.com/janeczku/calibre-web/wiki",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cc-switch",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/farion1231/cc-switch/b87db925abab8dfcff6e5cb7df31d9a3523f9be8/assets/release-notes/v4.0.0/main-en.png",
+      "https://raw.githubusercontent.com/farion1231/cc-switch/b87db925abab8dfcff6e5cb7df31d9a3523f9be8/assets/release-notes/v4.0.0/usage-en.png"
+    ],
+    "page": "https://github.com/farion1231/cc-switch/blob/main/docs/release-notes/v4.0.0-en.md",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cinnabar",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/ca040799-e00e-4a6e-85f8-a0e28af6ea72",
+      "https://github.com/user-attachments/assets/25a2e8fa-23d8-4aeb-8e80-aca9d09dcee3"
+    ],
+    "page": "https://github.com/cinnabar-mc/cinnabar",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cinnamon-control-center-git",
+    "action": "use",
+    "images": ["https://www.linuxmint.com/pictures/screenshots/vanessa/display.png"],
+    "page": "https://www.linuxmint.com/rel_vanessa_cinnamon_whatsnew.php",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cinnamon-screensaver-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:clash-verge-rev",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/clash-verge-rev/clash-verge-rev/6f9f9ba0812080bc1bd42f9da487d8e4ac18fd92/docs/preview_light.png"
+    ],
+    "page": "https://github.com/clash-verge-rev/clash-verge-rev",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:claude-mem",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/thedotmack/claude-mem/c16f5c82a4a46d98985a29c83a8be276883b78e5/docs/public/cm-preview.gif"
+    ],
+    "page": "https://github.com/thedotmack/claude-mem",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cli-proxy-api",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cliamp",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cliphist-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:cockpit-machines",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/cockpit-project/cockpit-project.github.io/a9428ed37d3a7de51ce289a91faaeb9b62e50759/images/screenshot/vm-create.webp",
+      "https://raw.githubusercontent.com/cockpit-project/cockpit-project.github.io/a9428ed37d3a7de51ce289a91faaeb9b62e50759/images/vm-details.png"
+    ],
+    "page": "https://cockpit-project.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:cockpit-podman",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/cockpit-project/cockpit-project.github.io/a9428ed37d3a7de51ce289a91faaeb9b62e50759/images/podman_pods.png",
+      "https://raw.githubusercontent.com/cockpit-project/cockpit-project.github.io/a9428ed37d3a7de51ce289a91faaeb9b62e50759/images/podman-user-containers.png"
+    ],
+    "page": "https://cockpit-project.org/blog/cockpit-225.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:codeburn",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/getagentseal/codeburn/2dac5e8a1f37cf90dcdb1bdacf9441045bc7b03b/assets/dashboard.jpg",
+      "https://raw.githubusercontent.com/getagentseal/codeburn/2dac5e8a1f37cf90dcdb1bdacf9441045bc7b03b/assets/optimize.jpg"
+    ],
+    "page": "https://github.com/getagentseal/codeburn",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:codenomad-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/9b0bd408ae322ef875eabcf03a54b28c0353c024/docs/screenshots/codenomad-tour-poster.jpg",
+      "https://raw.githubusercontent.com/NeuralNomadsAI/CodeNomad/9b0bd408ae322ef875eabcf03a54b28c0353c024/docs/screenshots/newSession.png"
+    ],
+    "page": "https://github.com/NeuralNomadsAI/CodeNomad",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cookcli",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/cooklang/cookcli/1324be9cc3e71642904f2c3f49341af2209ccad4/docs/screenshots/recipe-list.png",
+      "https://raw.githubusercontent.com/cooklang/cookcli/1324be9cc3e71642904f2c3f49341af2209ccad4/docs/screenshots/recipe-detail.png",
+      "https://raw.githubusercontent.com/cooklang/cookcli/1324be9cc3e71642904f2c3f49341af2209ccad4/docs/screenshots/shopping-list.png"
+    ],
+    "page": "https://github.com/cooklang/cookcli",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "rpm-fedora:copyparty",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/241032/192042695-522b3ec7-6845-494a-abdb-d1c0d0e23801.png",
+      "https://user-images.githubusercontent.com/241032/129635371-48fc54ca-fa91-48e3-9b1d-ba413e4b68cb.png"
+    ],
+    "page": "https://github.com/9001/copyparty",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:allure",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/AllureOfTheStars/media/09b69c90fe0befc38bea2d3bafdd15bd22f648e9/screenshot/allureofthestars.com.ttf.16x16.png",
+      "https://raw.githubusercontent.com/AllureOfTheStars/media/09b69c90fe0befc38bea2d3bafdd15bd22f648e9/screenshot/allureofthestars.com.MainMenu.png"
+    ],
+    "page": "https://github.com/AllureOfTheStars/media/tree/master/screenshot",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:antimony-git",
+    "action": "use",
+    "images": ["https://www.mattkeeter.com/projects/antimony/3/images/app.png"],
+    "page": "https://www.mattkeeter.com/projects/antimony/3/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:apvlv",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/naihe2010/apvlv/dc1110fd5b1e33b2cc07f0ab0b8657829a73e75e/ScreenShots/apvlv-0.4.0-annot-underline.png",
+      "https://raw.githubusercontent.com/naihe2010/apvlv/dc1110fd5b1e33b2cc07f0ab0b8657829a73e75e/ScreenShots/apvlv-0.4.0-annot-comment.png"
+    ],
+    "page": "https://github.com/naihe2010/apvlv/tree/main/ScreenShots",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:bb",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:boomaga",
+    "action": "use",
+    "images": ["https://www.boomaga.org/screenshots/mainwindow.png"],
+    "page": "https://www.boomaga.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:bsdgames",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cairo-dock-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Cairo-Dock/glxdock-repository/72c06bfa5b92b5bc6553d1e4b5f8590c690d713e/communication/images/3.4/cd-3.4.0-default.png"
+    ],
+    "page": "https://glx-dock.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:clusterssh",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:diodon",
+    "action": "use",
+    "images": ["https://esite.ch/wp-content/uploads/2013/01/DiodonIndicator.png"],
+    "page": "https://launchpad.net/diodon",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:distcc-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/distcc/distcc/8d569d192141615e26a3f0b65315822e7c814c3d/doc/web/distccmon-gnome-2003-09-23-01.png"
+    ],
+    "page": "https://github.com/distcc/distcc/tree/master/doc/web",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:doublecmd-common",
+    "action": "use",
+    "images": [
+      "https://doublecmd.sourceforge.io/gallery/images/MainWindow.png",
+      "https://doublecmd.sourceforge.io/gallery/images/MainWindowDark.png",
+      "https://doublecmd.sourceforge.io/gallery/images/MultiRename.png"
+    ],
+    "page": "https://doublecmd.sourceforge.io/gallery/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:alsa-tools",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:etherape",
+    "action": "use",
+    "images": ["https://etherape.sourceforge.io/images/v0.9.3.png"],
+    "page": "https://etherape.sourceforge.io/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fcitx",
+    "action": "use",
+    "images": [
+      "https://fcitx-im.org/images/0/0b/Kcm-fcitx.png",
+      "https://fcitx-im.org/images/d/dd/Fcitx-configtool.png"
+    ],
+    "page": "https://fcitx-im.org/wiki/Special:ListFiles",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fwbuilder-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/fwbuilder/fwbuilder/8013c00e1f29350d96926768290e8c7f91cda424/src/libgui/Tutorial/getting_started/images/24.png",
+      "https://raw.githubusercontent.com/fwbuilder/fwbuilder/8013c00e1f29350d96926768290e8c7f91cda424/src/libgui/Tutorial/getting_started/images/11.png",
+      "https://raw.githubusercontent.com/fwbuilder/fwbuilder/8013c00e1f29350d96926768290e8c7f91cda424/src/libgui/Tutorial/getting_started/images/2.png"
+    ],
+    "page": "https://github.com/fwbuilder/fwbuilder/tree/master/src/libgui/Tutorial/getting_started/images",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:garlic",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gerbera-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/gerbera/gerbera/2b67b76bf4cdcc4c58290b34ab77c09ccf45a742/doc/_static/database-view.png",
+      "https://raw.githubusercontent.com/gerbera/gerbera/2b67b76bf4cdcc4c58290b34ab77c09ccf45a742/doc/_static/database-largegrid-view.png",
+      "https://raw.githubusercontent.com/gerbera/gerbera/2b67b76bf4cdcc4c58290b34ab77c09ccf45a742/doc/_static/clients-view.png"
+    ],
+    "page": "https://github.com/gerbera/gerbera/tree/master/doc/_static",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:git-annex-dev-git",
+    "action": "use",
+    "images": [
+      "https://git-annex.branchable.com/assistant/running.png",
+      "https://git-annex.branchable.com/assistant/makerepo.png"
+    ],
+    "page": "https://git-annex.branchable.com/assistant/quickstart/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:solfege",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "gping",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/orf/gping/32c80e01c3b23819c40f531f35145f8d942310c5/images/readme-example.gif"
+    ],
+    "page": "https://github.com/orf/gping",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gdmap",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:pcsc-tools",
+    "action": "use",
+    "images": ["https://pcsc-tools.apdu.fr/gscriptor.png"],
+    "page": "https://pcsc-tools.apdu.fr/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gv",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "hermes-agent",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/NousResearch/hermes-agent/66406086c0b4058286899cf0c555163b854b5023/apps/docs/public/img/dashboard/admin-sessions.png",
+      "https://raw.githubusercontent.com/NousResearch/hermes-agent/66406086c0b4058286899cf0c555163b854b5023/apps/docs/public/img/kanban-tutorial/01-board-overview.png",
+      "https://raw.githubusercontent.com/NousResearch/hermes-agent/66406086c0b4058286899cf0c555163b854b5023/apps/docs/public/img/docs/dashboard-models/overview.png"
+    ],
+    "page": "https://github.com/NousResearch/hermes-agent/tree/66406086c0b4058286899cf0c555163b854b5023/apps/docs/public/img",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:highlight",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:jack_mixer-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:timemachine",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:jgmenu-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/wiki/johanmalm/jgmenu/img/col3.png",
+      "https://raw.githubusercontent.com/wiki/johanmalm/jgmenu/img/greeneeye.png"
+    ],
+    "page": "https://jgmenu.github.io/screenshots.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:joe-hg",
+    "action": "use",
+    "images": [
+      "https://joe-editor.sourceforge.io/img/elaborate.gif",
+      "https://joe-editor.sourceforge.io/img/capture.gif"
+    ],
+    "page": "https://joe-editor.sourceforge.io/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:jstest-gtk-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:python-qtconsole-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/spyder-ide/qtconsole/0fd9cae9bebf2ee4c88390b007edbd4e0c0994b5/docs/source/_images/qtconsole.png",
+      "https://raw.githubusercontent.com/spyder-ide/qtconsole/0fd9cae9bebf2ee4c88390b007edbd4e0c0994b5/docs/source/figs/besselj.png"
+    ],
+    "page": "https://qtconsole.readthedocs.io/en/stable/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fcitx5-configtool-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:akonadi-import-wizard-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/KDE/akonadi-import-wizard/e221797b077085cb99cd8b279d27ffc5715ea5d9/doc/manual-import.png",
+      "https://raw.githubusercontent.com/KDE/akonadi-import-wizard/e221797b077085cb99cd8b279d27ffc5715ea5d9/doc/import-selection.png"
+    ],
+    "page": "https://github.com/KDE/akonadi-import-wizard/tree/e221797b077085cb99cd8b279d27ffc5715ea5d9/doc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kristall",
+    "action": "use",
+    "images": [
+      "https://kristall.random-projects.net/pictures/kristall-01.png",
+      "https://mq32.de/public/336ac416892fd9064593631e7be9f7d8e266196b.png"
+    ],
+    "page": "https://github.com/ikskuh/kristall",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:laptop-mode-tools",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/rickysarraf/__pr0n/0e3588f6cde431ff23439ec686e8c72d61a9419a/LMT%20GUI.png"
+    ],
+    "page": "https://github.com/rickysarraf/laptop-mode-tools",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:limesuite-git",
+    "action": "use",
+    "images": ["https://wiki.myriadrf.org/images/2/22/LimeSDR-USB_SelfTest_FFT.jpg"],
+    "page": "https://wiki.myriadrf.org/LimeSDR-USB_Quick_Test",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "llama-cpp",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/b402f972-2e32-4def-8771-8d849f08cf2e",
+      "https://github.com/user-attachments/assets/88726b48-1713-48aa-a525-95a02e78afc4"
+    ],
+    "page": "https://github.com/ggml-org/llama.cpp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lsp-plugins-git",
+    "action": "use",
+    "images": [
+      "https://lsp-plug.in/img/plugins/para_equalizer_x8_stereo.png",
+      "https://lsp-plug.in/img/plugins/impulse_reverb_stereo.png",
+      "https://lsp-plug.in/img/plugins/multisampler_x24_do.png"
+    ],
+    "page": "https://lsp-plug.in/?page=plugins",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lxqt-archiver-git",
+    "action": "use",
+    "images": ["https://lxqt-project.org/images/screenshots/lxqt-archiver.png"],
+    "page": "https://lxqt-project.org/screenshots/lxqt-archiver/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:eww",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Axarva/dotfiles-2.0/510a7f48b15c37523ea6d7c7a89ff4f01f8ed067/screenshots/center.png"
+    ],
+    "page": "https://github.com/elkowar/eww",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fast-p",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:feh-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fff",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ffxiv-teamcraft",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:forgit",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/wfxr/i/a0799f6724dd86ecaff9d2935bafe55d1092dd6e/forgit-ga.png",
+      "https://raw.githubusercontent.com/wfxr/i/a0799f6724dd86ecaff9d2935bafe55d1092dd6e/forgit-gi.png"
+    ],
+    "page": "https://github.com/wfxr/forgit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:freerdp-git",
+    "action": "use",
+    "images": [
+      "https://www.freerdp.com/img/freerdp_screenshot3.png",
+      "https://www.freerdp.com/img/freerdp_remoteapp2.png"
+    ],
+    "page": "https://www.freerdp.com/screenshots",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fzf-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/junegunn/i/bb62c12db14e4b2d95f75a361a92447ecfec636e/fzf-style-full.png",
+      "https://raw.githubusercontent.com/junegunn/i/bb62c12db14e4b2d95f75a361a92447ecfec636e/fzf-preview.png"
+    ],
+    "page": "https://github.com/junegunn/fzf",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fzy-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gamescope-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gdu-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:github-copilot-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:github-copilot-cli",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/f40aa23d-09dd-499e-9457-1d57d3368887",
+      "https://raw.githubusercontent.com/github/docs/4810584fb4e8cbac9a162cda0bdcad0b35de0dea/assets/images/help/copilot/copilot-cli-welcome.png"
+    ],
+    "page": "https://github.com/github/copilot-cli",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "gitui",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/gitui-org/gitui/d7214eccb3cac52ce3f8d9ca18f218671821eeee/assets/screenshots/s00-diff.png",
+      "https://raw.githubusercontent.com/gitui-org/gitui/d7214eccb3cac52ce3f8d9ca18f218671821eeee/assets/light-theme.png"
+    ],
+    "page": "https://github.com/gitui-org/gitui/tree/master/assets",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:glide-browser-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/glide-browser/glide/c0e260f3be6e499f37913d55b8382ee52c7f80fc/src/glide/docs/demo-thumb.webp",
+      "https://raw.githubusercontent.com/glide-browser/glide/c0e260f3be6e499f37913d55b8382ee52c7f80fc/src/glide/docs/split-views.webp"
+    ],
+    "page": "https://glide-browser.app",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gnuplot-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gp-saml-gui-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "grafana-ijohnson",
+    "action": "use",
+    "images": [
+      "https://grafana.com/media/docs/grafana/panels-visualizations/screenshot-panel-editor-2-v12.4.png",
+      "https://grafana.com/media/docs/grafana/dashboards/screenshot-content-outline-v13.3.2.png"
+    ],
+    "page": "https://grafana.com/docs/grafana/latest/panels-visualizations/panel-editor-overview/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:grafana-alloy-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/grafana/alloy/7d738bcbb162e2fd7b98a4ff3f41fd225b2e78a4/docs/sources/assets/alloy_screenshot.png"
+    ],
+    "page": "https://github.com/grafana/alloy",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gt4-revisited-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gtklock-git",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/21199271/169707623-2ac5f02b-b6ed-461a-b9a3-5d96440843a2.png"
+    ],
+    "page": "https://github.com/jovanlanik/gtklock",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:helium-browser-beta-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/imputnet/helium-linux/fa684bfd1018451d79761fd04dcdf79e9ca08bc9/package/screenshots/lead.png",
+      "https://raw.githubusercontent.com/imputnet/helium-linux/fa684bfd1018451d79761fd04dcdf79e9ca08bc9/package/screenshots/split-view.png"
+    ],
+    "page": "https://github.com/imputnet/helium-linux/tree/main/package/screenshots",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:herdr-app",
+    "action": "use",
+    "images": [
+      "https://herdr.dev/live/mods/tmux-prefix.jpg",
+      "https://herdr.dev/live/layouts/board.jpg"
+    ],
+    "page": "https://herdr.dev/gallery/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:hex-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/anomalyco/hex/cf8a0e942ea6f0b1166094db5d47cf6817770601/docs/images/history.png",
+      "https://raw.githubusercontent.com/anomalyco/hex/cf8a0e942ea6f0b1166094db5d47cf6817770601/docs/images/output.png"
+    ],
+    "page": "https://github.com/anomalyco/hex",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:hexedit",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:horst",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:hstr",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/dvorka/hstr/b348831022a768f0913cc4cb6e0334078e852c94/doc/hstr-v2.gif"
+    ],
+    "page": "https://github.com/dvorka/hstr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:hyprland-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/hyprwm/Hyprland/eb2e20647629e210ea5e8add5a05ebc103a3fdd8/assets/prev3.png",
+      "https://raw.githubusercontent.com/hyprwm/Hyprland/eb2e20647629e210ea5e8add5a05ebc103a3fdd8/assets/prev1.png"
+    ],
+    "page": "https://github.com/hyprwm/Hyprland",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:i3lock-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:i7z",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ibus-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/ibus/ibus.github.io/4e13dbeb14bb56915382e8f11f8f47056f8db507/images/1.png",
+      "https://raw.githubusercontent.com/ibus/ibus.github.io/4e13dbeb14bb56915382e8f11f8f47056f8db507/images/centos/ibus-setup.png"
+    ],
+    "page": "https://github.com/ibus/ibus/wiki",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ibus-mozc",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:iloader-appimage",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:instagram-cli",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:iptraf-ng",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/iptraf-ng/iptraf-ng/f75a9fd92f0daa2ef5bb6ff95eed5fd287d1e7f2/Documentation/iptraf-dstat1.png",
+      "https://raw.githubusercontent.com/iptraf-ng/iptraf-ng/f75a9fd92f0daa2ef5bb6ff95eed5fd287d1e7f2/Documentation/iptraf-mmenu.png"
+    ],
+    "page": "https://github.com/iptraf-ng/iptraf-ng/tree/master/Documentation",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:jackett",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Jackett/Jackett/dd5e3eda1d97d1af159d312bfaa1516c456ef991/.github/jackett-screenshot3.png"
+    ],
+    "page": "https://github.com/Jackett/Jackett",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:jcode",
+    "action": "use",
+    "images": ["https://jcode.sh/screenshots/info-widgets.webp"],
+    "page": "https://jcode.sh",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:jellium-desktop-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:jjui",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/idursun/jjui/2442c86a0056cf9abd28cd025bbe4c6253882db6/public/gifs/v0.11/details.gif",
+      "https://raw.githubusercontent.com/idursun/jjui/2442c86a0056cf9abd28cd025bbe4c6253882db6/public/images/v0.11/oplog.png"
+    ],
+    "page": "https://github.com/idursun/jjui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kakoune-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mawww/kakoune/4c57a24166894ceab3d47e9c9122dc2373e93630/doc/screenshot-i3.gif",
+      "https://raw.githubusercontent.com/mawww/kakoune/4c57a24166894ceab3d47e9c9122dc2373e93630/doc/screenshot-tmux.gif"
+    ],
+    "page": "https://github.com/mawww/kakoune",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch:csvlens",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/YS-L/csvlens/def89aff7c882d4cef6b56051c992a5363ce8ad4/.github/demo.gif"
+    ],
+    "page": "https://github.com/YS-L/csvlens",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cwm",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dbx",
+    "action": "use",
+    "images": [
+      "https://dl.dbxio.com/assets/screenshot-light.png",
+      "https://dl.dbxio.com/assets/screenshot-dark.png",
+      "https://dl.dbxio.com/assets/screenshot-er.png"
+    ],
+    "page": "https://github.com/t8y2/dbx",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:deadbeef",
+    "action": "use",
+    "images": [
+      "https://deadbeef.sourceforge.io/title_screenshot.png",
+      "https://deadbeef.sourceforge.io/gallery/linux/b/Screenshot_2021-11-17_23-07-14.png",
+      "https://deadbeef.sourceforge.io/gallery/linux/b/Screenshot_2021-11-17_22-24-22.png"
+    ],
+    "page": "https://deadbeef.sourceforge.io/screenshots.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dekit-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/pvolok/dekit/1d50bfef03cb763720704ef9b3da13735702d78a/img/dekit-tui.png",
+      "https://raw.githubusercontent.com/pvolok/dekit/1d50bfef03cb763720704ef9b3da13735702d78a/img/dekit-up.png"
+    ],
+    "page": "https://github.com/pvolok/dekit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dnsglobe",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/514-labs/dnsglobe/56aed7dde6f02476698684b76daf5c2220cfbbaf/demo/demo.gif"
+    ],
+    "page": "https://github.com/514-labs/dnsglobe",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dsh-next-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/anywhere-labs/dsh-desktop/80db23e4453fcf013810c5575e4b8443970a2204/assets/desktop-home-en.png",
+      "https://raw.githubusercontent.com/anywhere-labs/dsh-desktop/80db23e4453fcf013810c5575e4b8443970a2204/assets/desktop-chat-en.png"
+    ],
+    "page": "https://github.com/anywhere-labs/dsh-desktop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dsh-tui-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/ccch1mneyyy/dsh-TUI/24de0b5bf3bea9ff5b0ed7a8f04e8a62350050ac/docs/assets/readme/f-workspace-en-dark.webp"
+    ],
+    "page": "https://github.com/ccch1mneyyy/dsh-TUI",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-ubuntu:dua-cli",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:duckle-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/slothflowlabs/duckle/d04542bc3291c664c9b03f19cea59b77cdbf2f75/docs/assets/real-life-screenshot/mega-pipeline-join.png",
+      "https://raw.githubusercontent.com/slothflowlabs/duckle/d04542bc3291c664c9b03f19cea59b77cdbf2f75/docs/assets/real-life-screenshot/cdc-ducklake.png",
+      "https://raw.githubusercontent.com/slothflowlabs/duckle/d04542bc3291c664c9b03f19cea59b77cdbf2f75/docs/assets/real-life-screenshot/visual-mapper.png"
+    ],
+    "page": "https://github.com/slothflowlabs/duckle",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dux-gop-git",
+    "action": "use",
+    "images": ["https://duxlabs.dev/img/dgop.webp"],
+    "page": "https://duxlabs.dev/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dux-shell-git",
+    "action": "use",
+    "images": [
+      "https://duxlabs.dev/img/desktop.webp",
+      "https://duxlabs.dev/img/homepage/controlcenter_dark.webp"
+    ],
+    "page": "https://duxlabs.dev/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:echidna",
+    "action": "use",
+    "images": ["https://i.imgur.com/saFWti4.png"],
+    "page": "https://github.com/crytic/echidna",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:eez-studio-appimage",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/eez-open/studio/069e6ccf4506fe540be5b8fc456af4fea37872e2/docs/images/flow_intro.png",
+      "https://raw.githubusercontent.com/eez-open/studio/069e6ccf4506fe540be5b8fc456af4fea37872e2/docs/images/projects_intro.png",
+      "https://raw.githubusercontent.com/eez-open/studio/069e6ccf4506fe540be5b8fc456af4fea37872e2/docs/images/instruments_intro.png"
+    ],
+    "page": "https://github.com/eez-open/studio",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "ejabberd",
+    "action": "use",
+    "images": ["https://www.process-one.net/content/images/2024/10/ejabberd-24.10-webadmin-1.png"],
+    "page": "https://www.process-one.net/blog/ejabberd-24-10/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:element-web-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/element-hq/element-web/4825122f0b83e69806026d6ccdd9e27cc44fc8bc/apps/web/playwright/snapshots/left-panel/room-list-panel/room-list-collapse.spec.ts/room-list-collapse-default-linux.png",
+      "https://raw.githubusercontent.com/element-hq/element-web/4825122f0b83e69806026d6ccdd9e27cc44fc8bc/apps/web/playwright/snapshots/timeline/timeline.spec.ts/event-tiles-compact-modern-layout-linux.png"
+    ],
+    "page": "https://github.com/element-hq/element-web/tree/4825122f0b83e69806026d6ccdd9e27cc44fc8bc/apps/web/playwright/snapshots",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:elinks-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:engram-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Gentleman-Programming/engram/fa4ed0b318abaa13d8002f292297a6e31da1d6ed/assets/tui-dashboard.png",
+      "https://raw.githubusercontent.com/Gentleman-Programming/engram/fa4ed0b318abaa13d8002f292297a6e31da1d6ed/assets/tui-search.png"
+    ],
+    "page": "https://github.com/Gentleman-Programming/engram",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch:esphome",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/esphome/esphome.io/aaf68f17e16e7807d40b810c1ed653e2f865f4e9/src/content/docs/install/images/device-builder-dark.png",
+      "https://raw.githubusercontent.com/esphome/esphome.io/aaf68f17e16e7807d40b810c1ed653e2f865f4e9/src/assets/images/blog/unbox-your-creativity-with-esphome-2026-6-0/esphome-device-builder-ui.png"
+    ],
+    "page": "https://esphome.io/install/getting-started/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:karing-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/KaringX/karing/4abce38fcfb65317559122e2569e0d60c62858c5/README_assets/demo/home.png",
+      "https://raw.githubusercontent.com/KaringX/karing/4abce38fcfb65317559122e2569e0d60c62858c5/README_assets/demo/select_server.png",
+      "https://raw.githubusercontent.com/KaringX/karing/4abce38fcfb65317559122e2569e0d60c62858c5/README_assets/demo/connections.png"
+    ],
+    "page": "https://github.com/KaringX/karing",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kaskade",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kilo-bin",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/0536ca59-ed81-4512-9e05-d186187a1b52",
+      "https://raw.githubusercontent.com/Kilo-Org/kilocode/d2870f279cc44498c6aa3b6b8811a8af20decf37/packages/kilo-docs/public/img/npm-package-readme/kilo-cli.png"
+    ],
+    "page": "https://github.com/Kilo-Org/kilocode",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kimi-cli",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/MoonshotAI/kimi-cli/9ab1286b8fe4e6bcd116949a27ce5e0ac3389c82/docs/media/setup.jpg"
+    ],
+    "page": "https://github.com/MoonshotAI/kimi-cli/tree/main/docs/media",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kimi-code",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/MoonshotAI/kimi-code/1b73a9375bbed05b94b26ba5257190504c17ecea/docs/media/intro.gif",
+      "https://raw.githubusercontent.com/MoonshotAI/kimi-code/1b73a9375bbed05b94b26ba5257190504c17ecea/docs/media/provider-manager.jpg",
+      "https://raw.githubusercontent.com/MoonshotAI/kimi-code/1b73a9375bbed05b94b26ba5257190504c17ecea/docs/media/kimi-web-ui.jpg"
+    ],
+    "page": "https://github.com/MoonshotAI/kimi-code",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kmon-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:koboldcpp",
+    "action": "use",
+    "images": [
+      "https://koboldcpp.net/_astro/lite-vision.-2SMaBWN_TQGYM.webp",
+      "https://raw.githubusercontent.com/LostRuins/koboldcpp/e44117d70a35033d38ba231ba7930f167ead5358/media/preview3.png"
+    ],
+    "page": "https://koboldcpp.net/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kytyps5-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:labwc-git",
+    "action": "use",
+    "images": [
+      "https://labwc.github.io/img/scrot0-landing-page.png",
+      "https://labwc.github.io/img/scrot2.png"
+    ],
+    "page": "https://labwc.github.io/screenshots.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lazydocker-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/jesseduffield/lazydocker/596fd59df6b088bb1e38c5bb08cd4fbf28b3ebfb/docs/resources/demo.gif"
+    ],
+    "page": "https://github.com/jesseduffield/lazydocker",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lazygit-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/jesseduffield/lazygit/693129b537097edfa4c9bdbcd705fb57f4363cee/demo/commit_graph-compressed.gif",
+      "https://raw.githubusercontent.com/jesseduffield/lazygit/693129b537097edfa4c9bdbcd705fb57f4363cee/demo/stage_lines-compressed.gif",
+      "https://raw.githubusercontent.com/jesseduffield/lazygit/693129b537097edfa4c9bdbcd705fb57f4363cee/demo/interactive_rebase-compressed.gif"
+    ],
+    "page": "https://github.com/jesseduffield/lazygit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lichii-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:lightdm-gtk-greeter-settings",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch:limine",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Limine-Bootloader/Limine/6fc3a9586270de622bf92391b031f7767ee9cd84/screenshot.png"
+    ],
+    "page": "https://github.com/Limine-Bootloader/Limine",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:llama-swap",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/cfe1ea82-e13b-46d7-af27-b1edad2b7d0b",
+      "https://github.com/user-attachments/assets/880281e4-dd3b-448a-a198-997ae4b2d0d1",
+      "https://github.com/user-attachments/assets/06d526f3-688b-4a35-8479-17d047dd4055"
+    ],
+    "page": "https://github.com/mostlygeek/llama-swap/releases/tag/v250",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:local-ai",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mudler/LocalAI/caa46df0a491485cfd2b6daad06b3bc6ff2f3fb4/website/static/media/projects-overview-dark.webp",
+      "https://raw.githubusercontent.com/mudler/LocalAI/caa46df0a491485cfd2b6daad06b3bc6ff2f3fb4/website/static/media/launcher-home-dark.webp"
+    ],
+    "page": "https://localai.io",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:luanti-game-minetest",
+    "action": "use",
+    "images": [
+      "https://cdn.content.luanti.org/uploads/8ffd1409ff.jpg",
+      "https://cdn.content.luanti.org/uploads/042b73c13b.png",
+      "https://cdn.content.luanti.org/uploads/57d1f38a41.jpg"
+    ],
+    "page": "https://content.luanti.org/packages/Luanti/minetest_game/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lxqt-panel-git",
+    "action": "use",
+    "images": [
+      "https://lxqt-project.org/images/screenshots/dark.png",
+      "https://lxqt-project.org/images/screenshots/light.png",
+      "https://raw.githubusercontent.com/lxqt/lxqt-panel/8d8241c67cc7b76460ac1fa6b67eb6ce2989ae34/customcommand.png"
+    ],
+    "page": "https://lxqt-project.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:maki",
+    "action": "use",
+    "images": ["https://github.com/user-attachments/assets/a785bcb0-c7de-49ce-938f-0bdbd2833e14"],
+    "page": "https://github.com/tontinton/maki/releases/tag/v0.5.4",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mangohud-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mddog-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mdp-git",
+    "action": "use",
+    "images": [
+      "https://cloud.githubusercontent.com/assets/2237222/5810237/797c494c-a043-11e4-9dbd-959cab4055fa.gif"
+    ],
+    "page": "https://github.com/visit1985/mdp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:megasync",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mesh-llm",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Mesh-LLM/mesh-llm/9821274557ed1dea45053abf1fdfdaac316c61b9/mesh/docs/screenshots/console-live-model-selector.png",
+      "https://raw.githubusercontent.com/Mesh-LLM/mesh-llm/9821274557ed1dea45053abf1fdfdaac316c61b9/.github/pr-screenshots/configuration-phase2/05-model-deployment.jpg",
+      "https://raw.githubusercontent.com/Mesh-LLM/mesh-llm/9821274557ed1dea45053abf1fdfdaac316c61b9/.github/pr-screenshots/configuration-phase2/01-meshllm-settings.jpg"
+    ],
+    "page": "https://github.com/Mesh-LLM/mesh-llm/tree/main/mesh/docs/screenshots",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:millennium",
+    "action": "use",
+    "images": ["https://github.com/user-attachments/assets/97478b09-4a98-487d-96de-e5ccb6282a73"],
+    "page": "https://github.com/SteamClientHomebrew/Millennium",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mistral-vibe",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mitos",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mitos-editor/mitos/b1c91829795e0611d3027d5b7f279631a2653356/book/src/screenshots/autocomplete.png",
+      "https://raw.githubusercontent.com/mitos-editor/mitos/b1c91829795e0611d3027d5b7f279631a2653356/book/src/screenshots/debugging.png",
+      "https://raw.githubusercontent.com/mitos-editor/mitos/b1c91829795e0611d3027d5b7f279631a2653356/book/src/screenshots/file-navigation.png"
+    ],
+    "page": "https://mitos.computer/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:modorganizer2-installer-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Furglitch/modorganizer2-linux-installer/223a5c00838d36e0be05880661f21b482f9f0c43/docs/.images/tui/manage-instances.png",
+      "https://raw.githubusercontent.com/Furglitch/modorganizer2-linux-installer/223a5c00838d36e0be05880661f21b482f9f0c43/docs/.images/tui/main-menu.png",
+      "https://raw.githubusercontent.com/Furglitch/modorganizer2-linux-installer/223a5c00838d36e0be05880661f21b482f9f0c43/docs/.images/tui/progress-running.png"
+    ],
+    "page": "https://github.com/Furglitch/modorganizer2-linux-installer/tree/main/docs/.images/tui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:moor-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/walles/moor/566c94c6a8c71c1c3f3a851230087e814ce3cd47/screenshot.png"
+    ],
+    "page": "https://github.com/walles/moor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:most-git",
+    "action": "use",
+    "images": ["https://www.jedsoft.org/most/most-stterm.png"],
+    "page": "https://www.jedsoft.org/most/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:muffin-git",
+    "action": "use",
+    "images": [
+      "https://linuxmint.com/web/img/screenshots/c13.jpg",
+      "https://linuxmint.com/web/img/screenshots/c15.jpg"
+    ],
+    "page": "https://linuxmint.com/screenshots.php",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:n.e.k.o-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Project-N-E-K-O/N.E.K.O/0ed0fcf01848dc64263597886c6d36b6a808ed13/docs/public/images/plugins/onboarding/quick-panel-nekopower-en.png",
+      "https://raw.githubusercontent.com/Project-N-E-K-O/N.E.K.O/0ed0fcf01848dc64263597886c6d36b6a808ed13/docs/public/images/plugins/onboarding/forge-installed-card-en.png"
+    ],
+    "page": "https://github.com/Project-N-E-K-O/N.E.K.O/blob/main/docs/plugins/coding-agents.md",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:navi-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nchat",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/d99kris/nchat/ab3e6c0ed2fd18d915190b9702032673dbf22fa8/doc/screenshot-nchat.png"
+    ],
+    "page": "https://github.com/d99kris/nchat",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nekobox",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/qr243vbi/qr243vbi_images/ef5d49d2cfe84d93a0d06304d617c51e6305a2e7/nekobox.png"
+    ],
+    "page": "https://github.com/qr243vbi/nekobox",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:neomacs-bin",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/325719dc-dac4-4bd8-8fd9-e638450a489f",
+      "https://github.com/user-attachments/assets/65db32f0-8852-4091-bd99-d61f839e0c95"
+    ],
+    "page": "https://github.com/eval-exec/neomacs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:netdata-git",
+    "action": "use",
+    "images": ["https://www.netdata.cloud/img/dashboard-screens/functions-top-processes.png"],
+    "page": "https://www.netdata.cloud",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nethogs-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/raboof/nethogs/7f56690456c8f092fc57419138415aaeb883c8d9/doc/screenshot.png"
+    ],
+    "page": "https://github.com/raboof/nethogs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:network-doctor",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/heymaikol/network-doctor/dc10009ae22800c46ddcbe8d0c6c75630387e145/assets/hero-poster.png"
+    ],
+    "page": "https://github.com/heymaikol/network-doctor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nexus-launcher",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/domsvoboda/nexus-launcher/f655570fd052048c27ca0ce2efd70eef7ebb141c/docs/screenshots/demo.gif"
+    ],
+    "page": "https://github.com/domsvoboda/nexus-launcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:niri-git",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/dea5909e-1859-4aaa-9d88-d37f9663e00b",
+      "https://raw.githubusercontent.com/niri-wm/niri/7ad955d730e45ebe9eb1401e8101018522630cbb/docs/wiki/img/blur.png"
+    ],
+    "page": "https://github.com/niri-wm/niri",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nnn-git",
+    "action": "use",
+    "images": ["https://i.imgur.com/1dihy8O.png", "https://i.imgur.com/MPWpmos.png"],
+    "page": "https://github.com/jarun/nnn/wiki/Usage",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:noctalia-greeter-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nogon-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/asciimoo/nogon/d784ba8490bb2ea81bd1e676f687023d177b351d/webui/website/src/lib/assets/screenshot.png",
+      "https://raw.githubusercontent.com/asciimoo/nogon/d784ba8490bb2ea81bd1e676f687023d177b351d/webui/website/src/lib/assets/demo.gif",
+      "https://raw.githubusercontent.com/asciimoo/nogon/d784ba8490bb2ea81bd1e676f687023d177b351d/webui/website/static/posts/nogon-settings.png"
+    ],
+    "page": "https://github.com/asciimoo/nogon",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:noisetorch",
+    "action": "use",
+    "images": ["https://i.imgur.com/T2wH0bl.png"],
+    "page": "https://github.com/noisetorch/NoiseTorch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nsxiv-git",
+    "action": "use",
+    "images": [
+      "https://codeberg.org/nsxiv/pages/raw/commit/dce0137309ce27fc4d006a848e463e2ded79709d/img/image.png"
+    ],
+    "page": "https://codeberg.org/nsxiv/nsxiv",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nvitop",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/16078332/171005261-1aad126e-dc27-4ed3-a89b-7f9c1c998bf7.png",
+      "https://user-images.githubusercontent.com/16078332/192108815-37c03705-be44-47d4-9908-6d05175db230.png"
+    ],
+    "page": "https://github.com/XuehaiPan/nvitop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:odysseus-ai",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/odysseus-dev/odysseus/082ce7eb3cae7a13cc0113944f457e82c1d1bff4/assets/branding/odysseus-browser.jpg",
+      "https://raw.githubusercontent.com/odysseus-dev/odysseus/082ce7eb3cae7a13cc0113944f457e82c1d1bff4/docs/frontend-architecture/evidence/notes/native-desktop.png",
+      "https://raw.githubusercontent.com/odysseus-dev/odysseus/082ce7eb3cae7a13cc0113944f457e82c1d1bff4/docs/frontend-architecture/evidence/editor/editor-01-desktop-canvas.png"
+    ],
+    "page": "https://github.com/odysseus-dev/odysseus",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:oha-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/hatoo/oha/a1b7ba528da508a146a6dc21dc54e6c15798e4aa/demo.gif"
+    ],
+    "page": "https://github.com/hatoo/oha",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:open-design",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/nexu-io/open-design/d135716440d37817a35256debba056e291543eff/docs/screenshots/product-tour/home-workspace-2026-09-30-220844.png",
+      "https://raw.githubusercontent.com/nexu-io/open-design/d135716440d37817a35256debba056e291543eff/docs/screenshots/product-tour/studio-prototype-2026.webp",
+      "https://raw.githubusercontent.com/nexu-io/open-design/d135716440d37817a35256debba056e291543eff/docs/screenshots/product-tour/studio-slides-2026.png"
+    ],
+    "page": "https://github.com/nexu-io/open-design",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:openlogi",
+    "action": "use",
+    "images": [
+      "https://assets.openlogi.org/screenshots/macos/light/devices-grid.png",
+      "https://assets.openlogi.org/screenshots/macos/light/cards/buttons.png"
+    ],
+    "page": "https://github.com/AprilNEA/OpenLogi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ov",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/noborus/ov/04e1fd08fafc7a9963fc163c394a01f3553586a1/docs/sidebar1.png",
+      "https://raw.githubusercontent.com/noborus/ov/04e1fd08fafc7a9963fc163c394a01f3553586a1/docs/ps-ov.png"
+    ],
+    "page": "https://github.com/noborus/ov",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:patch-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Momwhyareyouhere/Patch/abc3512b3175e7e548b7155489adff778e1e4c17/docs/patch.png"
+    ],
+    "page": "https://github.com/Momwhyareyouhere/Patch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pattn",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pear-desktop",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/pear-devs/pear-desktop/95f62878aca9852ac80b03c9a1f0ddc94dd2d532/web/screenshot.png"
+    ],
+    "page": "https://github.com/pear-devs/pear-desktop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:piliplus",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pipes.sh",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/pipeseroni/pipes.sh/581792d4e0ea51e15889ba14a85db1bc9727b83d/i/pipes.png"
+    ],
+    "page": "https://github.com/pipeseroni/pipes.sh",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:piskel-bin",
+    "action": "use",
+    "images": ["https://www.piskelapp.com/assets/home/screenshot.png"],
+    "page": "https://www.piskelapp.com/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:podman-tui",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/containers/podman-tui/77db36245fb27823b8b44d2df731f94f665a2625/docs/theme/default.png",
+      "https://raw.githubusercontent.com/containers/podman-tui/77db36245fb27823b8b44d2df731f94f665a2625/docs/podman-tui.gif"
+    ],
+    "page": "https://github.com/containers/podman-tui/tree/main/docs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:polybar-git",
+    "action": "use",
+    "images": [
+      "https://polybar.github.io/assets/img/example-3.png",
+      "https://polybar.github.io/assets/img/example-2.png"
+    ],
+    "page": "https://polybar.github.io",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:powertop-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:pqiv",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:presenterm-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mfontanini/presenterm/aa667f91352e22e3376e1ed601f9be8559e0e1af/docs/src/assets/demo.gif"
+    ],
+    "page": "https://mfontanini.github.io/presenterm/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "prometheus",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/prometheus/docs/2397028e2a89442aa38efd02d61b3c7cdff32b96/public/assets/blog/2024-11-14/blog_post_screenshot_tree_view-s.png"
+    ],
+    "page": "https://prometheus.io/blog/2024/11/14/prometheus-3-0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "prometheus-alertmanager",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:proxelar",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:proxybridge",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/InterceptSuite/ProxyBridge/27e192086903b92b625e23b82b52b3791b26968a/img/Linux/Connections.png",
+      "https://raw.githubusercontent.com/InterceptSuite/ProxyBridge/27e192086903b92b625e23b82b52b3791b26968a/img/Linux/Proxy-Rules.png",
+      "https://raw.githubusercontent.com/InterceptSuite/ProxyBridge/27e192086903b92b625e23b82b52b3791b26968a/img/Linux/Rule-Editor.png"
+    ],
+    "page": "https://github.com/InterceptSuite/ProxyBridge/tree/HEAD/img/Linux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pspg",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/okbob/pspg/33da4c04a4123da119dfb90bd4f09797bb200327/screenshots/pspg-4.3.0-mc-111x34.png",
+      "https://raw.githubusercontent.com/okbob/pspg/33da4c04a4123da119dfb90bd4f09797bb200327/screenshots/pspg-4.3.0-foxpro-111x34.png",
+      "https://raw.githubusercontent.com/okbob/pspg/33da4c04a4123da119dfb90bd4f09797bb200327/screenshots/pspg-5.5-default.png"
+    ],
+    "page": "https://github.com/okbob/pspg",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:px0",
+    "action": "use",
+    "images": ["https://px0.ai/images/docs/quickstart-ui.jpg"],
+    "page": "https://px0.ai/docs/getting-started/quickstart",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "rpm-fedora:qhexedit2",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Simsys/qhexedit2/5b6b9f3b64805ed3614b9d6960bc4e8209d068e7/doc/html/qhexedit.png",
+      "https://raw.githubusercontent.com/Simsys/qhexedit2/5b6b9f3b64805ed3614b9d6960bc4e8209d068e7/doc/dark.png"
+    ],
+    "page": "https://github.com/Simsys/qhexedit2/tree/HEAD/doc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:qtile-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/qtile/qtile.org/56a7e2b09bd0283e7e24a086b842befa6a330b41/assets/images/screenshots/shells.png"
+    ],
+    "page": "https://qtile.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:qtscrcpy",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:qui",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/autobrr/qui/d560020cede5f7626cdf6fb2a1e3e70dd2f82d54/.github/assets/qui.png"
+    ],
+    "page": "https://github.com/autobrr/qui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:qwen-code-bin",
+    "action": "use",
+    "images": [
+      "https://img.alicdn.com/imgextra/i2/O1CN01K0nwj41RM1Il8kB0t_!!6000000002096-2-tps-1544-1060.png"
+    ],
+    "page": "https://github.com/QwenLM/qwen-code",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:raddebugger",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:radeontop-git",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/11575/67134324-fdec5300-f211-11e9-8597-394d9c062fe7.png"
+    ],
+    "page": "https://github.com/clbr/radeontop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:rbw-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:recomplauncher-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/elripalda/RecompLauncher/26ec7cb02d88c500a22fa2442d73384c89b53161/docs/images/library.jpg",
+      "https://raw.githubusercontent.com/elripalda/RecompLauncher/26ec7cb02d88c500a22fa2442d73384c89b53161/docs/images/game.jpg",
+      "https://raw.githubusercontent.com/elripalda/RecompLauncher/26ec7cb02d88c500a22fa2442d73384c89b53161/docs/images/settings.jpg"
+    ],
+    "page": "https://github.com/elripalda/RecompLauncher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:rmux",
+    "action": "use",
+    "images": ["https://rmux.io/web-share-browser.gif"],
+    "page": "https://github.com/Helvesec/rmux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:rtorrent-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:rustnet-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/domcyrus/rustnet/13b824e361004a9b96425f44460d83489097b487/assets/screenshots/overview.png",
+      "https://raw.githubusercontent.com/domcyrus/rustnet/13b824e361004a9b96425f44460d83489097b487/assets/screenshots/graph.png",
+      "https://raw.githubusercontent.com/domcyrus/rustnet/13b824e361004a9b96425f44460d83489097b487/assets/screenshots/details.png"
+    ],
+    "page": "https://github.com/domcyrus/rustnet",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:rusty-teams",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/2c621dae6a216a056681d0d2aabacd2dcd0b9e67/site/assets/img/hero-1600.webp",
+      "https://raw.githubusercontent.com/danieldaeschle/rusty-teams/2c621dae6a216a056681d0d2aabacd2dcd0b9e67/site/assets/img/channels-1600.webp"
+    ],
+    "page": "https://github.com/danieldaeschle/rusty-teams",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:s-tui-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/amanusk/s-tui/a10e661e05f8c0855507d191203ad664683ae9f0/ScreenShots/s-tui-1.0.gif"
+    ],
+    "page": "https://github.com/amanusk/s-tui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:samply-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:sc-im",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/andmarti1424/sc-im/8cd391b19d4e17ca9a4cdb5e412f67ac587f2257/screenshots/scim4.png",
+      "https://raw.githubusercontent.com/andmarti1424/sc-im/8cd391b19d4e17ca9a4cdb5e412f67ac587f2257/screenshots/scim5.png",
+      "https://raw.githubusercontent.com/andmarti1424/sc-im/8cd391b19d4e17ca9a4cdb5e412f67ac587f2257/screenshots/scim-plot-graph.gif"
+    ],
+    "page": "https://github.com/andmarti1424/sc-im",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:sddm-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/sddm/sddm/d0937bc937d6d3105dfbc38d140bb262510ca3d4/data/themes/maldives/maldives.jpg",
+      "https://raw.githubusercontent.com/sddm/sddm/d0937bc937d6d3105dfbc38d140bb262510ca3d4/data/themes/elarun/elarun.jpg"
+    ],
+    "page": "https://github.com/sddm/sddm",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:serie-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/lusingander/serie/bf540d75e7ff352a4df56a8ccfc5045c2b9654dd/img/order-topo.png",
+      "https://raw.githubusercontent.com/lusingander/serie/bf540d75e7ff352a4df56a8ccfc5045c2b9654dd/img/style-rounded.png"
+    ],
+    "page": "https://github.com/lusingander/serie",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:skills-manager",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/xingkongliang/skills-manager/9ba94d0427b602ada29c4eac636f1c70fffb0f81/assets/demo/library.png",
+      "https://raw.githubusercontent.com/xingkongliang/skills-manager/9ba94d0427b602ada29c4eac636f1c70fffb0f81/assets/demo/global-workspace.png"
+    ],
+    "page": "https://github.com/xingkongliang/skills-manager",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:skillshare",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/runkids/skillshare/6420c5d0a26d34be31202721292ec89039f18077/.github/assets/ui/web-dashboard-demo.png",
+      "https://raw.githubusercontent.com/runkids/skillshare/6420c5d0a26d34be31202721292ec89039f18077/.github/assets/ui/web-skills-demo.png",
+      "https://raw.githubusercontent.com/runkids/skillshare/6420c5d0a26d34be31202721292ec89039f18077/.github/assets/audit-tui.png"
+    ],
+    "page": "https://github.com/runkids/skillshare",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:slackdump",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/rusq/slackdump/c53ebfc3bcab9a272c9679d96dacb048ef0c9eda/doc/slackdump.webp"
+    ],
+    "page": "https://github.com/rusq/slackdump",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:slskd",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/17145758/193288396-dc3cc83d-6d93-414a-93f6-cea0696ac245.png",
+      "https://user-images.githubusercontent.com/17145758/193289840-3aee153f-3656-4f15-b086-8b1ca25d38bb.png",
+      "https://user-images.githubusercontent.com/17145758/193286989-30bd524d-81b6-4721-bd72-e4438c2b7b69.png"
+    ],
+    "page": "https://github.com/slskd/slskd",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:sm-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:snapcast",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/snapcast/snapweb/7ee9d8872405ad73fcfc8c98a2c38c4a7b19aad3/snapweb_dark.png",
+      "https://raw.githubusercontent.com/snapcast/snapweb/7ee9d8872405ad73fcfc8c98a2c38c4a7b19aad3/snapweb_light.png"
+    ],
+    "page": "https://github.com/snapcast/snapcast",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:sngrep",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/irontec/sngrep/7b663b7dd77cb51ad34a47971597b6fe0d5a4bfa/images/call_list.png"
+    ],
+    "page": "https://github.com/irontec/sngrep/wiki/Screenshots",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:sofka",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/nklmilojevic/sofka/f9b639edd4dfcf4b00412d9ef9da7c0118977093/docs/demo.gif"
+    ],
+    "page": "https://github.com/nklmilojevic/sofka",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "appimage:sourcegit-scm:sourcegit",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:spirula-studio",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:spnavcfg",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch:spotify-player",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/40011582/140253591-706d15d4-08c9-4527-997a-79fac73dee20.png",
+      "https://user-images.githubusercontent.com/40011582/140253630-d958c5ea-23bc-4528-b40b-aa6fa68b5735.png",
+      "https://user-images.githubusercontent.com/40011582/140253653-5b156a8f-538b-4e68-9d52-0a379477574f.png"
+    ],
+    "page": "https://github.com/aome510/spotify-player/blob/master/examples/README.md",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:stabilitymatrix",
+    "action": "use",
+    "images": ["https://cdn.lykos.ai/static/sc-checkpoints-find-connected.gif"],
+    "page": "https://github.com/LykosAI/StabilityMatrix",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:suwayomi-server-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:sway-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:sway-notification-center",
+    "action": "use",
+    "images": ["https://github.com/user-attachments/assets/5993cbb2-a54d-4d1c-9289-b7e2b9d0a09f"],
+    "page": "https://github.com/ErikReider/SwayNotificationCenter",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:swayfx",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/wlrfx/swayfx/15f4b26dea79d3c294383b4f17ec8d84629e00a4/assets/swayfx_screenshot.jpg"
+    ],
+    "page": "https://github.com/wlrfx/swayfx",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:swaylock-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:swayosd-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tagstudio",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/TagStudioDev/TagStudio/9b155ca1a42c5779046227a2c4bbf73b0239981c/docs/assets/screenshot.png",
+      "https://raw.githubusercontent.com/TagStudioDev/TagStudio/9b155ca1a42c5779046227a2c4bbf73b0239981c/docs/assets/tag_color_manager.png"
+    ],
+    "page": "https://github.com/TagStudioDev/TagStudio",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:teleport",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/gravitational/teleport/1283425b60ec5f60d509ba4c791183d452923ff7/docs/img/get-started/get-started-enroll-resources@2x.png",
+      "https://raw.githubusercontent.com/gravitational/teleport/1283425b60ec5f60d509ba4c791183d452923ff7/docs/img/get-started/get-started-audit-log@2x.png"
+    ],
+    "page": "https://github.com/gravitational/teleport/tree/master/docs/img",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch:television",
+    "action": "use",
+    "images": ["https://github.com/user-attachments/assets/0ff21160-6060-4804-ae0b-2ce9500ed9c5"],
+    "page": "https://github.com/alexpasmantier/television",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch:termscp",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/veeso/termscp/ea49b7acbe3e72dd28c7740454af18704629c6ee/assets/images/explorer.gif"
+    ],
+    "page": "https://github.com/veeso/termscp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tg-ws-proxy",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tidemail-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/allisonhere/tidemail/a685c2c6aacef07e4eeb66e9847e4d803ae0b9bd/images/inbox-tags.png",
+      "https://raw.githubusercontent.com/allisonhere/tidemail/a685c2c6aacef07e4eeb66e9847e4d803ae0b9bd/images/needs-you-safe-links.png",
+      "https://raw.githubusercontent.com/allisonhere/tidemail/a685c2c6aacef07e4eeb66e9847e4d803ae0b9bd/images/tidemail.png"
+    ],
+    "page": "https://github.com/allisonhere/tidemail",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tofi",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/philj56/tofi/1eb6137572ab6c257ab6ab851d5d742167c18120/screenshot_fullscreen.png",
+      "https://raw.githubusercontent.com/philj56/tofi/1eb6137572ab6c257ab6ab851d5d742167c18120/screenshot_dark_paper.png"
+    ],
+    "page": "https://github.com/philj56/tofi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tokscale",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/junhoyeo/tokscale/cb022f0cf6dbf9ae46475318f949309c05d12ebb/.github/assets/tui-overview.png",
+      "https://raw.githubusercontent.com/junhoyeo/tokscale/cb022f0cf6dbf9ae46475318f949309c05d12ebb/.github/assets/tui-models.png",
+      "https://raw.githubusercontent.com/junhoyeo/tokscale/cb022f0cf6dbf9ae46475318f949309c05d12ebb/.github/assets/tui-stats.png"
+    ],
+    "page": "https://github.com/junhoyeo/tokscale",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tpack",
+    "action": "use",
+    "images": [
+      "https://github.com/user-attachments/assets/62b32a4d-5320-4198-a6a9-248441e89f94",
+      "https://github.com/user-attachments/assets/42872613-3348-4979-b463-736895c15911"
+    ],
+    "page": "https://github.com/tmuxpack/tpack",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tsui",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ttl",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/lance0/ttl/d8037ce52e479c55fcf5e828c5eca7cbbdc00632/docs/demo.gif"
+    ],
+    "page": "https://github.com/lance0/ttl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tty-clock",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tty-solitaire-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mpereira/tty-solitaire/8401c4d287e6e6155ec1cd8f6e183f0af42de0b3/resources/ttysolitaire.gif"
+    ],
+    "page": "https://github.com/mpereira/tty-solitaire",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ttyper-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/max-niederman/ttyper/e218bad9d5c546ff31c1b2a141a42c2eebf50d23/resources/recording.gif"
+    ],
+    "page": "https://github.com/max-niederman/ttyper",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tuicr-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/agavra/tuicr/93060b3cafd5e5fefa09036b23eeeee9ad223ad3/public/tuicr-demo.gif"
+    ],
+    "page": "https://github.com/agavra/tuicr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tuios-bin",
+    "action": "use",
+    "images": [
+      "https://tuios.dev/shots/overview.webp",
+      "https://tuios.dev/shots/inbox.webp",
+      "https://tuios.dev/shots/settings.webp"
+    ],
+    "page": "https://github.com/Gaurav-Gosain/tuios",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tuxedo",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/webstonehq/tuxedo/c906d61b898b92a2a71e5237129b6e6522b5647f/docs/demo.gif"
+    ],
+    "page": "https://github.com/webstonehq/tuxedo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:umbriel-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/noctalia-dev/umbriel/3ad800ce8ed6679142572e6ac1d449bd475b08d1/docs/user/assets/layout-dwindle.webp",
+      "https://raw.githubusercontent.com/noctalia-dev/umbriel/3ad800ce8ed6679142572e6ac1d449bd475b08d1/docs/user/assets/tab-groups.webp",
+      "https://raw.githubusercontent.com/noctalia-dev/umbriel/3ad800ce8ed6679142572e6ac1d449bd475b08d1/docs/user/assets/workspaces-overview.webp"
+    ],
+    "page": "https://github.com/noctalia-dev/umbriel/tree/main/docs/user",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:uptime-kuma",
+    "action": "use",
+    "images": [
+      "https://uptime.kuma.pet/img/light.jpg",
+      "https://user-images.githubusercontent.com/1336778/212262296-e6205815-ad62-488c-83ec-a5b0d0689f7c.jpg",
+      "https://user-images.githubusercontent.com/1336778/134628766-a3fe0981-0926-4285-ab46-891a21c3e4cb.png"
+    ],
+    "page": "https://github.com/louislam/uptime-kuma",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:usbtop",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:usbtree",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/gnomeria/usbtree/08ce57d8aca522a4d370b8be0f59c5f2a7219bc1/docs/screenshots/demo.png"
+    ],
+    "page": "https://github.com/gnomeria/usbtree",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:usbview",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vanilla-wiiu-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/vanilla-wiiu/vanilla/9f205694e2f940278ae335adb370c8b660aa7195/images/screenshot2.png"
+    ],
+    "page": "https://github.com/vanilla-wiiu/vanilla/tree/master/images",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:venera-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vicinae",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/vicinaehq/vicinae/2180e79e01ad017a2590c7a1063bc846ccd25e11/extra/screenshot.png",
+      "https://raw.githubusercontent.com/vicinaehq/vicinae/2180e79e01ad017a2590c7a1063bc846ccd25e11/.github/assets/clipboard-history-gruvbox.png",
+      "https://raw.githubusercontent.com/vicinaehq/vicinae/2180e79e01ad017a2590c7a1063bc846ccd25e11/.github/assets/theme-view.png"
+    ],
+    "page": "https://github.com/vicinaehq/vicinae/tree/main/.github/assets",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:video-compare",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/pixop/video-compare/c0656fea00ae598b1419dae4ed9925e8f9e5f958/docs/images/screenshot_1.jpg",
+      "https://raw.githubusercontent.com/pixop/video-compare/c0656fea00ae598b1419dae4ed9925e8f9e5f958/docs/images/screenshot_2.jpg",
+      "https://raw.githubusercontent.com/pixop/video-compare/c0656fea00ae598b1419dae4ed9925e8f9e5f958/docs/images/screenshot_3.jpg"
+    ],
+    "page": "https://github.com/pixop/video-compare",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:videoduplicatefinder",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/46010672/129763067-8855a538-4a4f-4831-ac42-938eae9343bd.png"
+    ],
+    "page": "https://github.com/0x90d/videoduplicatefinder",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vis-git",
+    "action": "use",
+    "images": ["https://asciinema.org/a/41361.png"],
+    "page": "https://github.com/martanne/vis",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vit-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vkmark-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vortex",
+    "action": "use",
+    "images": ["https://github.com/user-attachments/assets/cc0add83-86b0-43fa-aab1-1fe9894f8ef4"],
+    "page": "https://github.com/Nexus-Mods/Vortex/releases/tag/v2.6.0",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:vrcx",
+    "action": "use",
+    "images": ["https://github.com/user-attachments/assets/2b3877a1-2052-4b70-bd4e-ee87bf9c89b5"],
+    "page": "https://github.com/vrcx-team/VRCX/wiki/Themes",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:warp-terminal",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/warpdotdev/docs/d9a61d57d14eaf991c841324abb406642472a136/src/assets/agent-platform/agent-modality-conversation-view.png",
+      "https://raw.githubusercontent.com/warpdotdev/docs/d9a61d57d14eaf991c841324abb406642472a136/src/assets/agent-platform/agent-conversations-new-modality.png"
+    ],
+    "page": "https://github.com/warpdotdev/docs/tree/d9a61d57d14eaf991c841324abb406642472a136/src/assets/agent-platform",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wavemon-git",
+    "action": "use",
+    "images": [
+      "https://cloud.githubusercontent.com/assets/5132989/8640926/1f8436a0-28c6-11e5-9336-a79fd002c324.png"
+    ],
+    "page": "https://github.com/uoaerg/wavemon",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:waybar-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Alexays/Waybar/5be86bc23f09cb9ae8d73cff5c56aa50c669e1cc/preview.png"
+    ],
+    "page": "https://github.com/Alexays/Waybar",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wayfire-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/WayfireWM/wayfirewm.github.io/17c22791f9e855ff47d31786a07bca9e4de74aec/assets/images/rounded-corners.png"
+    ],
+    "page": "https://wayfire.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wdisplays-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/artizirk/wdisplays/4879651019ffba6a8974ec08cf3bb3a220ffdd33/wdisplays.png"
+    ],
+    "page": "https://github.com/artizirk/wdisplays",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:webos-dev-manager-bin",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/830358/215522298-eadebc84-661b-40ad-b6a9-9379710f88dc.png",
+      "https://user-images.githubusercontent.com/830358/215523117-0fdbde24-a503-4eed-8e2f-50a3486ce7f7.png",
+      "https://user-images.githubusercontent.com/830358/215522354-50997437-e3de-43a9-89cc-52cdaecb0502.png"
+    ],
+    "page": "https://github.com/webosbrew/dev-manager-desktop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wl-mirror-git",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/4077106/141605347-37ba690c-f885-422a-93a6-81d5a48bee13.png"
+    ],
+    "page": "https://github.com/Ferdi265/wl-mirror",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wlogout",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/ArtsyMacaw/wlogout/350fe88bd5fe818b386d503d766fe34b6ba0f87d/example.png"
+    ],
+    "page": "https://github.com/ArtsyMacaw/wlogout",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wob-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:workdaddy-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:workmux-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/raine/workmux/ed6f3ac961a3ffb132f547fbc3e72603a8322250/meta/screenshot_20260329_165534.webp",
+      "https://raw.githubusercontent.com/raine/workmux/ed6f3ac961a3ffb132f547fbc3e72603a8322250/docs/src/assets/screenshots/dashboard.webp",
+      "https://raw.githubusercontent.com/raine/workmux/ed6f3ac961a3ffb132f547fbc3e72603a8322250/docs/src/assets/screenshots/diff-view.webp"
+    ],
+    "page": "https://github.com/raine/workmux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xdot-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/wiki/jrfonseca/xdot.py/xdot-profile1.png",
+      "https://raw.githubusercontent.com/wiki/jrfonseca/xdot.py/xdot-sample.png"
+    ],
+    "page": "https://github.com/jrfonseca/xdot.py",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xsecurelock-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:youwee-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/vanloctech/youwee/4592e1e91d4274a87102d5a6e187f0e81839f664/docs/screenshots/youwee-youtube.png",
+      "https://raw.githubusercontent.com/vanloctech/youwee/4592e1e91d4274a87102d5a6e187f0e81839f664/docs/screenshots/youwee-library.png"
+    ],
+    "page": "https://github.com/vanloctech/youwee",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "zenity",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/GNOME/zenity/2bf9bb61aaae6057371579a170f061bfe4865ae9/help/C/figures/zenity-fileselection-screenshot.png",
+      "https://raw.githubusercontent.com/GNOME/zenity/2bf9bb61aaae6057371579a170f061bfe4865ae9/help/C/figures/zenity-forms-screenshot.png"
+    ],
+    "page": "https://github.com/GNOME/zenity/tree/2bf9bb61aaae6057371579a170f061bfe4865ae9/help/C/figures",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:zfsbootmenu",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/zbm-dev/zfsbootmenu/4293dd1f32538625dca87bf85b867251c8d3c2f3/media/v2.3.0-multi-be.png",
+      "https://raw.githubusercontent.com/zbm-dev/zfsbootmenu/4293dd1f32538625dca87bf85b867251c8d3c2f3/media/v2.1.0-multi-be.png"
+    ],
+    "page": "https://github.com/zbm-dev/zfsbootmenu",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:procps-ng-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qasconfig",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gammastep-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:intel-gpu-tools-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:metacity",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mutter-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:tecla",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xdg-desktop-portal-gnome-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:screen-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:pinentry-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:goaccess-git",
+    "action": "use",
+    "images": [
+      "https://goaccess.io/images/goaccess-real-time-term-gh-2026-1.png",
+      "https://goaccess.io/images/goaccess-real-time-html-gh-2026.png"
+    ],
+    "page": "https://github.com/allinurl/goaccess",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xfce4-notifyd-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gource-git",
+    "action": "use",
+    "images": [
+      "https://gource.io/images/gource-git.jpg",
+      "https://gource.io/images/gource-linux.jpg"
+    ],
+    "page": "https://gource.io/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:less-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:bwm-ng",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:iotop",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:herdr",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/ogulcancelik/herdr/fc0f99a5c54e40e60270c4f91c20ebaef03bb924/assets/screenshot.png"
+    ],
+    "page": "https://github.com/ogulcancelik/herdr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wofi-hg",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:cage-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:mg",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:hunk",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/modem-dev/hunk/88529abb7f6cf8e9800c1c03e6c5ef7980db8c58/website/public/docs/images/review-stream.webp",
+      "https://raw.githubusercontent.com/modem-dev/hunk/88529abb7f6cf8e9800c1c03e6c5ef7980db8c58/website/public/docs/images/agent-comments.webp",
+      "https://hunk.dev/shot-github-dark.webp"
+    ],
+    "page": "https://github.com/modem-dev/hunk",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:hydra-launcher-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/hydralauncher/hydra/82a4cae388826638dbabd40854956393412add2e/docs/screenshot.png"
+    ],
+    "page": "https://github.com/hydralauncher/hydra",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:i3-wm",
+    "action": "use",
+    "images": ["https://i3wm.org/screenshots/i3-15.png", "https://i3wm.org/screenshots/i3-14.png"],
+    "page": "https://i3wm.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:kdenetwork-filesharing",
+    "action": "use",
+    "images": ["https://cdn.kde.org/screenshots/kdenetwork-filesharing/kdenetwork-filesharing.png"],
+    "page": "https://invent.kde.org/network/kdenetwork-filesharing/-/blob/master/org.kde.kdenetwork-filesharing.metainfo.xml",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:keditbookmarks",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:milou-git",
+    "action": "use",
+    "images": [
+      "https://kde.org/announcements/plasma/5/5.12.0/krunner.png",
+      "https://userbase.kde.org/images.userbase/0/0f/KRunner.png"
+    ],
+    "page": "https://kde.org/announcements/plasma/5/5.12.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:dialog",
+    "action": "use",
+    "images": [
+      "https://invisible-island.net/dialog/images/demo-menubox.png",
+      "https://invisible-island.net/dialog/images/demo-checklist.png",
+      "https://invisible-island.net/dialog/images/demo-calendar.png"
+    ],
+    "page": "https://invisible-island.net/dialog/dialog-figures.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-ubuntu:jless",
+    "action": "use",
+    "images": ["https://jless.io/assets/jless-recording.gif"],
+    "page": "https://jless.io",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tig-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nudoku",
+    "action": "use",
+    "images": ["https://i.postimg.cc/q7dC8RJz/nudoku-1-0-0.png"],
+    "page": "https://jubalh.github.io/nudoku/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:xkeycaps",
+    "action": "use",
+    "images": ["https://www.jwz.org/xkeycaps/xkeycaps.gif"],
+    "page": "https://www.jwz.org/xkeycaps/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:bluedevil-git",
+    "action": "use",
+    "images": [
+      "https://kde.org/announcements/plasma/5/5.20.0/bluetooth.png",
+      "https://raw.githubusercontent.com/KDE/bluedevil/c1d8c419c8f5ab7e04a8aec122c3326daa42fbd0/doc/bluetooth-kcm.png",
+      "https://raw.githubusercontent.com/KDE/bluedevil/c1d8c419c8f5ab7e04a8aec122c3326daa42fbd0/doc/bluetooth-add.png"
+    ],
+    "page": "https://kde.org/announcements/plasma/5/5.20.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kaccounts-integration-git",
+    "action": "use",
+    "images": ["https://userbase.kde.org/images.userbase/8/83/SettingsAccountProvider.png"],
+    "page": "https://userbase.kde.org/System_Settings/Online_Accounts",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kgamma",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kscreen-git",
+    "action": "use",
+    "images": ["https://kde.org/announcements/plasma/5/5.2.0/kscreen.png"],
+    "page": "https://kde.org/announcements/plasma/5/5.12.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ksshaskpass-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kwin-x11",
+    "action": "use",
+    "images": [
+      "https://kde.org/announcements/plasma/5/5.24.0/Overview_720p.png",
+      "https://kde.org/announcements/plasma/5/5.17.0/window-borders.png"
+    ],
+    "page": "https://kde.org/announcements/plasma/5/5.24.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kmenuedit-git",
+    "action": "use",
+    "images": ["https://kde.org/announcements/plasma/6/6.3.0/Menu_edit.png"],
+    "page": "https://kde.org/announcements/plasma/6/6.3.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:plasma-desktop-git",
+    "action": "use",
+    "images": [
+      "https://kde.org/announcements/plasma/6/6.7.0/fullscreen_with_apps.png",
+      "https://kde.org/announcements/plasma/5/5.24.0/fullscreen_with_apps.png"
+    ],
+    "page": "https://kde.org/announcements/plasma/6/6.7.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:plasma-disks-git",
+    "action": "use",
+    "images": ["https://cdn.kde.org/screenshots/plasma-disks/plasma-disks.png"],
+    "page": "https://invent.kde.org/plasma/plasma-disks/-/blob/master/org.kde.plasma.disks.metainfo.xml",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:plasma-nm-git",
+    "action": "use",
+    "images": [
+      "https://kde.org/announcements/plasma/5/5.23.0/plasma-nm.png",
+      "https://kde.org/announcements/plasma/5/5.4.0/plasma-screen-nm-graph-shadow.png"
+    ],
+    "page": "https://kde.org/announcements/plasma/5/5.23.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:plasma-pa-git",
+    "action": "use",
+    "images": [
+      "https://kde.org/content/plasma-desktop/plasma-systemtray.png",
+      "https://kde.org/announcements/plasma/5/5.10.0/plasma-pa.png"
+    ],
+    "page": "https://kde.org/plasma-desktop/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:plasma-thunderbolt-git",
+    "action": "use",
+    "images": ["https://kde.org/announcements/plasma/5/5.17.0/thunderbolt.png"],
+    "page": "https://kde.org/announcements/plasma/5/5.17.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:plasma-vault-git",
+    "action": "use",
+    "images": ["https://kde.org/announcements/plasma/5/5.11.0/plasma-vault.png"],
+    "page": "https://kde.org/announcements/plasma/5/5.11.0/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:plasma-workspace-git",
+    "action": "use",
+    "images": [
+      "https://kde.org/content/plasma-desktop/plasma-launcher.png",
+      "https://kde.org/announcements/plasma/6/6.8.0/fullscreen_with_apps.png"
+    ],
+    "page": "https://kde.org/plasma-desktop/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:powerdevil-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/KDE/powerdevil/d19dbf085ec8a9d85d77df3065d14d83047a2aaf/doc/kcm/energy.png",
+      "https://kde.org/announcements/plasma/6/6.2.0/Power_Profiles.png"
+    ],
+    "page": "https://github.com/KDE/powerdevil/tree/master/doc/kcm",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:jaaa",
+    "action": "use",
+    "images": [
+      "https://kokkinizita.linuxaudio.org/linuxaudio/pict/jaaa1.png",
+      "https://kokkinizita.linuxaudio.org/linuxaudio/pict/jaaa2.png"
+    ],
+    "page": "https://kokkinizita.linuxaudio.org/linuxaudio/jaaa-pict.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kmail-account-wizard-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:akonadiconsole-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/KDE/kmail/1df030157f483cb6d5e055f39310cd2f0030e2bb/doc/kmail2/akonadiconsole.png"
+    ],
+    "page": "https://github.com/KDE/kmail/tree/master/doc/kmail2",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mbox-importer-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:compiz",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:grub-customizer",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:powermanga",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/brunonymous/Powermanga/da3de33822d02b6c9f8850e630da0401f65344e4/html/powermanga_en/powermanga_en_fichiers/image015.jpg",
+      "https://raw.githubusercontent.com/brunonymous/Powermanga/da3de33822d02b6c9f8850e630da0401f65344e4/html/powermanga_en/powermanga_en_fichiers/image013.jpg",
+      "https://raw.githubusercontent.com/brunonymous/Powermanga/da3de33822d02b6c9f8850e630da0401f65344e4/html/powermanga_en/powermanga_en_fichiers/image007.jpg"
+    ],
+    "page": "https://github.com/brunonymous/Powermanga/tree/master/html/powermanga_en",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:khal-git",
+    "action": "use",
+    "images": ["https://lostpackets.de/images/khal.png"],
+    "page": "https://lostpackets.de/khal/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ambermoon-net",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/Pyrdacor/Ambermoon.net/630e12ae23958950e2f61000054b6894a00bfd4e/Screenshots/MapRendering2.png",
+      "https://raw.githubusercontent.com/Pyrdacor/Ambermoon.net/630e12ae23958950e2f61000054b6894a00bfd4e/Screenshots/Map3D.png",
+      "https://raw.githubusercontent.com/Pyrdacor/Ambermoon.net/630e12ae23958950e2f61000054b6894a00bfd4e/Screenshots/Battle.png"
+    ],
+    "page": "https://github.com/Pyrdacor/Ambermoon.net",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:nox",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:z-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:lxrandr",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/lxde/old.lxde.org/490930b321b5c84177c6d36c1e98c3c77833d525/sites/default/files/images/lxrandr.png"
+    ],
+    "page": "https://github.com/lxde/old.lxde.org/tree/master/lxrandr_one_monitor_connected",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lxqt-config-git",
+    "action": "use",
+    "images": [
+      "https://lxqt-project.org/images/screenshots/arch-colors.png",
+      "https://lxqt-project.org/images/screenshots/plasma.png"
+    ],
+    "page": "https://lxqt-project.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lxqt-notificationd-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lxqt-session-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/lxqt/lxqt-session/ff7f6a9afc8b705eb3fa8ac56eec86cdcf787d01/lxqt-config-session.png",
+      "https://lxqt-project.org/images/screenshots/clearlooks.png"
+    ],
+    "page": "https://github.com/lxqt/lxqt-session",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:lxqt-admin-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/lxqt/lxqt-admin/121e17c7eb2403ddd2de558cb5b3c49572f5a5cd/lxqt-admin-time.png"
+    ],
+    "page": "https://github.com/lxqt/lxqt-admin",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:mate-notification-daemon",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mate-panel-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mate-desktop/mate-desktop.org/6f6ce4b81a93d2802b27963c3832f2cf05e0f6a8/static/images/screenshot.jpg"
+    ],
+    "page": "https://mate-desktop.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:mate-power-manager",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fstl",
+    "action": "use",
+    "images": [
+      "https://www.mattkeeter.com/projects/fstl/eiffel.png",
+      "https://www.mattkeeter.com/projects/fstl/cayman.png"
+    ],
+    "page": "https://www.mattkeeter.com/projects/fstl/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mimo-code-bin",
+    "action": "use",
+    "images": [
+      "https://mimo.xiaomi.com/coder/assets/feature-context.png",
+      "https://mimo.xiaomi.com/coder/assets/feature-model.png"
+    ],
+    "page": "https://mimo.xiaomi.com/coder",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-arch-appstream:mullvad-vpn",
+    "action": "use",
+    "images": ["https://media.mullvad.net/web/desktop-2024.png"],
+    "page": "https://mullvad.net/en/download/vpn/linux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mupen64plus-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ncmpc-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/MusicPlayerDaemon/website/bf810224ea90b17887f6339916bf8b769e997b6f/content/clients/ncmpc/screenshot.png"
+    ],
+    "page": "https://www.musicpd.org/clients/ncmpc/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "neomutt",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fim",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nsnake",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/alexdantas/nsnake.homepage/8fa1087af3f4338db0447bbf905a1f6e5d883db9/img/large-maze-with-lots-of-fruits.png",
+      "https://raw.githubusercontent.com/alexdantas/nsnake.homepage/8fa1087af3f4338db0447bbf905a1f6e5d883db9/img/arcade-menu.png"
+    ],
+    "page": "https://github.com/alexdantas/nsnake.homepage",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nyancat-git",
+    "action": "use",
+    "images": ["https://nyancat.dakko.us/nyancat.png"],
+    "page": "https://nyancat.dakko.us/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "itrue-octoprint",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/OctoPrint/octoprint.org/cbafd93665e930229a64c129b5578041c682c7b7/assets/img/screenshots/temperature-tab.png",
+      "https://raw.githubusercontent.com/OctoPrint/octoprint.org/cbafd93665e930229a64c129b5578041c682c7b7/assets/img/screenshots/control-tab.png",
+      "https://raw.githubusercontent.com/OctoPrint/octoprint.org/cbafd93665e930229a64c129b5578041c682c7b7/assets/img/screenshots/gcode-viewer-tab.png"
+    ],
+    "page": "https://octoprint.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:oh-my-pi",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/can1357/oh-my-pi/092a62cb60df722cfd403a49b7bf2370d4dee1cf/assets/python.webp",
+      "https://raw.githubusercontent.com/can1357/oh-my-pi/092a62cb60df722cfd403a49b7bf2370d4dee1cf/assets/ask.webp",
+      "https://raw.githubusercontent.com/can1357/oh-my-pi/092a62cb60df722cfd403a49b7bf2370d4dee1cf/assets/slash.webp"
+    ],
+    "page": "https://github.com/can1357/oh-my-pi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:hwloc",
+    "action": "use",
+    "images": ["https://www.open-mpi.org/projects/hwloc/lstopo.png"],
+    "page": "https://www.open-mpi.org/projects/hwloc/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "openbao",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:openbox-git",
+    "action": "use",
+    "images": [
+      "https://openbox.org/assets/images/pipemenus/Ob-chromium-scrot.png",
+      "https://openbox.org/help/images/GNOME-Openbox.png"
+    ],
+    "page": "https://openbox.org/pipemenus",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "openclaw",
+    "action": "use",
+    "images": ["https://openclaw.ai/blog/openclaw-2-accidentally/browser-app.jpg"],
+    "page": "https://openclaw.ai/blog/openclaw-agent-skill-workshop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "cups",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "openrefine",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/OpenRefine/openrefine.org/a3d50838cbea2a2535c49ee2d7e29abbead0b73b/static/img/projectscreen.png",
+      "https://raw.githubusercontent.com/OpenRefine/openrefine.org/a3d50838cbea2a2535c49ee2d7e29abbead0b73b/static/img/expression-editor.png",
+      "https://raw.githubusercontent.com/OpenRefine/openrefine.org/a3d50838cbea2a2535c49ee2d7e29abbead0b73b/static/img/wikidata-schema.png"
+    ],
+    "page": "https://openrefine.org/docs/manual/running",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:paseo",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/getpaseo/paseo/2d6c9f6d181cd5114edf153919d84ef89ab5457e/packages/website/public/homepage-hero.png",
+      "https://raw.githubusercontent.com/getpaseo/paseo/2d6c9f6d181cd5114edf153919d84ef89ab5457e/docs/qa-evidence/sidebar-empty-state-card/after-dark.png"
+    ],
+    "page": "https://github.com/getpaseo/paseo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nono",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:composer-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/performous/composer/b4e33538fdfbd6cf7f155ba7b05322176d641c2a/docs/screenshot.png"
+    ],
+    "page": "https://github.com/performous/composer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:profanity-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/profanity-im/profanity-im.github.io/e49bb457042ee6c3af7dc10c7a56c874469309cd/images/prof-1.webp",
+      "https://raw.githubusercontent.com/profanity-im/profanity-im.github.io/e49bb457042ee6c3af7dc10c7a56c874469309cd/images/prof-pink.webp"
+    ],
+    "page": "https://profanity-im.github.io",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qemu-system-arm",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qemu-system-mips",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qemu-system-ppc",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qemu-system-riscv",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qemu-system-s390x",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/qemu/qemu-web/1e6203c83fd1fbc8882fe7fedbd572cead42afdc/screenshots/qemu-advent-calendar-s390-moon-buggy.png"
+    ],
+    "page": "https://www.qemu.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qemu-system-sparc",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:qemu-system-x86",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/qemu/qemu-web/1e6203c83fd1fbc8882fe7fedbd572cead42afdc/screenshots/800px-Qemu_linux.png",
+      "https://raw.githubusercontent.com/qemu/qemu-web/1e6203c83fd1fbc8882fe7fedbd572cead42afdc/screenshots/qemu-debian-wheezy-shell-with-haxm.png"
+    ],
+    "page": "https://www.qemu.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:fcitx5-qingjian-bin",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/qingjian-team/qingjian-web/16480147d803ceb918a27be5e1df962537d93185/static/assets/home/settings-fluent-en.webp"
+    ],
+    "page": "https://qingjian.app",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:qt5ct-svn",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:quickshell-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:rabbitmq-server",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/a426647fcea21f1aabe16e6cff6b608989036750/docs/feature-flags/management-ui-ff-panel.png",
+      "https://raw.githubusercontent.com/rabbitmq/rabbitmq-website/a426647fcea21f1aabe16e6cff6b608989036750/blog/2020-04-20-rabbitmq-gets-an-ha-upgrade/QQinManagementUI.png"
+    ],
+    "page": "https://www.rabbitmq.com/docs/feature-flags",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:rdesktop",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:nload",
+    "action": "use",
+    "images": ["https://www.roland-riegel.de/nload/screenshots/shot1.png"],
+    "page": "https://www.roland-riegel.de/nload/screenshots/index.html",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:satdump",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/SatDump/SatDump/9fee0793c7d42bea2d401d330422e18c33c126fa/docs/images/quick_start/proj4.png",
+      "https://raw.githubusercontent.com/SatDump/SatDump/9fee0793c7d42bea2d401d330422e18c33c126fa/gui-menu.png"
+    ],
+    "page": "https://github.com/SatDump/SatDump",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tea-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:servo-bin",
+    "action": "use",
+    "images": ["https://servo.org/img/home-servo-hero.png"],
+    "page": "https://servo.org/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:solidcraft",
+    "action": "use",
+    "images": [
+      "https://solidcraft.io/media/rover-poster.jpg",
+      "https://raw.githubusercontent.com/tangency-labs/solidcraft/0db854caa3cfd1ff76abb815bbcfdec08e13965e/docs/screenshots/timeline-2d-assembly.png"
+    ],
+    "page": "https://solidcraft.io/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:nedit",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:spring",
+    "action": "use",
+    "images": ["https://springrts.com/screenshot.php?id=1294"],
+    "page": "https://springrts.com/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:streamdeck-ui",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:superfile-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/yorukot/superfile/8c80d8a85f8954701991de84d733358edc6c5c2d/website/src/assets/demo.png"
+    ],
+    "page": "https://github.com/yorukot/superfile",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:surf",
+    "action": "use",
+    "images": ["https://surf.suckless.org/screenshots/surf+tabbed-20091028.jpg"],
+    "page": "https://surf.suckless.org/screenshots/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "termshark",
+    "action": "use",
+    "images": ["https://termshark.io/images/demo4.gif"],
+    "page": "https://termshark.io/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:throne",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:sl-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mtoyoda/sl/923e7d7ebc5c1f009755bdeb789ac25658ccce03/demo.gif"
+    ],
+    "page": "https://github.com/mtoyoda/sl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tmate-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:colord-kde",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:kcat",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:gdm-git",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:gnome-panel",
+    "action": "use",
+    "images": ["https://wiki.gnome.org/attachments/Projects(2f)GnomeFlashback/gnome-flashback.png"],
+    "page": "https://wiki.gnome.org/Projects/GnomeFlashback",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:notification-daemon",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:wxformbuilder",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:xplanet-svn",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:z-code",
+    "action": "use",
+    "images": [
+      "https://zcode.z.ai/content/docs/v2/screenshots/20261020-tasks/project-overview-en.webp",
+      "https://zcode.z.ai/content/docs/v2/screenshots/20260927-agent/zcode-agent-workspace-20260927-en-v2.webp"
+    ],
+    "page": "https://zcode.z.ai/en/docs/task-management",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "deb-debian:obconf",
+    "action": "use",
+    "images": [
+      "https://openbox.org/assets/images/obconf/ObConfTheme.png",
+      "https://openbox.org/assets/images/obconf/ObConfAppearance.png"
+    ],
+    "page": "https://openbox.org/obconf",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mate-control-center-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/mate-desktop/mate-desktop.org/6f6ce4b81a93d2802b27963c3832f2cf05e0f6a8/static/images/applications/mate-control-center-window.png"
+    ],
+    "page": "https://github.com/mate-desktop/mate-desktop.org/tree/master/static/images/applications",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:diff-pdf-git",
+    "action": "use",
+    "images": ["https://vslavik.github.io/diff-pdf/screenshot.png"],
+    "page": "https://vslavik.github.io/diff-pdf/",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:dusklight",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:mk8-online-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:ngbrecomp-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:takedawn-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
+  },
+  {
+    "appId": "pacman-aur:tlg-pc-bin",
+    "action": "none",
+    "checkedOn": "2026-12-24"
   }
 ]

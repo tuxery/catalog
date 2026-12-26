@@ -128632,5 +128632,3007 @@
     "page": "https://gitlab.com/KisuYami/kyfm",
     "addedBy": "llm",
     "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:lazygit-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/fe62bef0-6349-412d-8d7c-e665d159fed0",
+      "https://github.com/user-attachments/assets/d16345ad-4fcf-4682-b7b1-fb00b3e5d171"
+    ],
+    "page": "https://github.com/jesseduffield/lazygit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rofi-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/84911063/139428874-fe182dd6-82c6-49b8-8da1-920ddda3d1ed.mp4"
+    ],
+    "page": "https://github.com/davatorium/rofi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:niri-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/niri-wm/niri/assets/1794388/bce834b0-f205-434e-a027-b373495f9729"
+    ],
+    "page": "https://github.com/niri-wm/niri",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "rpm-fedora:copyparty",
+    "action": "video",
+    "videos": [
+      "https://a.ocv.me/pub/demo/pics-vids/up2k.webm",
+      "https://a.ocv.me/pub/demo/pics-vids/u2cli.webm"
+    ],
+    "page": "https://github.com/9001/copyparty",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:kainctl:isd",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a22868c0-fc01-4973-86ea-410b80b188a8"
+    ],
+    "page": "https://github.com/kainctl/isd",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:oh-my-pi",
+    "action": "video",
+    "videos": [
+      "https://cdn.stencil.so/omp/clips/dap.mp4",
+      "https://cdn.stencil.so/omp/clips/ttsr.mp4"
+    ],
+    "page": "https://github.com/can1357/oh-my-pi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "upscayl",
+    "action": "video",
+    "videos": [
+      "https://github.com/upscayl/upscayl/assets/25067102/ad2453b1-3c5a-4eb2-b992-4cf10e6a49f5"
+    ],
+    "page": "https://github.com/upscayl/upscayl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:helm-ls",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/48413b5b-aedf-4735-aeca-aff32553f3fd",
+      "https://github.com/user-attachments/assets/15c57a0a-4a17-48b4-9861-a324bcfa2158"
+    ],
+    "page": "https://github.com/mrjosh/helm-ls",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:j4-dmenu-desktop-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/311779a5-4ebf-41db-b942-cb90747649f9"
+    ],
+    "page": "https://github.com/enkore/j4-dmenu-desktop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:OpenSource03:harnss",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/41f5bcbc-c141-4a16-b430-79f8e01d107e"
+    ],
+    "page": "https://github.com/OpenSource03/harnss",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:asteroidz",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/73407d39-d391-4743-826f-efc84492de28"
+    ],
+    "page": "https://github.com/asteroidzman/asteroidz",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:usdtweak",
+    "action": "video",
+    "videos": [
+      "https://github.com/cpichard/usdtweak/assets/300243/3f34cd6f-de84-428f-9569-a1ac3bd61206"
+    ],
+    "page": "https://github.com/cpichard/usdtweak",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:wallrizz",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/1847eb59-bc7b-4b0a-a13d-bbea3651e804"
+    ],
+    "page": "https://github.com/5hubham5ingh/WallRizz",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:gradient",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/bd733d97-fd8b-4439-b880-04387ba1e073"
+    ],
+    "page": "https://github.com/wavelens/gradient",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:gh-notify",
+    "action": "video",
+    "videos": [
+      "https://github.com/meiji163/gh-notify/assets/92653266/b7d7fcdb-8a25-43fc-8f63-d11f30960084"
+    ],
+    "page": "https://github.com/meiji163/gh-notify",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:nonograph-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d662c9a2-f0ed-4266-bf55-e2c1f024269e"
+    ],
+    "page": "https://github.com/du82/nonograph",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:jn-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2b73cacb-2d75-452e-9c08-1220bc6af82a"
+    ],
+    "page": "https://github.com/joereynolds/jn",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rime-ls",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/14821247/213079440-f0ab2ddd-5e44-4e41-bd85-81da2bd2957f.mp4"
+    ],
+    "page": "https://github.com/wlh320/rime-ls",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cargo-compete",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/14125495/104786174-9257b380-57cf-11eb-8d67-ba893ba34f22.mp4"
+    ],
+    "page": "https://github.com/qryxip/cargo-compete",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ferium",
+    "action": "video",
+    "videos": [
+      "https://github.com/gorilla-devs/ferium/assets/60034030/cfe2f0aa-3c10-41ca-b223-367925309ea9",
+      "https://github.com/gorilla-devs/ferium/assets/60034030/857e8d27-372d-4cdd-90af-b0d77cb7e90c"
+    ],
+    "page": "https://github.com/gorilla-devs/ferium",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:lilbee",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/73903a5c-9c0a-42a8-9ffd-bdf34f719c29"
+    ],
+    "page": "https://github.com/tobocop2/lilbee",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:yabsnap",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/3189a1c3-0d67-4452-8fda-bbb5b3bb9871"
+    ],
+    "page": "https://github.com/hirak99/yabsnap",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:doom-fire",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/76228776/149635702-a331f892-7799-4f7f-a4a6-7048d3529dcf.mp4"
+    ],
+    "page": "https://github.com/const-void/DOOM-fire-zig",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:yoloai-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9d6740b4-a34e-4253-82ec-cb0e4c7a8bd9"
+    ],
+    "page": "https://github.com/kstenerud/yoloai",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:talos-pilot-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/4c946c32-1f7e-4ab8-9d88-9937516015d1",
+      "https://github.com/user-attachments/assets/0955b5a9-e35d-4fc6-a53d-db16e4558fc9"
+    ],
+    "page": "https://github.com/Handfish/talos-pilot",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ghost-chat",
+    "action": "video",
+    "videos": [
+      "https://getghostchat.com/assets/promo.mp4"
+    ],
+    "page": "https://github.com/Enubia/ghost-chat",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ugit",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/34342551/121651365-29dbdc80-cab8-11eb-8c43-6d0c4b1509ad.mp4",
+      "https://user-images.githubusercontent.com/34342551/121650985-c487eb80-cab7-11eb-9b6a-9257fa704d1c.mp4"
+    ],
+    "page": "https://github.com/Bhupesh-V/ugit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cadzinho",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/17029180/164306370-d19051df-65f4-42a6-9c86-94a550b7e13a.mp4"
+    ],
+    "page": "https://github.com/zecruel/CadZinho",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:qrscan-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/11632726/178779071-ad5ca7da-0fc3-48c1-b725-a9834db39134.mp4"
+    ],
+    "page": "https://github.com/sayanarijit/qrscan",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:appimg",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c6752237-69ac-4ea1-ba8a-b70a516be8b7"
+    ],
+    "page": "https://github.com/MrGilfy/appimg",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:jsonnet-language-server",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/29210090/145594957-efc01d97-d4c1-4fad-85cb-f5cb4a5f0e97.mp4",
+      "https://user-images.githubusercontent.com/29210090/145594976-670fff41-55e9-4ff9-b104-b5ac1cf77b42.mp4"
+    ],
+    "page": "https://github.com/grafana/jsonnet-language-server",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "cavasik",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/baa70104-322b-4712-867c-dd14efbd93c8",
+      "https://github.com/user-attachments/assets/e4615c5d-0267-4f8c-b20a-bcd974b282dc"
+    ],
+    "page": "https://github.com/TheWisker/Cavasik",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pnpm-shell-completion",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/17974631/230724177-c23eb38c-6112-49f8-8091-54c68a074739.webm"
+    ],
+    "page": "https://github.com/g-plane/pnpm-shell-completion",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:RyderAsKing:PiChamber",
+    "action": "video",
+    "videos": [
+      "https://pichamber.ryder.pro/media/pichamber-session.mp4"
+    ],
+    "page": "https://github.com/RyderAsKing/PiChamber",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cydonia-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/eb4c37df-7de8-40e1-b35c-e31f8fd7e3ec"
+    ],
+    "page": "https://github.com/crabtalk/cydonia",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "brew-homebrew:airtable-mcp-server",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c8285e76-d0ed-4018-94c7-20535db6c944"
+    ],
+    "page": "https://github.com/domdomegg/airtable-mcp-server",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:xefm",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/f121401d-990b-445d-aa79-526d34e4a44e"
+    ],
+    "page": "https://github.com/crftwr/xefm",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:looptroop-bin",
+    "action": "video",
+    "videos": [
+      "https://www.looptroop.ovh/media/20261109-demo-captions.mp4"
+    ],
+    "page": "https://github.com/looptroop-ai/LoopTroop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-arch:cargo-ratcn",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/bc3e4b4d-b27e-47ee-8e0e-f0393962920c"
+    ],
+    "page": "https://github.com/kristoferlund/ratcn",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:go-translation-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/58485208/166154625-7c5556bd-74aa-4425-a046-160ba793b792.mp4"
+    ],
+    "page": "https://github.com/fedeztk/got",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dotstate-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9be0df5e-87ce-4b61-ae0f-1c8ffe94cb36"
+    ],
+    "page": "https://github.com/serkanyersen/dotstate",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kwiklook",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9a19e870-607a-4d3a-9edf-fbefe5b36bce"
+    ],
+    "page": "https://github.com/strandzen/KwikLook",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:purr-adb",
+    "action": "video",
+    "videos": [
+      "https://github.com/google/purr/assets/126256142/527bb85d-bf50-4ea8-b74f-7751098a3162",
+      "https://github.com/google/purr/assets/126256142/fb41ec9d-f5a7-43be-98be-9d04ed7b536e"
+    ],
+    "page": "https://github.com/google/purr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:neophyte",
+    "action": "video",
+    "videos": [
+      "https://github.com/tim-harding/neophyte/assets/13814470/7007c562-efaf-4e0e-98a3-cc71954183d0"
+    ],
+    "page": "https://github.com/tim-harding/neophyte",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:near-cli-rs",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/607f797b-0412-4741-984b-6b6032d05262",
+      "https://github.com/user-attachments/assets/7d5d090e-4885-4c27-9d0f-045905952071"
+    ],
+    "page": "https://github.com/near/near-cli-rs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:differential",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/818336cf-4fba-4e41-a72e-9f971a1cef58"
+    ],
+    "page": "https://github.com/thepartly/differential",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:niri-scratchpad",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/6911e9b3-0a3c-4657-a564-7fcc3f0037b1"
+    ],
+    "page": "https://github.com/gvolpe/niri-scratchpad",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cursor-clip-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/fdc88317-d81f-454d-ba7e-bf9c4659701d"
+    ],
+    "page": "https://github.com/Sirulex/cursor-clip",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:spive2d-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/202c20b2-de3a-4e9c-9d11-a058b256510b"
+    ],
+    "page": "https://github.com/lmmtrr/spive2d",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:grip-grab",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/13406bea-b6f2-4629-b814-366713a8d90d",
+      "https://github.com/user-attachments/assets/8620a805-4b2a-498e-a0a0-e8b6835bc9cd"
+    ],
+    "page": "https://github.com/alexpasmantier/grip-grab",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:niriswitcher",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/81beb414-6367-4d6f-aa2b-9c55534913b3"
+    ],
+    "page": "https://github.com/isaksamsten/niriswitcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:yap-rs",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/5aa0e07c-6e82-489d-832c-88892c7569e3",
+      "https://github.com/user-attachments/assets/3290551b-be70-44a8-82cc-33d28056fff6"
+    ],
+    "page": "https://github.com/nullstalgia/yap",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:luumlabs:aula",
+    "action": "video",
+    "videos": [
+      "https://luumlabs.github.io/aula/clips/demo-en.mp4"
+    ],
+    "page": "https://github.com/luumlabs/aula",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:jailer",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/861721/142761281-299bddc4-eea7-4f26-8c24-54fccb31b152.mp4"
+    ],
+    "page": "https://github.com/Wisser/Jailer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:strace-tui",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a190090e-1e30-4692-9a20-5b2315cb7634"
+    ],
+    "page": "https://github.com/Rodrigodd/strace-tui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:vic-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/340596e9-f060-4454-833d-8d62af01ccdd"
+    ],
+    "page": "https://github.com/wong-justin/vic",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pcb-tracer-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c98fdf31-a586-447c-b870-3e95d4f561ad",
+      "https://github.com/user-attachments/assets/677fb8e3-78e9-42f1-ba15-c67a0845fcb9"
+    ],
+    "page": "https://github.com/rpelorosso/pcb-tracer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rdwatool-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/79218792/152828736-e2e39305-8167-432e-ac3a-3449ea9ff414.mp4"
+    ],
+    "page": "https://github.com/p0dalirius/RDWAtool",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "io.github.mfat.tvhplayer",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/81b82de6-d414-4de1-824e-5ae826cfe540"
+    ],
+    "page": "https://github.com/mfat/tvhplayer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bioma-shell",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c816f39e-bda5-46b9-a476-74eb5cc4e5eb"
+    ],
+    "page": "https://github.com/AkusenArcade/Bioma",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:models",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2e205916-5998-42b2-b60e-c8ffd7b2a668"
+    ],
+    "page": "https://github.com/reyamira/models",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:reqsh-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2e2280cd-d754-4726-81ab-ebc5c393f6d6"
+    ],
+    "page": "https://github.com/hars-21/reqsh",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:LoserDenji:Bitchord-Desktop-Revived",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/8d1dba0a-c2f7-45e4-991d-602cc7095af8"
+    ],
+    "page": "https://github.com/LoserDenji/Bitchord-Desktop-Revived",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:spatial-shell",
+    "action": "video",
+    "videos": [
+      "https://github.com/lthms/spatial-shell/assets/1141231/2e5a77d0-c1f1-4cba-a9a1-6604de13bbfe"
+    ],
+    "page": "https://github.com/lthms/spatial-shell",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:snav",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/43d65503-fce5-4b78-be50-de55429a5b4b",
+      "https://github.com/user-attachments/assets/8d6067bb-777e-47f0-a273-f528ea9af823"
+    ],
+    "page": "https://github.com/m7b-io/snav",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:trimd",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a8a73267-e975-4442-b45f-2006689c1d3b"
+    ],
+    "page": "https://github.com/Bakkario/trimd",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:docking-bin",
+    "action": "video",
+    "videos": [
+      "https://docking.cc/tours/search.mp4"
+    ],
+    "page": "https://github.com/edumucelli/docking",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sshoosh-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/3ed979ae-2ba2-4514-afd2-a38e5d62237f"
+    ],
+    "page": "https://github.com/puemos/sshoosh",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:google-chinese-handwriting-ime",
+    "action": "video",
+    "videos": [
+      "https://drop.wtako.net/file/ddb9bb29707182454ba46ce9be11a8c84c4f870d.mp4"
+    ],
+    "page": "https://github.com/Saren-Arterius/google-chinese-handwriting-ime",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:oeis-tui-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2516f940-ddbb-48df-b816-350510ba6384"
+    ],
+    "page": "https://github.com/hako/oeis-tui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:glimpse-pager",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d8fc63c3-1ec6-4b8f-96cc-6d6905e2ee50"
+    ],
+    "page": "https://github.com/araaha/glimpse",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dezoomify-rs",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/e7174665-004d-44b2-a9f5-ae5a838e1262"
+    ],
+    "page": "https://github.com/dezoomify/dezoomify-rs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "io.github.kelvinnovais.Kasasa",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/eb98f2e0-d3cc-4461-bc84-25f438120b58"
+    ],
+    "page": "https://github.com/KelvinNovais/Kasasa",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:zpool-iostat-viz",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/287758/131224903-c7ec43ce-66b1-4caa-bc69-c969468a76d2.mp4"
+    ],
+    "page": "https://github.com/chadmiller/zpool-iostat-viz",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:clapboard-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/55081/211161880-63bb628c-e43d-4e46-9e77-85b5cabb8318.webm"
+    ],
+    "page": "https://github.com/bjesus/clapboard",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ehh",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/168357/185811288-a5767eb8-3da9-46eb-a9a7-5b45fab97513.mp4",
+      "https://user-images.githubusercontent.com/168357/185811458-d383212a-dc37-4f46-9abe-bcf708509496.mp4"
+    ],
+    "page": "https://github.com/lennardv2/ehh",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sku-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/58485208/172200661-78ce055f-b5b9-44aa-bf4d-a27e9f8fce85.mp4"
+    ],
+    "page": "https://github.com/fedeztk/sku",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tuisic-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/1f512307-7c70-466d-9cd0-529e195871d0",
+      "https://github.com/user-attachments/assets/7601312a-9bca-4970-90a3-4a917fbe2fda"
+    ],
+    "page": "https://github.com/Dark-Kernel/tuisic",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pulse-visualizer-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/8a65f8bc-7dfd-477d-88d7-20f65e7e54ad"
+    ],
+    "page": "https://github.com/Audio-Solutions/pulse-visualizer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:nightranger73:WallCycle",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9e37effa-c845-46a4-9ab8-65b7ffe840bf"
+    ],
+    "page": "https://github.com/nightranger73/WallCycle",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "io.github.sugarycandybar.Hosty",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9ac1b4ca-a89b-4adb-b902-3d3276fe0fd0"
+    ],
+    "page": "https://github.com/sugarycandybar/Hosty",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:fcitx5-osk-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/62b24bad-22d8-407b-97f1-f26d4dd8b812",
+      "https://github.com/user-attachments/assets/0f7df9d6-1c26-4319-ab22-613471dd0e3f"
+    ],
+    "page": "https://github.com/fortime/fcitx5-osk",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:Bare7a:BarSQL",
+    "action": "video",
+    "videos": [
+      "https://barsql.bare7a.eu/demo.mp4",
+      "https://github.com/user-attachments/assets/fe74b50e-8ec3-4616-b81d-a3b9f565df37"
+    ],
+    "page": "https://github.com/Bare7a/BarSQL",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bcon",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/8576c907-1f7b-4582-8eb8-de04a853b604",
+      "https://github.com/user-attachments/assets/ebff498c-25b7-4662-8750-8d6e35661963"
+    ],
+    "page": "https://github.com/sanohiro/bcon",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:Murat65536:dcat",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/ca47ea52-6a46-4ac2-8c9f-430fc9ea9865"
+    ],
+    "page": "https://github.com/Murat65536/dcat",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:iced-comet-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2e49695c-0261-4b43-ac2e-8d7da5454c4b"
+    ],
+    "page": "https://github.com/iced-rs/comet",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:quarkus-agent-mcp-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/83d2f72a-1f2e-4f43-9e3a-68f0ab5a54fd"
+    ],
+    "page": "https://github.com/quarkusio/quarkus-agent-mcp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:python-image-go-nord",
+    "action": "video",
+    "videos": [
+      "https://github.com/05Alston/ImageGoNord-pip/assets/89850018/13822280-c019-49b1-92f7-7c658b33a01d"
+    ],
+    "page": "https://github.com/Schroedinger-Hat/ImageGoNord-pip",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ingit",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/7e8f8f2f-057f-4eca-ab80-68c7a9f8a1a9",
+      "https://github.com/user-attachments/assets/7da64406-1dc7-4178-b9f3-e3589a4f9891"
+    ],
+    "page": "https://github.com/capaj/ingit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:flux-filemanager-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c6d56684-f48f-4210-8905-46285e3640dd"
+    ],
+    "page": "https://github.com/killown/flux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:bekirbostanci:vda5050_visualizer",
+    "action": "video",
+    "videos": [
+      "https://github.com/bekirbostanci/vda5050_visualizer/assets/26343575/06f22e56-1547-451b-97b9-870a715d525e"
+    ],
+    "page": "https://github.com/bekirbostanci/vda5050_visualizer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:gauntlet-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/19964ed6-9cd9-48d4-9835-6be04de14b66"
+    ],
+    "page": "https://github.com/project-gauntlet/gauntlet",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dns53-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/106762954/200760788-f0d78147-9e3f-4f7d-8606-1050895597dc.mp4"
+    ],
+    "page": "https://github.com/purpleclay/dns53",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kplay-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c06ec742-06da-4836-ac33-ef25d3a40786"
+    ],
+    "page": "https://github.com/dhth/kplay",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:blobdrop-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/21310755/266832800-519773b6-d154-4fd7-9faf-dfb25217055c.mp4",
+      "https://github.com/vimpostor/blobdrop/assets/21310755/1957b6a7-475c-4930-80b9-18564ef39eb9"
+    ],
+    "page": "https://github.com/vimpostor/blobdrop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:browsr",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/49741340/238535232-459847af-a15c-4d9b-91ac-fab9958bc74f.mp4"
+    ],
+    "page": "https://github.com/juftin/browsr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tiny-dc",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9db48319-101c-4cdb-ac79-113cc2b78b77"
+    ],
+    "page": "https://github.com/n1ghtmare/tiny-dc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:audium",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/47378664-1c18-427f-8b80-ec59f9238b11"
+    ],
+    "page": "https://github.com/takashialpha/audium",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ratatui-snake",
+    "action": "video",
+    "videos": [
+      "https://github.com/kriskw1999/ratatui-snake/assets/71312948/027db3fa-c295-47ad-969d-39018b2cbeca"
+    ],
+    "page": "https://github.com/kriskw1999/ratatui-snake",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mariner-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/dacec275-0a2b-4e5b-8ab8-3a60401cb881"
+    ],
+    "page": "https://github.com/romgrk/mariner",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:guardit-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d3fd40ac-70be-46c7-ab3b-6f199392ded8"
+    ],
+    "page": "https://github.com/Rajaonarison-Andry-Misandratra-Fiderana/guardIT",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:steineggerlab:Metabuli-App",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/8cda1132-201f-4f8d-9f09-95ccafb9e685"
+    ],
+    "page": "https://github.com/steineggerlab/Metabuli-App",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bobcat-terminal",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/df99ac55-b89a-4c67-baca-73c6f3677373",
+      "https://github.com/user-attachments/assets/60afeaf6-6003-431a-9c13-d915f93cf16e"
+    ],
+    "page": "https://github.com/ismail-yilmaz/Bobcat",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ffdash",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/f7551d5f-fe6c-4a13-81e2-92a5e2bb42c2"
+    ],
+    "page": "https://github.com/bcherb2/ffdash",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:zsh-mend-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/40718abf-3418-4cf2-8e9f-7c3a9cb2d12b"
+    ],
+    "page": "https://github.com/Rakosn1cek/mend",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:gotorrent-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/7772501/180335527-d8a9678f-8e61-429d-bbc3-1a085884059d.mp4"
+    ],
+    "page": "https://github.com/ismaelpadilla/gotorrent",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:wassette-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/8e5a371c-ac72-406d-859c-03833ee83963"
+    ],
+    "page": "https://github.com/microsoft/wassette",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ihj",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/0b63889f-c75a-4670-939d-203f8ccbde94",
+      "https://github.com/user-attachments/assets/652cb941-b43d-4bbf-893f-39a12ae5448a"
+    ],
+    "page": "https://github.com/mikecsmith/ihj",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:crepl-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/66291634/182608288-14a529d8-8d65-4bd0-88b4-9c9f5939856b.mp4"
+    ],
+    "page": "https://github.com/l1mey112/crepl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pitago-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/93bfcae4-b02e-429d-a302-d2df850f71a7"
+    ],
+    "page": "https://github.com/cavaldos/pitago",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:clustercut-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/6aa1297b-a55a-49bc-a33e-059e680231ac"
+    ],
+    "page": "https://github.com/keithvassallomt/ClusterCut",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:shell-velocity-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/96259932/223130698-f870c17c-f307-40c0-b48f-050173bf3d18.mp4"
+    ],
+    "page": "https://github.com/saccarosium/shell-velocity",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sniplias",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9af286fc-c08e-4239-bfec-bc8745f7f7bc"
+    ],
+    "page": "https://github.com/otomay/sniplias",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:qqqa-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/91e888ad-0279-4d84-924b-ba96c0fe43a0"
+    ],
+    "page": "https://github.com/iagooar/qqqa",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:git-sumi-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/welpo/git-sumi/assets/6399341/cf1b4f00-3f79-454f-a533-5b36812dd464"
+    ],
+    "page": "https://github.com/welpo/git-sumi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "scrolex",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/225c4b69-eb15-48d0-b978-f7bd747d463e"
+    ],
+    "page": "https://github.com/molecule-man/scrolex",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ctune-git",
+    "action": "video",
+    "videos": [
+      "https://www.eadavison.com/source/2023/ctune/Release%201.2/video/showcase.mp4"
+    ],
+    "page": "https://github.com/An7ar35/ctune",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:texpresso-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/1048096/235424858-a5a2900b-fb48-40b7-a167-d0b71af39034.mp4",
+      "https://github.com/let-def/texpresso.vim/assets/1048096/b6a1966a-52ca-4e2e-bf33-e83b6af851d8"
+    ],
+    "page": "https://github.com/let-def/texpresso",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "android-tool-kit",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/88ade32b-fc65-4165-a5a5-9419ca75eb7a",
+      "https://github.com/user-attachments/assets/dfb97bdf-0cdb-48d8-a11c-d80222887f1d"
+    ],
+    "page": "https://github.com/jegly/ATK",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mip.rs",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/658612/209807766-3df2fc42-e53a-4183-aff4-9ed0acc6e449.webm"
+    ],
+    "page": "https://github.com/mipmip/mip.rs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:marcotag93:TractEdit",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/cf77a6f4-d339-4c47-a96e-603c715661a1"
+    ],
+    "page": "https://github.com/marcotag93/TractEdit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:respektive:osu-tracker",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/22381687/189698555-167156df-0a61-4d98-aeb5-1fa16b236d21.mp4"
+    ],
+    "page": "https://github.com/respektive/osu-tracker",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mic-mutebar-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/19714/143683255-60b38e79-803d-4a6a-802c-09d35c3b9f28.mp4"
+    ],
+    "page": "https://github.com/azu/mic-mutebar",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:wesleyel:flowie",
+    "action": "video",
+    "videos": [
+      "https://media.flowie.org/demo.mp4"
+    ],
+    "page": "https://github.com/wesleyel/flowie",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sotto-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/e8480c00-81dc-45d3-8369-d4e12b32ea1d"
+    ],
+    "page": "https://github.com/mkbula/sotto",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:fallegji-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/dac36b8c-bee0-426c-8f70-eb83dc226e51"
+    ],
+    "page": "https://github.com/AshLink95/Fallegji",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:flex-launcher-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/95071366/208355237-11f00cbb-9cc3-436b-98f7-8de350e584a7.mp4"
+    ],
+    "page": "https://github.com/complexlogic/flex-launcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cuqueclicker-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/5d10dd73-53e2-4162-9759-b61b0bcb508e"
+    ],
+    "page": "https://github.com/flipbit03/cuqueclicker",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:wirewright:wirewright",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/5ec961a9-61f9-4761-91a3-428de10b709f",
+      "https://github.com/user-attachments/assets/63624868-23b3-4990-9993-90dfd700d85e"
+    ],
+    "page": "https://github.com/wirewright/wirewright",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:morgan-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2c7eb327-ed32-4eef-89ac-40cdce4034c0"
+    ],
+    "page": "https://github.com/ImJustDoingMyPart/morgan",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mangochill-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/bfbe3216-5336-4505-bcef-5a46d9af50a1"
+    ],
+    "page": "https://github.com/farnoy/mangochill",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:luis314159:cantus-daw",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/86c0bc3c-8e50-49bc-a955-86975910b7ae"
+    ],
+    "page": "https://github.com/CodedNil/cantus",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:network-doctor",
+    "action": "video",
+    "videos": [
+      "https://networkdoctor.dev/assets/hero.mp4"
+    ],
+    "page": "https://github.com/heymaikol/network-doctor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:github-copilot-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/50f215b5-f708-444e-83f7-3303bfa97963"
+    ],
+    "page": "https://github.com/github/app",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:delta",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/8fc87bdd-ddca-4465-acd2-c1b8682b66f3",
+      "https://github.com/user-attachments/assets/3979530a-53f0-4f22-ace5-742a73963eda"
+    ],
+    "page": "https://github.com/dandavison/delta",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:graphite-editor-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/f4604aea-e8f1-45ce-9218-46ddc666f11d"
+    ],
+    "page": "https://github.com/GraphiteEditor/Graphite",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:niutech:Carbonyl.AppImage",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/5746414/213682926-f1cc2de7-a38c-4125-9257-92faecfc7e24.mp4"
+    ],
+    "page": "https://github.com/fathyb/carbonyl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "taskwarrior-tui",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a3c4f79b-3967-4904-b614-8bbd500c54c2"
+    ],
+    "page": "https://github.com/kdheepak/taskwarrior-tui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "brew-homebrew:mcp-atlassian",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/35303504-14c6-4ae4-913b-7c25ea511c3e",
+      "https://github.com/user-attachments/assets/7fe9c488-ad0c-4876-9b54-120b666bb785"
+    ],
+    "page": "https://github.com/sooperset/mcp-atlassian",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:fcitx5-mikan-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/49903b53-235e-475b-a2fc-8cd7ce664628",
+      "https://github.com/user-attachments/assets/a9df228e-c886-4379-8466-027f7803cf8d"
+    ],
+    "page": "https://github.com/mojyack/mikan",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:HMAKT99:Agasthy",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2718c8ae-1576-4c4f-a494-646731a019fa"
+    ],
+    "page": "https://github.com/HMAKT99/Agasthy",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dictpopup",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a199f843-1be4-4b76-8ca1-f0d97aa96445",
+      "https://github.com/user-attachments/assets/6fb1c7de-891c-4253-a1cb-534a1ece0362"
+    ],
+    "page": "https://github.com/Ajatt-Tools/dictpopup",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "io.github.sopaco.CLV3000-Plus",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/ed72a0f4-5017-499d-b0e0-52b37542e0da"
+    ],
+    "page": "https://github.com/sopaco/CLV3000-Plus",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pixelkit",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/629fe1d4-6618-4bb8-84e9-3e2bb0a523f2"
+    ],
+    "page": "https://github.com/Kuucheen/PixelKit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:locator-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d564d410-cfd0-4685-a534-99d274d15863"
+    ],
+    "page": "https://github.com/NotTanJune/locator",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:nofi-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/ellsclytn/nofi/assets/8725013/b3c5e53b-7ba9-44bd-a920-81a408b84cb9"
+    ],
+    "page": "https://github.com/ellsclytn/nofi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pudu-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c6b639f0-cfee-4a8a-bd6e-3c1cb852b7e8"
+    ],
+    "page": "https://github.com/vodkanull/pudu",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mantle-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d5a618ae-29a8-4483-b479-1eedd5ec9755"
+    ],
+    "page": "https://github.com/anasgets111/mantle",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cpass-py",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/12032219/123406878-f338b280-d5dd-11eb-951e-2a4fc185a65d.mp4"
+    ],
+    "page": "https://github.com/xlucn/cpass",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:zf",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/7967463/225198950-a6ab568f-644f-40a1-b202-c12a35aeaed8.mp4"
+    ],
+    "page": "https://github.com/natecraddock/zf",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:Silvestrae:ve-foundry-client",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/813c4028-8b2b-4abd-a200-20dcf93a29cf"
+    ],
+    "page": "https://github.com/Silvestrae/ve-foundry-client",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:fftools-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/63877602/226492973-1edf7625-8301-4be0-a62d-c3146c655b30.mp4",
+      "https://user-images.githubusercontent.com/63877602/226492359-b3155939-99e5-4f76-9bd2-7c4fa3d51238.mp4"
+    ],
+    "page": "https://github.com/gatomod/fftools",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:htmx-lsp2",
+    "action": "video",
+    "videos": [
+      "https://github.com/uros-5/htmx-lsp2/assets/59397844/786c9312-6792-4d22-b1b8-c4b00bdc58f3"
+    ],
+    "page": "https://github.com/uros-5/htmx-lsp2",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:fist",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/460f085b-abbc-4cd8-9132-6aa480916d20"
+    ],
+    "page": "https://github.com/Squirreljetpack/fist",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "voidstar",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/278727/140719903-40c56818-0b5c-44ec-bbab-0e9b931c2023.mp4"
+    ],
+    "page": "https://github.com/voidstarHQ/voidstar",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "winebar",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/08b0a19b-c84c-4866-a8b9-622f12874666"
+    ],
+    "page": "https://github.com/Tulon/WineBar",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:raj-browser-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/72294760/131172992-8613a52a-ace2-48c0-a528-f7e87e16ded8.mp4"
+    ],
+    "page": "https://github.com/Rajaniraiyn/raj-browser",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:eliasaronson:lobole",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/99e57644-9f8e-4515-8d65-cc3507e83352"
+    ],
+    "page": "https://github.com/eliasaronson/lobole",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:agendapp",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/1b49a754-5c38-4cda-8735-58b2282451cc"
+    ],
+    "page": "https://github.com/johan-perso/agendapp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:tonyrh:putiacnc",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/125b44a8-97f7-4a43-9ab0-32ccd8410e06"
+    ],
+    "page": "https://github.com/tonyrh/putiacnc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mkgit",
+    "action": "video",
+    "videos": [
+      "https://github.com/cosmicwanderer7/github-script/assets/65147258/25a6293a-f326-484e-afc9-fa08b8016ba1"
+    ],
+    "page": "https://github.com/cosmicwanderer7/mkgit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cider-polybar",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/9140437/178786041-23196d87-c090-492d-83e5-42115c24413b.mp4"
+    ],
+    "page": "https://github.com/tnguye20/cider-polybar",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:grove-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/27f3c1f4-ff58-471e-87a3-8fd0c32ad474"
+    ],
+    "page": "https://github.com/sQVe/grove",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sugarjazy",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/98980/159916310-fabaa48e-b92a-4a41-a935-a1cb2a31e8fe.mp4"
+    ],
+    "page": "https://github.com/chmouel/sugarjazy",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:omesser:fidget",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/da8ab992-de5e-4d1e-89ab-95b5a6ec9fc5",
+      "https://github.com/user-attachments/assets/31bf24c7-7fe7-43d0-92d7-a4a3bd6d4c11"
+    ],
+    "page": "https://github.com/omesser/fidget",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bo",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/480131/131999617-61acc5a2-4055-4cd1-9da1-134ee9e075b4.mp4"
+    ],
+    "page": "https://github.com/brouberol/bo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:secrets-dispatcher",
+    "action": "video",
+    "videos": [
+      "https://nikicat.github.io/secrets-dispatcher-ci-media/latest/trial-noble.mp4",
+      "https://nikicat.github.io/secrets-dispatcher-ci-media/latest/install-noble.mp4"
+    ],
+    "page": "https://github.com/nikicat/secrets-dispatcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ear-native",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/3bc42663-332d-465d-886e-3e60b27c935d"
+    ],
+    "page": "https://github.com/dest4590/ear-native",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:wiper",
+    "action": "video",
+    "videos": [
+      "https://github.com/ikebastuz/wiper/assets/24222413/acf9384d-7f04-4f37-ac47-99b349e6ee29"
+    ],
+    "page": "https://github.com/ikebastuz/wiper",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:xCirno1:applyer",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c18e05b0-cf45-47c5-b748-ee69cec799bb"
+    ],
+    "page": "https://github.com/xCirno1/applyer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:Curzyori:anime-cursor",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/6bcdc8f4-6b75-4bfb-a7d0-7de54b747782"
+    ],
+    "page": "https://github.com/Curzyori/anime-cursor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hyprhalt",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/e29ec0a5-8fac-4742-98ae-a93f40ee3996"
+    ],
+    "page": "https://github.com/knownasnaffy/hyprhalt",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:round-drop-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/nekobato/RoundDrop/assets/861170/ffbb7e8b-83c3-4fb2-9f37-8b94d3e558fd"
+    ],
+    "page": "https://github.com/nekobato/RoundDrop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:FaureGalliard:vocal-teleprompter",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a4621cb4-0d02-4508-ba94-87fa80212288"
+    ],
+    "page": "https://github.com/FaureGalliard/vocal-teleprompter",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:anetrebskii:geckit",
+    "action": "video",
+    "videos": [
+      "https://geckit.app/shots/demo.mp4"
+    ],
+    "page": "https://github.com/anetrebskii/geckit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "sphere",
+    "action": "video",
+    "videos": [
+      "https://github.com/vimpostor/sphere/assets/21310755/2895bf5d-7dea-4cab-862d-5accdbbd4697"
+    ],
+    "page": "https://github.com/vimpostor/sphere",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:ringotypowriter:yachiyo",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d4d329fd-a207-4683-b08e-0a515f2e2f2a"
+    ],
+    "page": "https://github.com/ringotypowriter/yachiyo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:kingof9x:TileSmith",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/ccb46ffc-e185-4ef4-a353-455af979b058"
+    ],
+    "page": "https://github.com/kingof9x/TileSmith",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:alman",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/53ae73cf-15ff-4f9e-af31-51ac2b4f3c5e"
+    ],
+    "page": "https://github.com/vaibhav-mattoo/alman",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ask-mai",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a6d16332-55a1-4866-9f3e-31490a488935"
+    ],
+    "page": "https://github.com/rainu/ask-mai",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:routeros-upgrader-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/Marco98/routeros-upgrader/assets/24938492/33cb2a66-91d8-4fe6-b195-984e1124cba8"
+    ],
+    "page": "https://github.com/marco98/routeros-upgrader",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:ivkan:splitlane",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/8dbb4e22-822f-4928-90e0-1b394e192eb1"
+    ],
+    "page": "https://github.com/ivkan/splitlane",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:localcommand",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/55081/231964667-556f9308-22d4-42bc-b091-a7072853bfb1.mp4"
+    ],
+    "page": "https://github.com/bjesus/localcommand",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bobcat-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/35750423/184792107-77e06e09-4865-4be1-bd2a-f864afad96e8.mp4"
+    ],
+    "page": "https://github.com/0WN463/bobcat",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:Git-Rocky-Stack:Team-X",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/bda8d55f-831b-465d-b361-ffe18bc54418"
+    ],
+    "page": "https://github.com/Git-Rocky-Stack/Team-X",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:zetamac-tui-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d07dafff-032a-4b23-bc4d-1c64ac901a8f"
+    ],
+    "page": "https://github.com/yaofanfish/zetamac-tui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:layrics-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/6b443cf9-284a-4800-afc5-e7a7fb488092"
+    ],
+    "page": "https://github.com/sitiyou/layrics",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hypr-cycle",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/df5e5d89-56ec-418e-9d30-19ff901f6c6d"
+    ],
+    "page": "https://github.com/christopherdolan/hypr-cycle",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:synca",
+    "action": "video",
+    "videos": [
+      "https://bryanrafaelbueno.github.io/Synca-website/assets/synca-demo.mp4"
+    ],
+    "page": "https://github.com/bryanrafaelbueno/Synca",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:shibuya-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/4cd16c88-25b6-4027-a5f4-5d67ef6458ef"
+    ],
+    "page": "https://github.com/SkywardAI/shibuya",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:arch-update-full",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/024229fd-41d5-4d78-8261-c39925fecca3"
+    ],
+    "page": "https://github.com/GustavoGianeli/arch-update-full",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:color-code",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/3766192/201553147-a4a18950-e346-4d61-833a-804b72f98fd6.webm"
+    ],
+    "page": "https://github.com/conqp/ansi-color-codec",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:waybar-wireguard",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/398c5fcd-9d91-4fa6-b870-e8f49cf64955"
+    ],
+    "page": "https://github.com/mikek/waybar_wireguard",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:smux",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9025660b-31c4-4cc6-8b51-fd37ec008562"
+    ],
+    "page": "https://github.com/Aietes/smux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:yavcpdf",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9895c9b9-81cb-4ec5-91cd-6c0546bdb202"
+    ],
+    "page": "https://github.com/araaha/yavcpdf",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sysc-shell",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/7cadf7b9-6fe5-4d53-b7d6-757e4082b68a"
+    ],
+    "page": "https://github.com/Nomadcxx/sysc-shell",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "maat",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/988974cd-86c4-4a3f-a3f8-c71f632576f7"
+    ],
+    "page": "https://github.com/bolesawny7/maat",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:charviews",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/c18450a2-8eaf-477e-9dee-db4ff2b58830"
+    ],
+    "page": "https://github.com/Just-Utkarsh/charviews",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mailbox-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/db19cd24-2742-4fc2-adc2-b0ea3a394812"
+    ],
+    "page": "https://github.com/codingncaffeine/Mailbox",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:omarchy-calculator-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2912c223-414d-4698-b305-36f450af8ed2"
+    ],
+    "page": "https://github.com/cakePhone/omarchy_calculator",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:skillctl",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/4b9c91a7-24e8-467b-a8e8-28ccef5079d7"
+    ],
+    "page": "https://github.com/r3b1s/skillctl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tanglewire",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/94f13080-ebec-48c4-8ad7-c99e524d1fbd"
+    ],
+    "page": "https://github.com/RainOrigami/TangleWire",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hyprlarp",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/17e744c0-98ad-43b6-836a-fc83983d261c"
+    ],
+    "page": "https://github.com/AmmarSyamil/HyprLarp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:anicli-ru",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/e498ea62-478f-4bc0-b496-847f985f3220"
+    ],
+    "page": "https://github.com/OMRIFIJI/anicli-ru",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:deltatune-linux",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/403449fa-929f-48e9-915a-d1a5b8d6fdd0"
+    ],
+    "page": "https://github.com/ThatOneCalculator/deltatune-linux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cachy-chroot",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/29360aaf-b775-4cfa-9051-465ad5360ae8"
+    ],
+    "page": "https://github.com/CachyOS/cachy-chroot",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:custom-ime",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/da6df4a6-571b-465b-acb8-d4b6b717da7b"
+    ],
+    "page": "https://github.com/omikami1/custom-IME",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kabi-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/bb69a782-0142-424b-8aaa-6b4fa53fb156"
+    ],
+    "page": "https://github.com/j-krolak/kabi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rofi-notion",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/37625778/172062053-0332ab05-2782-482b-97ee-98d33854e58d.mp4"
+    ],
+    "page": "https://github.com/mathix420/rofi-notion",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sb",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/de2becf1-41fb-4386-a2dd-f2e2f104f632"
+    ],
+    "page": "https://github.com/siaeyy/sb",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:smoothpaper",
+    "action": "video",
+    "videos": [
+      "https://github.com/matjam/smoothpaper/assets/578676/152657d8-e321-4aa9-8e3c-8d3c2eb1fcad"
+    ],
+    "page": "https://github.com/matjam/smoothpaper",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:nsv",
+    "action": "video",
+    "videos": [
+      "https://github.com/purpleclay/nsv/assets/106762954/4d3362ac-6b1c-42b1-a13a-0edffb2ab6bd"
+    ],
+    "page": "https://github.com/purpleclay/nsv",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:chadtop",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/054e8bc2-1e4b-4624-a73f-15e53c65be15"
+    ],
+    "page": "https://github.com/ethanrutt/chadtop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dev-type",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/0edcc026-9ad9-4fe7-80bc-4b696a9f32a0",
+      "https://github.com/user-attachments/assets/0a51f6cf-db88-437f-aa0c-bae1211a6eb3"
+    ],
+    "page": "https://github.com/mehad605/dev_type",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:neovim-surround-opt-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/48545987/178679494-c7d58bdd-d8ca-4802-a01c-a9444b8b882f.mp4"
+    ],
+    "page": "https://github.com/kylechui/nvim-surround",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "deb-ubuntu:vim-llama.cpp",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/641a6e72-f1a2-4fe5-b0fd-c2597c6f4cdc",
+      "https://github.com/user-attachments/assets/68bff15b-2d91-4800-985d-b7f110a0ccb7"
+    ],
+    "page": "https://github.com/ggml-org/llama.vim",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:winjitsu",
+    "action": "video",
+    "videos": [
+      "https://evilchuck666.github.io/WinJitsu/assets/screenshots/winjitsu-demo.mp4"
+    ],
+    "page": "https://github.com/Evilchuck666/WinJitsu",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kristall",
+    "action": "video",
+    "videos": [
+      "https://mq32.de/public/kristall-01.mp4"
+    ],
+    "page": "https://github.com/ikskuh/kristall",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "io.github.CsoundQt.CsoundQt",
+    "action": "video",
+    "videos": [
+      "https://csoundqt.github.io/videos/v7.5.0-alpha2-zoom1.mp4",
+      "https://csoundqt.github.io/videos/v7.5.0-alpha2-name-overlay-peek.mp4"
+    ],
+    "page": "https://github.com/CsoundQt/CsoundQt",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kondo-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/2771466/222949617-0ed621bc-ac4e-495a-9165-036a3a597d34.webm",
+      "https://user-images.githubusercontent.com/2771466/222951044-13484711-6107-45d4-aaa3-3140bbbba898.webm"
+    ],
+    "page": "https://github.com/tbillington/kondo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:claude-squad",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/aef18253-e58f-4525-9032-f5a3d66c975a"
+    ],
+    "page": "https://github.com/smtg-ai/claude-squad",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:akagi-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2ce7cb71-8b25-4895-a12b-0a638665dcab",
+      "https://github.com/user-attachments/assets/d5bc6ff6-6560-4365-ae55-660c9a522790"
+    ],
+    "page": "https://github.com/shinkuan/Akagi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:zpaqfranz-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/77727889/215149589-0f2d9f91-ea5a-4f60-b587-f2a506148fe9.mp4",
+      "https://user-images.githubusercontent.com/77727889/215148702-edb8e5bb-8f4e-42bb-9637-6ee98742318a.mp4"
+    ],
+    "page": "https://github.com/fcorbelli/zpaqfranz",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "dbdelve",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/6e15d566-a110-46c6-a236-52af7d877d4c",
+      "https://github.com/user-attachments/assets/9e55da56-8577-43e0-812a-c77eb5d0e701"
+    ],
+    "page": "https://github.com/ShayanAbbas1/dbdelve",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tuimessenger-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/f8ef302e-0fbf-47e7-8332-0c94909adfa5"
+    ],
+    "page": "https://github.com/whyyor/tuimessenger",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:favnyr-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/a59d8aac-5b9d-499d-bc37-f774ffce9066",
+      "https://github.com/user-attachments/assets/2522fd49-1803-4419-8fa6-deba85dacc20"
+    ],
+    "page": "https://github.com/GlitchAwakened/Favnyr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:framework-control",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/5d7c07c2-83cc-4b82-b685-df5f86318597"
+    ],
+    "page": "https://github.com/ozturkkl/framework-control",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sdrtop",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/af278500-24ff-4d98-8129-b421fd513a49",
+      "https://github.com/user-attachments/assets/a9c554c0-bb78-4ac9-9970-b569650d4d08"
+    ],
+    "page": "https://github.com/musithang/sdrtop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:yserver",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/dc266c55-e9ee-4649-a0c4-be3db2526713"
+    ],
+    "page": "https://github.com/joske/yserver",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kubernetes-mcp-server",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/be2b67b3-fc1c-4d11-ae46-93deba8ed98e",
+      "https://github.com/user-attachments/assets/a576176d-a142-4c19-b9aa-a83dc4b8d941"
+    ],
+    "page": "https://github.com/containers/kubernetes-mcp-server",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "sone",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/67d7a8ed-352b-4ce6-8b9c-70b7427a5f22"
+    ],
+    "page": "https://github.com/lullabyX/sone",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "io.github.go_musicfox.go-musicfox",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/3a4d1011-14f2-43bb-b70a-1392b7f8ec04"
+    ],
+    "page": "https://github.com/go-musicfox/go-musicfox",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:driftwm",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/6063bcb1-1ba6-4092-b2fd-bcb3f59ad9da"
+    ],
+    "page": "https://github.com/malbiruk/driftwm",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:animfetch-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/daf9703f-69a7-4042-9893-5ba3943dcefd"
+    ],
+    "page": "https://github.com/Axenith/animfetch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:xdgctl",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/076c9934-f373-486d-9595-eec480e3a429"
+    ],
+    "page": "https://github.com/mitjafelicijan/xdgctl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:taskdog",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2c0de3ec-fa3d-4f41-ae01-acbff04931e3",
+      "https://github.com/user-attachments/assets/dcb44390-7b10-49a0-bdfc-01a03d7751f9"
+    ],
+    "page": "https://github.com/Kohei-Wada/taskdog",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hapi",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/38230353-94c6-4dbe-9c29-b2a2cc457546"
+    ],
+    "page": "https://github.com/tiann/hapi",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-arch:mitmproxy2swagger",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/5400940/168086818-c48f60ab-3f95-42eb-b435-c8b1a6326b81.mp4"
+    ],
+    "page": "https://github.com/alufers/mitmproxy2swagger",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:nodejs-paperclipai",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/773bdfb2-6d1e-4e30-8c5f-3487d5b70c8f"
+    ],
+    "page": "https://github.com/paperclipai/paperclip",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ui-tars-desktop-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/772b0eef-aef7-4ab9-8cb0-9611820539d8",
+      "https://github.com/user-attachments/assets/c9489936-afdc-4d12-adda-d4b90d2a869d"
+    ],
+    "page": "https://github.com/bytedance/UI-TARS-desktop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cua-driver-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/b4e5517c-d2db-4758-b4cf-07131b0753b2",
+      "https://github.com/user-attachments/assets/a2ccc86b-10d0-48c0-bee6-7ae652ba1c59"
+    ],
+    "page": "https://github.com/trycua/cua",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:agentmemory",
+    "action": "video",
+    "videos": [
+      "https://www.agent-memory.dev/demo.mp4"
+    ],
+    "page": "https://github.com/rohitg00/agentmemory",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:label-studio",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/525ad5ff-6904-4398-b507-7e8954268d69"
+    ],
+    "page": "https://github.com/HumanSignal/label-studio",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:undetected-chromedriver",
+    "action": "video",
+    "videos": [
+      "https://i.imgur.com/W7vriN9.mp4",
+      "https://i.imgur.com/2qSNyuK.mp4"
+    ],
+    "page": "https://github.com/ultrafunkamsterdam/undetected-chromedriver",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:shell-gpt",
+    "action": "video",
+    "videos": [
+      "https://github.com/TheR1D/shell_gpt/assets/16740832/bead0dab-0dd9-436d-88b7-6abfb2c556c1"
+    ],
+    "page": "https://github.com/TheR1D/shell_gpt",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bloop-desktop-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/BloopAI/bloop/assets/7957964/01db3ccb-4af0-49a0-92d6-5a9c42357a51",
+      "https://github.com/BloopAI/bloop/assets/7957964/93715188-d8d5-477b-8cd1-95d9cbd368cb"
+    ],
+    "page": "https://github.com/BloopAI/bloop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:anmolkapil:plexo",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/e57728f4-fb63-441f-839c-174eef954b17"
+    ],
+    "page": "https://github.com/anmolkapil/plexo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:nodejs-how2",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/179558/196452157-60e6b33a-116d-46f2-a441-7d0696a31452.mp4"
+    ],
+    "page": "https://github.com/santinic/how2",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:brush-splat",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/f679fec0-935d-4dd2-87e1-c301db9cdc2c"
+    ],
+    "page": "https://github.com/ArthurBrussee/brush",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:5ire-extracted",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/5aa98f2b-c26d-435e-8196-73fa414066eb",
+      "https://github.com/user-attachments/assets/be66c30e-bb29-4dfe-9f25-8d396470ed60"
+    ],
+    "page": "https://github.com/nanbingxyz/5ire",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:luajitPackages.luasnip",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/41961280/122515860-5179fa00-d00e-11eb-91f7-331893f61fbf.mp4"
+    ],
+    "page": "https://github.com/L3MON4D3/LuaSnip",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:matt1398:claude-devtools",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/976dfc47-4d3c-4539-9be2-218037b3dc37",
+      "https://github.com/user-attachments/assets/25281f09-05ed-4f81-97bc-7b1754b08b06"
+    ],
+    "page": "https://github.com/matt1398/claude-devtools",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:binocle-git",
+    "action": "video",
+    "videos": [
+      "https://shark.fish/binocle.mp4"
+    ],
+    "page": "https://github.com/sharkdp/binocle",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hyprsnow",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2a56d889-c336-48d6-a13f-fba55e9aadbb"
+    ],
+    "page": "https://github.com/spinualexandru/hyprsnow",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:boo-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d9310edd-68e8-4bc2-aac5-80f1da431dae"
+    ],
+    "page": "https://github.com/coder/boo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:primo-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/6675cf96-6fdc-41fc-98f9-311060417e00"
+    ],
+    "page": "https://github.com/primocms/primo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:coercer-git",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/79218792/204374471-bc5094a3-8539-4df7-842e-faadcaf9c945.mp4",
+      "https://user-images.githubusercontent.com/79218792/204372851-4ba461ed-6812-4057-829d-0af6a06b0ecc.mp4"
+    ],
+    "page": "https://github.com/p0dalirius/Coercer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:penelope-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/brightio/penelope/assets/65655412/7295da32-28e2-4c92-971f-09423eeff178"
+    ],
+    "page": "https://github.com/brightio/penelope",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:llm-space-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2ba7a600-1f1a-44c0-b9f1-34ad42100213"
+    ],
+    "page": "https://github.com/deer-flow/llm-space",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:apprhyme-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/1664464e-02ea-49b3-ae17-c539ccf3154e"
+    ],
+    "page": "https://github.com/canxin121/app_rhyme",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:python-ara",
+    "action": "video",
+    "videos": [
+      "https://codeberg.org/ansible-community/ara/raw/branch/master/doc/source/_static/demo.mp4"
+    ],
+    "page": "https://github.com/ansible-community/ara",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hotpath",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/2e890417-2b43-4b1b-8657-a5ef3b458153"
+    ],
+    "page": "https://github.com/hotpath-rs/hotpath",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rune-ide",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/4ab84f7f-47c8-47af-9d32-7c69afd02669"
+    ],
+    "page": "https://github.com/unstablebuild/rune",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mpv-uosc",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/47283320/195073006-bfa72bcc-89d2-4dc7-b8dc-f3c13273910c.webm"
+    ],
+    "page": "https://github.com/tomasklaen/uosc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:karpor",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/44ecb3b6-e76b-4003-9546-25c6b5f8b949"
+    ],
+    "page": "https://github.com/KusionStack/karpor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:haveno",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/edfb20b6-6f70-44d6-8989-5fc3bd70e0ce"
+    ],
+    "page": "https://github.com/haveno-dex/haveno",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tweakcc",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/221ce577-933e-41d9-ae14-88ce5457a321",
+      "https://github.com/user-attachments/assets/27513489-bb89-4174-b62f-ab17b0fce7bd"
+    ],
+    "page": "https://github.com/Piebald-AI/tweakcc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:ELY-Open-Source:ElyOffice",
+    "action": "video",
+    "videos": [
+      "https://office.elygpui.com/clips/doc.mp4",
+      "https://office.elygpui.com/clips/table.mp4"
+    ],
+    "page": "https://github.com/ELY-Open-Source/ElyOffice",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hyprkeys",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/86447830/211897915-778e9b24-061d-4d97-bc5e-444224610566.mp4"
+    ],
+    "page": "https://github.com/hyprland-community/Hyprkeys",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:pickywawa:cyberdog",
+    "action": "video",
+    "videos": [
+      "https://pickywawa.github.io/cyberdog/assets/demo-mobile.mp4",
+      "https://pickywawa.github.io/cyberdog/assets/demo.mp4"
+    ],
+    "page": "https://github.com/pickywawa/cyberdog",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:citadel",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/41b33ea9-8a93-412a-8112-0b486d4fd9a1",
+      "https://github.com/user-attachments/assets/224118de-c38e-4b93-915d-1e5b6a0a4bf2"
+    ],
+    "page": "https://github.com/everydaythingssoftware/citadel",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:thor-flash-utility",
+    "action": "video",
+    "videos": [
+      "https://github.com/Samsung-Loki/Thor/assets/68467762/cb32aadb-c01c-474e-9d31-5fd6e704b846",
+      "https://github.com/Samsung-Loki/Thor/assets/68467762/f8f7e1dc-8c14-44c0-aaa7-85cf0c5cd024"
+    ],
+    "page": "https://github.com/Samsung-Loki/Thor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "com.github.rajsolai.textsnatcher",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/54436424/152921719-228485ba-0d37-4b01-864e-63a2792248b5.mp4",
+      "https://user-images.githubusercontent.com/54436424/152921736-c9567c9d-0afa-4c09-8706-6b2a1b6b635a.mp4"
+    ],
+    "page": "https://github.com/RajSolai/TextSnatcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:updo",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/67c8e51d-fe6f-436a-a34d-cdc2bbf23f46"
+    ],
+    "page": "https://github.com/Owloops/updo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:lazymc",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/856222/141378688-882082be-9efa-4cfe-81cc-5a7ab8b8e86b.mp4"
+    ],
+    "page": "https://github.com/timvisee/lazymc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cyberether-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/05f9007b-13b7-4d64-864f-3236e28e284d"
+    ],
+    "page": "https://github.com/luigifcruz/CyberEther",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dropcode",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/8784712/198996579-621907e6-a60d-4891-b50c-e61dfd38cff6.mp4",
+      "https://user-images.githubusercontent.com/8784712/198997523-464d5639-2f10-46ad-b9e1-5b019806163b.mp4"
+    ],
+    "page": "https://github.com/egoist/dropcode",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hcom-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/1ce23ed9-f529-4be0-8124-816aa4c2fd43"
+    ],
+    "page": "https://github.com/aannoo/hcom",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:home-assistant-custom-lovelace-modules.easy-floorplan",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/5c22b07d-0de4-4176-8827-66da7dc2eaba"
+    ],
+    "page": "https://github.com/irori-org/easy-floorplan",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:windowpet-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/SeakMengs/WindowPet/assets/54373229/0b4c6ab3-539c-4b0a-8221-ca7113bf0fcf"
+    ],
+    "page": "https://github.com/SeakMengs/WindowPet",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:minuspod",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/737f64e6-ab44-418c-8dce-014200d0b592",
+      "https://github.com/user-attachments/assets/ee8f862a-2a66-4e62-bc5c-bee98fa96c97"
+    ],
+    "page": "https://github.com/ttlequals0/MinusPod",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mermerd-bin",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/22556363/149669994-bd5cfd8d-670c-4f64-9fe9-4892866d6763.mp4"
+    ],
+    "page": "https://github.com/KarnerTh/mermerd",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:unregistry",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/9d704b87-8e0d-4c8a-9544-17d4c63bd050"
+    ],
+    "page": "https://github.com/psviderski/unregistry",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cyst-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/86243549-2e94-46ef-a141-a0ddd0ce8b05",
+      "https://github.com/user-attachments/assets/c3a9ca9c-518d-4923-900e-b26ac49dd060"
+    ],
+    "page": "https://github.com/Squirreljetpack/cyst",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:jimmy-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/bfe1ae55-4528-44ef-b921-5f057932b413"
+    ],
+    "page": "https://github.com/marph91/jimmy",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:snowhush-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/609b5237-02b1-4acc-b992-a73e54188af7"
+    ],
+    "page": "https://github.com/mbezruchko/Snowhush",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dolphie",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/0818485e-f290-4ac4-95d4-8fdc25bb1124",
+      "https://github.com/user-attachments/assets/9eba7a32-1084-43de-9f62-268ad5f0f922"
+    ],
+    "page": "https://github.com/charles-001/dolphie",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:speki",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/56874491/196179030-eadbbe51-9b7a-4334-a2dc-5afb004031d5.mp4"
+    ],
+    "page": "https://github.com/TBS1996/speki",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:simple-completion-language-server-git",
+    "action": "video",
+    "videos": [
+      "https://github.com/estin/simple-completion-language-server/assets/520814/10566ad4-d6d1-475b-8561-2e909be0f875"
+    ],
+    "page": "https://github.com/estin/simple-completion-language-server",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "appimage:Jun-Murakami:AI-Browser",
+    "action": "video",
+    "videos": [
+      "https://github.com/Jun-Murakami/AI-Browser/assets/126404131/c39f63ef-11d4-4745-ba53-a6c2c03bfad8"
+    ],
+    "page": "https://github.com/Jun-Murakami/AI-Browser",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "frog",
+    "action": "video",
+    "videos": [
+      "https://user-images.githubusercontent.com/519146/226143395-74676db4-90ff-49b5-98af-35a284f327bb.webm"
+    ],
+    "page": "https://github.com/TenderOwl/Frog",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "io.github.ashbuk.dabri",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/b798f350-c6a8-4408-83eb-51eef392a731"
+    ],
+    "page": "https://github.com/AshBuk/dabri",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:eilmeldung",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/d9a17275-dfe1-4357-bc86-ce4bab030a29"
+    ],
+    "page": "https://github.com/christo-auer/eilmeldung",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ku-bin",
+    "action": "video",
+    "videos": [
+      "https://github.com/user-attachments/assets/48756c6b-00ae-470d-8fb5-3f93ecbd46df"
+    ],
+    "page": "https://github.com/bjarneo/ku",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
   }
 ]

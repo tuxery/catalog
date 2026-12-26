@@ -126696,5 +126696,1941 @@
     "page": "https://invent.kde.org/multimedia/rattlesnake",
     "addedBy": "llm",
     "checkedOn": "2026-12-25"
+  },
+  {
+    "appId": "pacman-aur:igg-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/nxl4/igg/-/raw/f73283ab17d61fcdc39546d3d4d618c121cf7c0a/img/out_2.png",
+      "https://gitlab.com/nxl4/igg/-/raw/f73283ab17d61fcdc39546d3d4d618c121cf7c0a/img/out_3e.png",
+      "https://gitlab.com/nxl4/igg/-/raw/f73283ab17d61fcdc39546d3d4d618c121cf7c0a/img/out_1e.png"
+    ],
+    "page": "https://gitlab.com/nxl4/igg",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:lampe",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/poinck/lampe/-/raw/f72e44f3b8c664ce114f22f1e1c850df5b72f057/lampe-gtk.png",
+      "https://gitlab.com/poinck/lampe/-/raw/f72e44f3b8c664ce114f22f1e1c850df5b72f057/lampe.png"
+    ],
+    "page": "https://gitlab.com/poinck/lampe",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:linux-profile-manager-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/CraigAlmstrom/linux-profile-manager/-/raw/65d507ad6a67f8154f170e8e9150d4983f80eeb1/img/backup.ss.png",
+      "https://gitlab.com/CraigAlmstrom/linux-profile-manager/-/raw/65d507ad6a67f8154f170e8e9150d4983f80eeb1/img/restore.ss.png",
+      "https://gitlab.com/CraigAlmstrom/linux-profile-manager/-/raw/65d507ad6a67f8154f170e8e9150d4983f80eeb1/img/settings.ss.png"
+    ],
+    "page": "https://gitlab.com/CraigAlmstrom/linux-profile-manager",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:luckeypark-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/games/park/-/raw/a536966554085949eb9622b8776dfb067c60319d/Docs/screenshot.jpg"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/games/park",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:llm-sessions",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/wykwit/llm-sessions/-/raw/3fddaab82f03780ce5d76e981e28b3fb63d3d573/assets/screenshots/overview.png",
+      "https://gitlab.com/wykwit/llm-sessions/-/raw/3fddaab82f03780ce5d76e981e28b3fb63d3d573/assets/screenshots/dashboard.png",
+      "https://gitlab.com/wykwit/llm-sessions/-/raw/3fddaab82f03780ce5d76e981e28b3fb63d3d573/assets/screenshots/search.png"
+    ],
+    "page": "https://gitlab.com/wykwit/llm-sessions",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:luna-todo-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/pingwin-x86_64-luna-project/luna-todo/-/raw/ff9693ff1b90470b598aac2ec79b58ac728b0143/promo/demo.gif"
+    ],
+    "page": "https://gitlab.com/pingwin-x86_64-luna-project/luna-todo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mass-certificate-generator-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/KaziRifatMorshed/mass-certificate-generator/-/raw/f8bf7e004be8247b5a4a85533339ff2e6036616e/MassCertificateGenerator-MCG/extra/Screenshot_1_GUI.png"
+    ],
+    "page": "https://gitlab.com/KaziRifatMorshed/mass-certificate-generator",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:monk",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/fisherdarling/monk/-/raw/142ecbcfbc779888ea075f356bde71a1a57f67fd/demo.gif"
+    ],
+    "page": "https://gitlab.com/fisherdarling/monk",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mmconneqt-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/Antiquete/mmconneqt/-/raw/aa741c64571257250bb30da2213a111cdf8500c4/docs/screenshots/mmconneqt_scr_1.png",
+      "https://gitlab.com/Antiquete/mmconneqt/-/raw/aa741c64571257250bb30da2213a111cdf8500c4/docs/screenshots/mmconneqt_scr_2.png"
+    ],
+    "page": "https://gitlab.com/Antiquete/mmconneqt",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:mtsedit-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/bztsrc/mtsedit/-/raw/3e1b15ec41069f895342df445201ebc2e0bafd44/docs/mtsedit.png",
+      "https://gitlab.com/bztsrc/mtsedit/-/raw/3e1b15ec41069f895342df445201ebc2e0bafd44/docs/mtseditmod.png"
+    ],
+    "page": "https://gitlab.com/bztsrc/mtsedit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ncmpvc-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/mpv-ipc/ncmpvc/-/raw/35bab734eb0985091dada54f9d94f7165999539b/ncmpvc.png"
+    ],
+    "page": "https://gitlab.com/mpv-ipc/ncmpvc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:music-lounge",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/aercloud-systems/music-lounge/-/raw/9929fd3fa59c60e2c1090aca09fb288812dedb2f/screenshots/album_art.png",
+      "https://gitlab.com/aercloud-systems/music-lounge/-/raw/9929fd3fa59c60e2c1090aca09fb288812dedb2f/screenshots/library.png",
+      "https://gitlab.com/aercloud-systems/music-lounge/-/raw/9929fd3fa59c60e2c1090aca09fb288812dedb2f/screenshots/playlist_editor.png"
+    ],
+    "page": "https://gitlab.com/aercloud-systems/music-lounge",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:nzb-bin",
+    "action": "use",
+    "images": [
+      "https://user-images.githubusercontent.com/25099244/54476743-e2a60900-4826-11e9-8085-19a6d6e35d23.png",
+      "https://user-images.githubusercontent.com/25099244/54518412-32e9ac00-498a-11e9-8032-987c89cbfcd2.gif"
+    ],
+    "page": "https://gitlab.com/reisub0/nzb",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:nautilus-custom-icon-name",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/benleppke/nautilus-custom-icon-name/-/raw/a210275914761def95ae1b942a185443e874885b/docs/screenshots/dark/dialog.png",
+      "https://gitlab.com/benleppke/nautilus-custom-icon-name/-/raw/a210275914761def95ae1b942a185443e874885b/preview/default_behavior.gif"
+    ],
+    "page": "https://gitlab.com/benleppke/nautilus-custom-icon-name",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:netparty-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/Taro94/netparty/-/raw/69700c45571172640b534902f87f9e6bb2264a1d/img/final.png",
+      "https://gitlab.com/Taro94/netparty/-/raw/69700c45571172640b534902f87f9e6bb2264a1d/img/serverconfig.png"
+    ],
+    "page": "https://gitlab.com/Taro94/netparty",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:obsuite-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/william.belanger/obsuite/-/raw/7101113d0156a86a4f9e837c572612a9f5fc24e7/screenshots/notifications.png",
+      "https://gitlab.com/william.belanger/obsuite/-/raw/7101113d0156a86a4f9e837c572612a9f5fc24e7/screenshots/desktop.png",
+      "https://gitlab.com/william.belanger/obsuite/-/raw/7101113d0156a86a4f9e837c572612a9f5fc24e7/screenshots/tray.png"
+    ],
+    "page": "https://gitlab.com/william.belanger/obsuite",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:old-launcher-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/juxuanu/old_launcher/-/raw/e3da5fed01c9354c5a45f911b62f880cf85f60f4/assets/screenshots/addons.png",
+      "https://gitlab.com/juxuanu/old_launcher/-/raw/e3da5fed01c9354c5a45f911b62f880cf85f60f4/assets/screenshots/clients.png",
+      "https://gitlab.com/juxuanu/old_launcher/-/raw/e3da5fed01c9354c5a45f911b62f880cf85f60f4/assets/screenshots/mods.png"
+    ],
+    "page": "https://gitlab.com/juxuanu/old_launcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:optench",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/amini-allight/optench/-/raw/c82577cfa5e3630d06748f06a473ab19814612c1/doc/example.png"
+    ],
+    "page": "https://gitlab.com/amini-allight/optench",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:otarustlings-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/otafablab/otarustlings/-/raw/de473e84d0843b7ef247cc7863ba48754c0ec394/otarustlings.gif"
+    ],
+    "page": "https://gitlab.com/otafablab/otarustlings",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:opensaucer-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/games/OpenSaucer/-/raw/9bc1826121164814e71e71d0d9342310dac99bad/Screenshots/Screenshot2.jpg",
+      "https://gitlab.com/luckeyproductions/games/OpenSaucer/-/raw/9bc1826121164814e71e71d0d9342310dac99bad/Screenshots/Screenshot0.jpg",
+      "https://gitlab.com/luckeyproductions/games/OpenSaucer/-/raw/9bc1826121164814e71e71d0d9342310dac99bad/Screenshots/Screenshot1.jpg"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/games/OpenSaucer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pinephone-compass-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/lgtrombetta/compass/-/raw/6969cef17283f23f2f7aafd2568d57c5a8eb1fa8/data/screenshot.png"
+    ],
+    "page": "https://gitlab.com/lgtrombetta/compass",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pacgui",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/it-me/pacgui/-/raw/c29d9b0ce0fb0bafc7877ff8980610274dfc0336/img/install.jpg",
+      "https://gitlab.com/it-me/pacgui/-/raw/c29d9b0ce0fb0bafc7877ff8980610274dfc0336/img/status.jpg",
+      "https://gitlab.com/it-me/pacgui/-/raw/c29d9b0ce0fb0bafc7877ff8980610274dfc0336/img/done.jpg"
+    ],
+    "page": "https://gitlab.com/it-me/pacgui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:piscesys-settings-git",
+    "action": "use",
+    "images": [
+      "https://s1.ax1x.com/2023/01/19/pS8i5WT.jpg"
+    ],
+    "page": "https://gitlab.com/piscesys/settings",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:piscesys-filemanager-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/piscesys/filemanager/-/raw/3dbd416910c6b3e0920829a0d60790cbc2e23f7a/screenshots/Screenshot_20211025_151224.png"
+    ],
+    "page": "https://gitlab.com/piscesys/filemanager",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:plom",
+    "action": "use",
+    "images": [
+      "https://plomgrading.org/images/plomclient.png"
+    ],
+    "page": "https://gitlab.com/plom/plom",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pixelfeeder",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/bergentroll/pixelfeeder/-/raw/a5dc583720da1201bcc5da1d11b04bb6d2fc2117/assets/screenshot-main.jpg"
+    ],
+    "page": "https://gitlab.com/bergentroll/pixelfeeder",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pondidle-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/alice-lefebvre/pond/-/raw/6f7620940d896a1717e764da0b4b41c96362ac8d/images/pond.png"
+    ],
+    "page": "https://gitlab.com/alice-lefebvre/pond",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:proton-ide-git",
+    "action": "use",
+    "images": [
+      "https://imgur.com/ezTDdnt.png",
+      "https://imgur.com/VpePB31.png",
+      "https://imgur.com/DOun2WI.png"
+    ],
+    "page": "https://gitlab.com/raggesilver-proton/proton",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pscircle",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/mildlyparallel/pscircle/-/raw/3ed54a3a1e1ec4c28d3e5df0a9ef7e007c7e5980/docs/default-small.png",
+      "https://gitlab.com/mildlyparallel/pscircle/-/raw/3ed54a3a1e1ec4c28d3e5df0a9ef7e007c7e5980/docs/02-colors-small.png",
+      "https://gitlab.com/mildlyparallel/pscircle/-/raw/3ed54a3a1e1ec4c28d3e5df0a9ef7e007c7e5980/docs/01-left-small.png"
+    ],
+    "page": "https://gitlab.com/mildlyparallel/pscircle",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ptrack",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/a4to/ptrack/-/raw/c1e74e1194a878e3f78c3a683dc14d9c736ac5db/.gitlab/media/copy.gif",
+      "https://gitlab.com/a4to/ptrack/-/raw/c1e74e1194a878e3f78c3a683dc14d9c736ac5db/.gitlab/media/new-download.gif"
+    ],
+    "page": "https://gitlab.com/a4to/ptrack",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pulsejoin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/mikhailnov/pulsejoin/-/raw/53710d1fe033a605b8af6b715ea561dfad23b570/img/img1.png",
+      "https://gitlab.com/mikhailnov/pulsejoin/-/raw/53710d1fe033a605b8af6b715ea561dfad23b570/img/img4.png",
+      "https://gitlab.com/mikhailnov/pulsejoin/-/raw/53710d1fe033a605b8af6b715ea561dfad23b570/img/img2.png"
+    ],
+    "page": "https://gitlab.com/mikhailnov/pulsejoin",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:python-subprocess_shell",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/notEvil/subprocess_shell/-/raw/8a8f3f1f88714771662f5b00deb17e9d36c30e04/images/rich_output.png"
+    ],
+    "page": "https://gitlab.com/notEvil/subprocess_shell",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:qsampleman",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/rossettidesignsw/musicutility/qsampleman/-/raw/73f14a75b363cf7b1bf3920867e970b7466e3f9a/docs/screenshot.png"
+    ],
+    "page": "https://gitlab.com/rossettidesignsw/musicutility/qsampleman",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:qsfexplorer",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/rossettidesignsw/musicutility/qsfexplorer/-/raw/1e748ec9d80d2c9885278359400d02e67b47e900/docs/screenshot.png"
+    ],
+    "page": "https://gitlab.com/rossettidesignsw/musicutility/qsfexplorer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:quatter-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/games/Quatter/-/raw/0a9fec47be06850a6b414e5204ce761f41fbf650/Screenshots/Screenshot_Mon_Nov_28_21_28_45_2022.png"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/games/Quatter",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:qoob",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/william.belanger/qoob/-/raw/2e3ed22883f46400c70b667688504ae0b83058dc/screenshots/player_1.png",
+      "https://gitlab.com/william.belanger/qoob/-/raw/2e3ed22883f46400c70b667688504ae0b83058dc/screenshots/player_2.png",
+      "https://gitlab.com/william.belanger/qoob/-/raw/2e3ed22883f46400c70b667688504ae0b83058dc/screenshots/preferences_general.png"
+    ],
+    "page": "https://gitlab.com/william.belanger/qoob",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:qvampeditor",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/rossettidesignsw/musicutility/qvampeditor/-/raw/7fa417683299287381f2bf18b6210a71c90a5d7d/docs/screenshot.png"
+    ],
+    "page": "https://gitlab.com/rossettidesignsw/musicutility/qvampeditor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:reddio",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/aaronNG/reddio/-/raw/c9dd53c101d56df24f61fe0c8b7b27e7c5303008/example.png"
+    ],
+    "page": "https://gitlab.com/aaronNG/reddio",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:remind-agenda-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/dkabus/remind-agenda/-/raw/cf4cd6f79aabb16317fc6008588536af5d2e4d9a/screenshot.png"
+    ],
+    "page": "https://gitlab.com/dkabus/remind-agenda",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:qamp",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/remanifest/qamp/-/raw/8f32d6b7b8668a7b4ef662301559d2a8282e3cc0/docs/art.jpg",
+      "https://gitlab.com/remanifest/qamp/-/raw/8f32d6b7b8668a7b4ef662301559d2a8282e3cc0/docs/skins.png",
+      "https://gitlab.com/remanifest/qamp/-/raw/8f32d6b7b8668a7b4ef662301559d2a8282e3cc0/docs/neon-outline.png"
+    ],
+    "page": "https://gitlab.com/remanifest/qamp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:radion",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/christosangel/radion/-/raw/0ce8ff8d599974ec5f9fb848815e8a033a63235d/screenshots/1read.png",
+      "https://gitlab.com/christosangel/radion/-/raw/0ce8ff8d599974ec5f9fb848815e8a033a63235d/screenshots/tag.png"
+    ],
+    "page": "https://gitlab.com/christosangel/radion",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rofi-file-selector-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/matclab/rofi-file-selector/-/raw/65269ed8c95eb0927bfa82cbb0880db77b64eb08/file_selector.png"
+    ],
+    "page": "https://gitlab.com/matclab/rofi-file-selector",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rotor",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ogarcia/rotor/-/raw/9128611ac2dfd1a15695300f91b3d56973f8833a/data/screenshots/1.png"
+    ],
+    "page": "https://gitlab.com/ogarcia/rotor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:safesurfer-desktop",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/safesurfer/SafeSurfer-Desktop/-/raw/fc6b360e6cf47377fda25b3a81401ea1cf32e44b/screenshots/SafeSurfer-Desktop-Activated-Standard.png"
+    ],
+    "page": "https://gitlab.com/safesurfer/SafeSurfer-Desktop",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:roon-cli",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/doctorfree/RoonCommandLine/-/raw/9194a567d518c81a32a15fd9be4a77b2ffed3bab/screenshots/Roon_UI.png",
+      "https://gitlab.com/doctorfree/RoonCommandLine/-/raw/9194a567d518c81a32a15fd9be4a77b2ffed3bab/screenshots/Roon_Set_Zone.png",
+      "https://gitlab.com/doctorfree/RoonCommandLine/-/raw/9194a567d518c81a32a15fd9be4a77b2ffed3bab/screenshots/Roon_Play_Artist_Track.png"
+    ],
+    "page": "https://gitlab.com/doctorfree/RoonCommandLine",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:screens",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/davidbittner/Screens/-/raw/0ac81d24008d2d9672ee3874e9a85ce70ee03571/assets/screen.png"
+    ],
+    "page": "https://gitlab.com/davidbittner/Screens",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:screenshot-gui",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ricardoca/screenshot-gui/-/raw/152c3210cfecfd8f0185c36127bcbfb85aae5f51/Screenshots/screenshot-gui.png"
+    ],
+    "page": "https://gitlab.com/ricardoca/screenshot-gui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sdl2-gamepad-mapper",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ryochan7/sdl2-gamepad-mapper/-/raw/957a15f04ce12269e4570789a1195a9fcd1ed7da/sdl2_gamepad_mapper_prototype.png"
+    ],
+    "page": "https://gitlab.com/ryochan7/sdl2-gamepad-mapper",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sim-cli",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/maleszka/sim-cli/-/raw/e654256dface88578e344decbdbf5d500390f68e/docs/img/round_page.png"
+    ],
+    "page": "https://gitlab.com/maleszka/sim-cli",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:snake-curses",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/libre_hackerman/snake_curses/-/raw/c1d6903b6b4e3e02288ef86130a587e877ffdeaf/screenshot.png"
+    ],
+    "page": "https://gitlab.com/libre_hackerman/snake_curses",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ssfn-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/bztsrc/scalable-font2/-/raw/02814cb63685c27745c9d953acd8fb42b454c184/docs/sfnedit.png"
+    ],
+    "page": "https://gitlab.com/bztsrc/scalable-font2",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:serverman",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/NoahJelen/serverman/-/raw/b86881032e5b6fd71b8bca965efac018848b90bb/screenshots/tui.png",
+      "https://gitlab.com/NoahJelen/serverman/-/raw/b86881032e5b6fd71b8bca965efac018848b90bb/screenshots/settings.png",
+      "https://gitlab.com/NoahJelen/serverman/-/raw/b86881032e5b6fd71b8bca965efac018848b90bb/screenshots/server_log.png"
+    ],
+    "page": "https://gitlab.com/NoahJelen/serverman",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:spectral-matrix-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/spectral-im/spectral/-/raw/30028a278860af270949f55bdf931455082ea449/screenshots/2.png",
+      "https://gitlab.com/spectral-im/spectral/-/raw/30028a278860af270949f55bdf931455082ea449/screenshots/1.png",
+      "https://gitlab.com/spectral-im/spectral/-/raw/30028a278860af270949f55bdf931455082ea449/screenshots/4.png"
+    ],
+    "page": "https://gitlab.com/spectral-im/spectral",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:talk-cli-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/severinkaderli/talk-cli/-/raw/1f189fb1bdfa9eeb4768c329705b3e491fefcc3c/.assets/screenshot.png"
+    ],
+    "page": "https://gitlab.com/severinkaderli/talk-cli",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sudostamp",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ritwick7/sudostamp/-/raw/59cc7d44c9341119c9342364cb2ea4bd517a1727/docs/images/approval.png",
+      "https://gitlab.com/ritwick7/sudostamp/-/raw/59cc7d44c9341119c9342364cb2ea4bd517a1727/docs/images/notification.png",
+      "https://gitlab.com/ritwick7/sudostamp/-/raw/59cc7d44c9341119c9342364cb2ea4bd517a1727/docs/images/approved.png"
+    ],
+    "page": "https://gitlab.com/ritwick7/sudostamp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tetra-kit-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/larryth/tetra-kit/-/raw/7306a08c2dc753de636aaea8187e6ac5a3a99d02/screenshots/main.png"
+    ],
+    "page": "https://gitlab.com/larryth/tetra-kit",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:terminactory-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/snipedbywifi/terminactory/-/raw/55a731907379a564117d56cc43bc157c8e84f327/docs/screenshots/map.webp",
+      "https://gitlab.com/snipedbywifi/terminactory/-/raw/55a731907379a564117d56cc43bc157c8e84f327/docs/screenshots/search.webp"
+    ],
+    "page": "https://gitlab.com/snipedbywifi/terminactory",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:thom-cameron-isw",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/thom-cameron/isw/-/raw/59a8d94dd4bf96b349ac36b278174cbe14312e33/repo_assets/screenshot.png"
+    ],
+    "page": "https://gitlab.com/thom-cameron/isw",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:treedude-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/n-ivkovic/treedude/-/raw/45d7be238e88622f765142d6b25d41b1f1198aea/.img/treedude.gif"
+    ],
+    "page": "https://gitlab.com/n-ivkovic/treedude",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:thardians-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/thustle/thardians-rs/-/raw/08d89a3894dc85423f23ee6b7ae772cb67572e53/readme/Screenshot2.png",
+      "https://gitlab.com/thustle/thardians-rs/-/raw/08d89a3894dc85423f23ee6b7ae772cb67572e53/readme/Screenshot1.png",
+      "https://gitlab.com/thustle/thardians-rs/-/raw/08d89a3894dc85423f23ee6b7ae772cb67572e53/readme/demo.gif"
+    ],
+    "page": "https://gitlab.com/thustle/thardians-rs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:treemp-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/djvs/treemp/-/raw/0446e3ae35eb156762f47bd4d159d02baf644f0c/screenshot.png"
+    ],
+    "page": "https://gitlab.com/djvs/treemp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:terminal-typeracer",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ttyperacer/terminal-typeracer/-/raw/0b3280b67ae489134bb6e66bbcdc3929af083fe5/assets/typing.jpg"
+    ],
+    "page": "https://gitlab.com/ttyperacer/terminal-typeracer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tui-mines",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/christosangel/tui-mines/-/raw/b68838afb2cc59e9899c294bc3acdbf680e69b0d/screenshots/first-move.png",
+      "https://gitlab.com/christosangel/tui-mines/-/raw/b68838afb2cc59e9899c294bc3acdbf680e69b0d/screenshots/topten.png"
+    ],
+    "page": "https://gitlab.com/christosangel/tui-mines",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:vedv-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/yunielrc/vedv/-/raw/ca95e14eccd0a87eda124ef4bfbdcab781e0ba18/media/todo-list-manager.png",
+      "https://gitlab.com/yunielrc/vedv/-/raw/ca95e14eccd0a87eda124ef4bfbdcab781e0ba18/media/registry-nextcloud-app-password.png",
+      "https://gitlab.com/yunielrc/vedv/-/raw/ca95e14eccd0a87eda124ef4bfbdcab781e0ba18/media/registry-share-button.png"
+    ],
+    "page": "https://gitlab.com/yunielrc/vedv",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:zellij-selector",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/stefanwimmer128/zellij-selector/-/raw/c22a127ebe260c663bcede1fc16b3c1a13e4642a/zellij-selector.png"
+    ],
+    "page": "https://gitlab.com/stefanwimmer128/zellij-selector",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:zfs-assistant",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/zfs-assistant/zfs-assistant/-/raw/5e084703237468bbc0ab14ac328d199223ccef5e/docs/ui/screenshots/user-guide/01-overview.png"
+    ],
+    "page": "https://gitlab.com/zfs-assistant/zfs-assistant",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:zudoku",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/rasmusmerzin/zudoku/-/raw/acc979bad5729a23d56904281b0e011e28f8b64e/demo.gif"
+    ],
+    "page": "https://gitlab.com/rasmusmerzin/zudoku",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:honeyfetch",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ahoneybun/honeyfetch/-/raw/964d9bc9e8ae6365fc7fd5dcffeb58e249e1704b/screenshots/1.1.1-release.png"
+    ],
+    "page": "https://gitlab.com/ahoneybun/honeyfetch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:amphetype",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/franksh/amphetype/-/raw/ae8a31bb6bf61d4c262ee3af40f45bc5a025b695/screenshot-typer.png",
+      "https://gitlab.com/franksh/amphetype/-/raw/ae8a31bb6bf61d4c262ee3af40f45bc5a025b695/screenshot5.png",
+      "https://gitlab.com/franksh/amphetype/-/raw/ae8a31bb6bf61d4c262ee3af40f45bc5a025b695/screenshot-pref.png"
+    ],
+    "page": "https://gitlab.com/franksh/amphetype",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:plasmavantage",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/Scias/plasmavantage/-/raw/101f9b377ec6eef2ccd0da7a5aaf42558bf9466d/screenshots/v0.1.png"
+    ],
+    "page": "https://gitlab.com/Scias/plasmavantage",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:optinix",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/hmajid2301/optinix/-/raw/84f19a8762ecf0e4f2fdd63ac87de38d422d638e/docs/demo.gif",
+      "https://gitlab.com/hmajid2301/optinix/-/raw/84f19a8762ecf0e4f2fdd63ac87de38d422d638e/docs/demo-no-tui.gif"
+    ],
+    "page": "https://gitlab.com/hmajid2301/optinix",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:peertube-viewer",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/peertube-viewer/peertube-viewer-rs/-/raw/b83f4b62b77f1a522844fb5c2103993d14f68367/docs/src/screenshots/select_prompt.jpg",
+      "https://gitlab.com/peertube-viewer/peertube-viewer-rs/-/raw/b83f4b62b77f1a522844fb5c2103993d14f68367/docs/src/screenshots/screenshot.jpg"
+    ],
+    "page": "https://gitlab.com/peertube-viewer/peertube-viewer-rs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:pomodoro-gtk",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/idevecore/pomodoro/-/raw/8b5cff141b5a0e024cebef33208258a02dfa6c2b/data/screenshots/01.png"
+    ],
+    "page": "https://gitlab.com/idevecore/pomodoro",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "xbps-void:enyo-doom",
+    "action": "use",
+    "images": [
+      "https://i.imgur.com/2Y6Gaef.png"
+    ],
+    "page": "https://gitlab.com/sdcofer70/enyo-doom",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "apk-alpine:openrgb-systemd",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/CalcProgrammer1/OpenRGB/-/raw/68d357ca6d6ba8c088170236ca9dfc53f3c5a045/Documentation/Images/OpenRGB_Screenshot.png"
+    ],
+    "page": "https://gitlab.com/CalcProgrammer1/OpenRGB",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "apk-alpine:gkraken",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/leinardi/gkraken/-/raw/115bcc5a674c3d1c68ea0fca58b9a6bbf2d2c236/art/screenshot-09.png",
+      "https://gitlab.com/leinardi/gkraken/-/raw/115bcc5a674c3d1c68ea0fca58b9a6bbf2d2c236/art/screenshot-08.png",
+      "https://gitlab.com/leinardi/gkraken/-/raw/115bcc5a674c3d1c68ea0fca58b9a6bbf2d2c236/art/screenshot-05.png"
+    ],
+    "page": "https://gitlab.com/leinardi/gkraken",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:limine-snapper-sync",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/Zesko/limine-snapper-sync/-/raw/0a097961059e97414825753faf650e5f0956cd4d/screenshots/2.jpg",
+      "https://gitlab.com/Zesko/limine-snapper-sync/-/raw/0a097961059e97414825753faf650e5f0956cd4d/screenshots/1.jpg",
+      "https://gitlab.com/Zesko/limine-snapper-sync/-/raw/0a097961059e97414825753faf650e5f0956cd4d/screenshots/7.jpg"
+    ],
+    "page": "https://gitlab.com/Zesko/limine-snapper-sync",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:systemrescue-usbwriter",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/systemrescue/systemrescue-usbwriter/-/raw/f77edf31a11e2cdecfd1f3343ddc4f6373b69a10/images/screenshot1.png",
+      "https://gitlab.com/systemrescue/systemrescue-usbwriter/-/raw/f77edf31a11e2cdecfd1f3343ddc4f6373b69a10/images/screenshot2.png"
+    ],
+    "page": "https://gitlab.com/systemrescue/systemrescue-usbwriter",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:afl-utils-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/rc0r/afl-utils/-/raw/8dad5086c10c115315c3a42ea0e17a1500840df3/.scrots/afl_stats_tweet.png"
+    ],
+    "page": "https://gitlab.com/rc0r/afl-utils",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:toppler",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/roever/toppler/-/raw/c8bf02b0f8bf8875a454758227bf2bfc029487c3/doc/TowerGraphicsCompare12.png"
+    ],
+    "page": "https://gitlab.com/roever/toppler",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "deb-debian:lomiri-calculator-app",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ubports/development/apps/lomiri-calculator-app/-/raw/d8193f61eb48ed7fd5babc265aaa9ce74b2d4dc5/screenshot.png"
+    ],
+    "page": "https://gitlab.com/ubports/development/apps/lomiri-calculator-app",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "deb-debian:lomiri-camera-app",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ubports/development/apps/lomiri-camera-app/-/raw/4b8725691f2b7c536126ecc8b3c821039d8b2b08/screenshot.png"
+    ],
+    "page": "https://gitlab.com/ubports/development/apps/lomiri-camera-app",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:lbt",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/gardenappl/lbt/-/raw/e4f3076d6710dfbf8aa0075f6aca0d2695128c74/lbt-sfeed.png",
+      "https://gitlab.com/gardenappl/lbt/-/raw/e4f3076d6710dfbf8aa0075f6aca0d2695128c74/lbt-feed.png"
+    ],
+    "page": "https://gitlab.com/gardenappl/lbt",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "deb-debian:lomiri-weather-app",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ubports/development/apps/lomiri-weather-app/-/raw/9bc77da14798430cbad06b9efaad1a395cc536ef/screenshot_readme.png"
+    ],
+    "page": "https://gitlab.com/ubports/development/apps/lomiri-weather-app",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:greenboost",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/IsolatedOctopi/greenboost/-/raw/6a84db4d60c601a82e9548af51d5d84354d4c6d3/greenboost_dataflux_ui.png"
+    ],
+    "page": "https://gitlab.com/IsolatedOctopi/greenboost",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:pokemon-colorscripts-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/phoneybadger/pokemon-colorscripts/-/raw/5802ff67520be2ff6117a0abc78a08501f6252ad/demo_images/pokemon-colorscripts-demo.gif",
+      "https://gitlab.com/phoneybadger/pokemon-colorscripts/-/raw/5802ff67520be2ff6117a0abc78a08501f6252ad/demo_images/terminal-startup-demo.gif",
+      "https://gitlab.com/phoneybadger/pokemon-colorscripts/-/raw/5802ff67520be2ff6117a0abc78a08501f6252ad/demo_images/pokemon-colorscripts-screenshot-1.png"
+    ],
+    "page": "https://gitlab.com/phoneybadger/pokemon-colorscripts",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:meteo-gtk4",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/bitseater/meteo/-/raw/ef7b76c3c3ab4b5c3b4e82f7ccf258725315380e/data/screens/meteo_screen1.png",
+      "https://gitlab.com/bitseater/meteo/-/raw/ef7b76c3c3ab4b5c3b4e82f7ccf258725315380e/data/screens/meteo_screen3.png",
+      "https://gitlab.com/bitseater/meteo/-/raw/ef7b76c3c3ab4b5c3b4e82f7ccf258725315380e/data/screens/meteo_screen4.png"
+    ],
+    "page": "https://gitlab.com/bitseater/meteo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:chatgpt.sh",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/mountaineerbr/etc/-/raw/main/gfx/chat_cpls_md.gif",
+      "https://gitlab.com/mountaineerbr/etc/-/raw/main/gfx/text_insert.gif",
+      "https://gitlab.com/mountaineerbr/etc/-/raw/main/gfx/chat_cpls.gif"
+    ],
+    "page": "https://gitlab.com/fenixdragao/shellchatgpt",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:vr2normal",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/vongooB9/vr2normal/-/raw/157f801bf6cfa68d583857dea03af90f38b9f681/Screenshots/Cover.jpg"
+    ],
+    "page": "https://gitlab.com/vongooB9/vr2normal",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dte",
+    "action": "use",
+    "images": [
+      "https://craigbarnes.gitlab.io/dte/screenshot.png"
+    ],
+    "page": "https://gitlab.com/craigbarnes/dte",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "deb-debian:undertime",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/anarcat/undertime/-/raw/d7484cbdb072aa84fcd49738ca55159bc2a60244/undertime.png"
+    ],
+    "page": "https://gitlab.com/anarcat/undertime",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cursus",
+    "action": "use",
+    "images": [
+      "https://asciinema.org/a/HrimMri1COsDEdMNOGksk2l2G.png"
+    ],
+    "page": "https://gitlab.com/n0r1sk/cursus",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:helixnotes-bin",
+    "action": "use",
+    "images": [
+      "https://cdn.helixnotes.com/assets/screenshots/screenshot-1.png",
+      "https://cdn.helixnotes.com/assets/screenshots/screenshot-2.png",
+      "https://cdn.helixnotes.com/assets/screenshots/screenshot-7.png"
+    ],
+    "page": "https://gitlab.com/ArkHost/HelixNotes",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:rosie",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/rosie-pattern-language/rosie/-/raw/24dd25e12e650595bb9d37e2d4d12eb45408487a/extra/examples/images/readme-fig3.png",
+      "https://gitlab.com/rosie-pattern-language/rosie/-/raw/24dd25e12e650595bb9d37e2d4d12eb45408487a/extra/examples/images/readme-fig4.png"
+    ],
+    "page": "https://gitlab.com/rosie-pattern-language/rosie",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:the-rock",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/NoahJelen/the-rock/-/raw/733c3531e9841e1d8dad46f7c8b32b964b0892b8/screenshots/tui.png",
+      "https://gitlab.com/NoahJelen/the-rock/-/raw/733c3531e9841e1d8dad46f7c8b32b964b0892b8/screenshots/new_bookmark.png",
+      "https://gitlab.com/NoahJelen/the-rock/-/raw/733c3531e9841e1d8dad46f7c8b32b964b0892b8/screenshots/bookmarks.png"
+    ],
+    "page": "https://gitlab.com/NoahJelen/the-rock",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "deb-debian:python3-navarp",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/fbisti/navarp/-/raw/bd64f5646dafb48a286429fc5f482c5602413dd2/images/intro.gif"
+    ],
+    "page": "https://gitlab.com/fbisti/navarp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:heatsync-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/vibesmiths/HeatSync/-/raw/f910f74e273ee3c5ac32017ce274e265e051cee8/assets/screenshot.png",
+      "https://gitlab.com/vibesmiths/HeatSync/-/raw/f910f74e273ee3c5ac32017ce274e265e051cee8/assets/screenshot-load.png"
+    ],
+    "page": "https://gitlab.com/vibesmiths/HeatSync",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:screensink",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/asaventon/screensink/-/raw/45eff1c7add977b7e0e841d24a2710c59d8cff0f/docs/widget.png"
+    ],
+    "page": "https://gitlab.com/asaventon/screensink",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:babyobounce-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/Modanung/BabyOBounce/-/raw/8f539052c7f655f210f26afb0a6ad3a1d01932b6/Screenshots/Screenshot_Thu_Sep__6_00_41_44_2018.png"
+    ],
+    "page": "https://gitlab.com/Modanung/BabyOBounce",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:surfer-waveform-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/surfer-project/surfer/-/raw/55124fa8ea1bc29b57f26bc7118608884cbd77ab/snapshots/render_readme_screenshot.png"
+    ],
+    "page": "https://gitlab.com/surfer-project/surfer",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:huenicorn",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/openjowelsofts/huenicorn/-/raw/ede353ac329ba1922d354aae89adf5fe6ddb03f5/screenshots/HuenicornFullWebUI.png"
+    ],
+    "page": "https://gitlab.com/openjowelsofts/huenicorn",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:finitodo",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/finitodo/finitodo/-/raw/3812f2f970d8332dc0c4a216031cae080ff0f983/source/images/screenshots/finitodoss.png"
+    ],
+    "page": "https://gitlab.com/finitodo/finitodo",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:shutsentry",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/shutsentry/shutsentry/-/raw/4a81a61f62597f0692a6f7eae9d0e8ee7fa9e533/source/images/screenshots/ScreenshotLinux.png",
+      "https://gitlab.com/shutsentry/shutsentry/-/raw/4a81a61f62597f0692a6f7eae9d0e8ee7fa9e533/source/images/screenshots/ShutSentry2Screenshot.png"
+    ],
+    "page": "https://gitlab.com/shutsentry/shutsentry",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:naviterm-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/detoxify92/naviterm/-/raw/16558d365ec9419957da87d7c77e42c663ad37cd/img/home.webp"
+    ],
+    "page": "https://gitlab.com/detoxify92/naviterm",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "preserve",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/preserve/preserve/-/raw/01286c7bcc8b7c6222ff534d7941d38a8d31eaf5/res/screenshot-v0.4.0.png"
+    ],
+    "page": "https://gitlab.com/preserve/preserve",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ridecost",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ride-cost/ride-cost-cli/-/raw/5f0c30208bf77f8053d94318a249933417572eb4/ridecost.png"
+    ],
+    "page": "https://gitlab.com/ride-cost/ride-cost-cli",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:netris-git",
+    "action": "use",
+    "images": [
+      "https://netris.rocketnine.space/static/screenshot5.png"
+    ],
+    "page": "https://gitlab.com/tslocum/netris",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ufetch-git",
+    "action": "use",
+    "images": [
+      "https://jschx.gitlab.io/images/ufetch.png"
+    ],
+    "page": "https://gitlab.com/jschx/ufetch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:xfce4-theme-switcher",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/linux-stuffs/xfce4-theme-switcher/-/raw/7b0ef9b52935df0451a3ac2da99c5c26a119dfd3/img-git/xfce4-theme-switcher.png"
+    ],
+    "page": "https://gitlab.com/linux-stuffs/xfce4-theme-switcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sdltrs",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/jengun/sdltrs/-/raw/07aae26c153cd85cf1ae932801e208a95f5e4344/screenshots/sdltrs01.png",
+      "https://gitlab.com/jengun/sdltrs/-/raw/07aae26c153cd85cf1ae932801e208a95f5e4344/screenshots/sdltrs02.png",
+      "https://gitlab.com/jengun/sdltrs/-/raw/07aae26c153cd85cf1ae932801e208a95f5e4344/screenshots/sdltrs03.png"
+    ],
+    "page": "https://gitlab.com/jengun/sdltrs",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tux",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/games/Tux/-/raw/98e1a2c97ad7467d803770420c3b2cbbd28b94c9/Screenshots/Screenshot1.jpg",
+      "https://gitlab.com/luckeyproductions/games/Tux/-/raw/98e1a2c97ad7467d803770420c3b2cbbd28b94c9/Screenshots/Screenshot3.jpg",
+      "https://gitlab.com/luckeyproductions/games/Tux/-/raw/98e1a2c97ad7467d803770420c3b2cbbd28b94c9/Screenshots/Screenshot0.jpg"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/games/Tux",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:lfp",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/a4to/lfp/-/raw/1ae4c2e703dea875a33567b75e2a70d8bf250ce9/.gitlab/media/PyManager.gif"
+    ],
+    "page": "https://gitlab.com/a4to/lfp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dkoch-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/big-friendian/dkoch/-/raw/10ba7133d0e9c32a423ff236869488b98cd1cce3/screenshots/screenshot.png"
+    ],
+    "page": "https://gitlab.com/big-friendian/dkoch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:polycule",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/polycule_client/polycule/-/raw/4b294296e4d62215f52da8831a3402f51fb1b9a7/assets/screenshots/linux/mobile/dark/01.png",
+      "https://gitlab.com/polycule_client/polycule/-/raw/4b294296e4d62215f52da8831a3402f51fb1b9a7/assets/screenshots/linux/mobile/dark/02.png",
+      "https://gitlab.com/polycule_client/polycule/-/raw/4b294296e4d62215f52da8831a3402f51fb1b9a7/assets/screenshots/linux/mobile/dark/03.png"
+    ],
+    "page": "https://gitlab.com/polycule_client/polycule",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:magic-tape.sh-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/christosangel/magic-tape/-/raw/82602b31d624d43cfb84b2c2b50a3b9a70778778/screenshots/misc_option.png",
+      "https://gitlab.com/christosangel/magic-tape/-/raw/82602b31d624d43cfb84b2c2b50a3b9a70778778/screenshots/import_subscriptions.png"
+    ],
+    "page": "https://gitlab.com/christosangel/magic-tape",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:transistor-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/driglu4it/transistor/-/raw/a1eaf2d3bfcffaf386c86cf0d7d09c0980ede253/overview.png"
+    ],
+    "page": "https://gitlab.com/driglu4it/transistor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tui-sudoku",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/christosangel/tui-sudoku/-/raw/c04a40aea717b3bb5d0a4245844574d3b8ccbf4a/screenshots/tui-sudoku.gif",
+      "https://gitlab.com/christosangel/tui-sudoku/-/raw/c04a40aea717b3bb5d0a4245844574d3b8ccbf4a/screenshots/3.png",
+      "https://gitlab.com/christosangel/tui-sudoku/-/raw/c04a40aea717b3bb5d0a4245844574d3b8ccbf4a/screenshots/2.png"
+    ],
+    "page": "https://gitlab.com/christosangel/tui-sudoku",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:sausage-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/christosangel/sausage/-/raw/2cc2f277da484f7d1244d1d23fef4873c926fcdc/screenshots/game.png",
+      "https://gitlab.com/christosangel/sausage/-/raw/2cc2f277da484f7d1244d1d23fef4873c926fcdc/screenshots/main_menu.png",
+      "https://gitlab.com/christosangel/sausage/-/raw/2cc2f277da484f7d1244d1d23fef4873c926fcdc/screenshots/install.png"
+    ],
+    "page": "https://gitlab.com/christosangel/sausage",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bestfetch",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/Maxb0tbeep/bestfetch/-/raw/387aca7b8c2c4fa39b3db6b5f13c874200d2c1d8/media/fetches/fetch.png"
+    ],
+    "page": "https://gitlab.com/Maxb0tbeep/bestfetch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:paperde",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cubocore/paper/paperde/-/raw/fd52fe806000b2f762a555bab81e62a83b7243e6/paperdesktop3.png",
+      "https://gitlab.com/cubocore/paper/paperde/-/raw/fd52fe806000b2f762a555bab81e62a83b7243e6/paperdesktop4.png",
+      "https://gitlab.com/cubocore/paper/paperde/-/raw/fd52fe806000b2f762a555bab81e62a83b7243e6/paperdesktop2.png"
+    ],
+    "page": "https://gitlab.com/cubocore/paper/paperde",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:blipnblup-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/games/BlipNBlup/-/raw/e1c18da91f7321eff4d71aa6e46a6dbef0593289/Screenshots/20201231.jpg"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/games/BlipNBlup",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:checkupdatify",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/protist/checkupdatify/-/raw/966adf19b93c4007292710f1e5b161b55482a2d82ba6076f77ae13f6c422bbf9/screenshot.png"
+    ],
+    "page": "https://gitlab.com/protist/checkupdatify",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:headsetkontrol",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/billtran1632001/headsetkontrol/-/raw/06d4bc9445d17751488950fb1c6bd5f31d336882/screenshot.png"
+    ],
+    "page": "https://gitlab.com/billtran1632001/headsetkontrol",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:jucipp",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cppit/jucipp/-/raw/44288017b3a7e5d999c522a6216b0873205a0cb3/docs/images/screenshot1c.png",
+      "https://gitlab.com/cppit/jucipp/-/raw/44288017b3a7e5d999c522a6216b0873205a0cb3/docs/images/screenshot2c.png",
+      "https://gitlab.com/cppit/jucipp/-/raw/44288017b3a7e5d999c522a6216b0873205a0cb3/docs/images/screenshot3c.png"
+    ],
+    "page": "https://gitlab.com/cppit/jucipp",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:anarch",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/drummyfish/anarch/-/raw/6f90562161200682459e772f1dacb747f23c5f95/media/riced.png",
+      "https://gitlab.com/drummyfish/anarch/-/raw/6f90562161200682459e772f1dacb747f23c5f95/media/3screens.png"
+    ],
+    "page": "https://gitlab.com/drummyfish/anarch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:tootle-git",
+    "action": "use",
+    "images": [
+      "https://raw.githubusercontent.com/bleakgrey/tootle/master/data/screenshot1.png"
+    ],
+    "page": "https://gitlab.gnome.org/World/tootle",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "hmailserver",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/hmailserver/hmailserver/-/raw/667e9c3100d8ceddc3c7a238778126c1a4f88c6a/hmailserver/docs/images/control-panel-welcome.png",
+      "https://gitlab.com/hmailserver/hmailserver/-/raw/667e9c3100d8ceddc3c7a238778126c1a4f88c6a/hmailserver/docs/images/webmail-message.png"
+    ],
+    "page": "https://gitlab.com/hmailserver/hmailserver",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:alpela",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/z-s-e/alpela/-/raw/98e0babeaecf4e395e20c1f69d7836158aa835af/screenshot.png"
+    ],
+    "page": "https://gitlab.com/z-s-e/alpela",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:a4tech-bloody-driver-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/C0rn3j/a4tech_bloody_p85_driver/-/raw/22cce472a780851702d1d3c651df9740ffaa1ca7/images/GUI.png"
+    ],
+    "page": "https://gitlab.com/C0rn3j/a4tech_bloody_p85_driver",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:2048-vanced",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/NoahJelen/2048-vanced/-/raw/91428b37f0eca1a563dcccae271d3e0214fa6d79/screenshots/game.png",
+      "https://gitlab.com/NoahJelen/2048-vanced/-/raw/91428b37f0eca1a563dcccae271d3e0214fa6d79/screenshots/menu.png",
+      "https://gitlab.com/NoahJelen/2048-vanced/-/raw/91428b37f0eca1a563dcccae271d3e0214fa6d79/screenshots/loading_screen.png"
+    ],
+    "page": "https://gitlab.com/NoahJelen/2048-vanced",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:amazingurho-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/games/AmazingUrho/-/raw/8227cfc93816e41228a51ba84c3922a807188658/Screenshots/Screenshot_Tue_Oct__9_01_51_54_2018.png",
+      "https://gitlab.com/luckeyproductions/games/AmazingUrho/-/raw/8227cfc93816e41228a51ba84c3922a807188658/Screenshots/Screenshot_Sun_Oct__7_20_30_09_2018.png"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/games/AmazingUrho",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:arch-sec-check-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/techfreak/arch-sec-check/-/raw/9df450b161b5d2d65fa7b90df0378d16beb884f9/screenshot.png"
+    ],
+    "page": "https://gitlab.com/techfreak/arch-sec-check",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:angry-duiker",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/fizzizist/angry-duiker-2/-/raw/aea2686064d482396575c3286d5d2bc17265fec2/images/screen-2025-05-27.png",
+      "https://gitlab.com/fizzizist/angry-duiker-2/-/raw/aea2686064d482396575c3286d5d2bc17265fec2/images/angry-recording-2025-05-27.gif"
+    ],
+    "page": "https://gitlab.com/fizzizist/angry-duiker-2",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:aria-fm-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cmdly/aria.fm/-/raw/c82471c0f75aee630098ce2094d881d0c73e8c0a/docs/screenshot.png",
+      "https://gitlab.com/cmdly/aria.fm/-/raw/c82471c0f75aee630098ce2094d881d0c73e8c0a/docs/lyrics-demo.gif"
+    ],
+    "page": "https://gitlab.com/cmdly/aria.fm",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:aurafetch-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/LionessAlana/aurafetch/-/raw/d54b9c97c833c5d2f5e1c61d35fdba23ae79b270/img/screenshot.png"
+    ],
+    "page": "https://gitlab.com/LionessAlana/aurafetch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:android-tethering",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/dakataca/android-tethering/-/raw/93d4b3bd98de9fa8cd61b29878819c4fc357faba/imgs/execute.png"
+    ],
+    "page": "https://gitlab.com/dakataca/android-tethering",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:assetfolio-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ywiyogo/assetfolio/-/raw/a141eb292c89edfa9ec154c0080401738626659d/docs/imgs/activity.png",
+      "https://gitlab.com/ywiyogo/assetfolio/-/raw/a141eb292c89edfa9ec154c0080401738626659d/docs/imgs/watchlist.png",
+      "https://gitlab.com/ywiyogo/assetfolio/-/raw/a141eb292c89edfa9ec154c0080401738626659d/docs/imgs/accumulated_roi.png"
+    ],
+    "page": "https://gitlab.com/ywiyogo/assetfolio",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:autopass.cr-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/repomaa/autopass.cr/-/raw/96abcceb511c0d9c464a412daae9ed980bf71fb3/autopass.gif"
+    ],
+    "page": "https://gitlab.com/repomaa/autopass.cr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bcachefs-assistant",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/zetrian-project/bcachefs-assistant/-/raw/03884134c20d2a5bd6e0d56c54737a92cfd277f6/docs/ui/screenshots/home-server/01-overview.png"
+    ],
+    "page": "https://gitlab.com/zetrian-project/bcachefs-assistant",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:blurlocker",
+    "action": "use",
+    "images": [
+      "https://i.imgur.com/Klc78j5.png",
+      "https://i.imgur.com/lfUCcnW.png"
+    ],
+    "page": "https://gitlab.com/SafwanLjd/BlurLocker",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bonsai.sh-git",
+    "action": "use",
+    "images": [
+      "https://i.imgur.com/BSvueBS.png",
+      "https://i.imgur.com/EaHohix.png"
+    ],
+    "page": "https://gitlab.com/jallbrit/bonsai.sh",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cesium-editor",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/NoahJelen/cesium/-/raw/aa30f80b30ad89ac725098cce637b742f93528d0/screenshots/editor.png"
+    ],
+    "page": "https://gitlab.com/NoahJelen/cesium",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:bash-conf",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/linux-stuffs/bash-conf/-/raw/ddc28411104c62ac5c3a4f36a9b9e08954c1ebe3/img-git/bashconf01.png",
+      "https://gitlab.com/linux-stuffs/bash-conf/-/raw/ddc28411104c62ac5c3a4f36a9b9e08954c1ebe3/img-git/bashconf02.png",
+      "https://gitlab.com/linux-stuffs/bash-conf/-/raw/ddc28411104c62ac5c3a4f36a9b9e08954c1ebe3/img-git/bashconf03.png"
+    ],
+    "page": "https://gitlab.com/linux-stuffs/bash-conf",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:color-scripts-launcher-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/timescam/color-scripts-launcher/-/raw/5f81d02954011ce211f2e6f92e0c0effcdc838ee/screenshot.png"
+    ],
+    "page": "https://gitlab.com/timescam/color-scripts-launcher",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:color_blinder",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/dns2utf8/color_blinder/-/raw/c8679ac8f1f1d5869a16c5ac2751d7ecefcb250a/demo_images/Colours_Simulation_combined.png"
+    ],
+    "page": "https://gitlab.com/dns2utf8/color_blinder",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:chordist",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/ritwick7/chordist/-/raw/36c13933c2c46f18205832751655daae8dc516dd/docs/images/demo.gif",
+      "https://gitlab.com/ritwick7/chordist/-/raw/36c13933c2c46f18205832751655daae8dc516dd/docs/images/ug.png",
+      "https://gitlab.com/ritwick7/chordist/-/raw/36c13933c2c46f18205832751655daae8dc516dd/docs/images/tab.png"
+    ],
+    "page": "https://gitlab.com/ritwick7/chordist",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:corepins",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cubocore/coreapps/corepins/-/raw/b7f8cf0b44503763c27421ce8a722aea8a0bf0f7/corepins.png"
+    ],
+    "page": "https://gitlab.com/cubocore/coreapps/corepins",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:coreterminal",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cubocore/coreapps/coreterminal/-/raw/d9b74e075eee75e79cb394c1caac28e1179ecde8/coreterminal.png"
+    ],
+    "page": "https://gitlab.com/cubocore/coreapps/coreterminal",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:coreuniverse",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cubocore/coreapps/coreuniverse/-/raw/0334f469ccd819656c83f36840400325c0a09d8c/coreuniverse.png"
+    ],
+    "page": "https://gitlab.com/cubocore/coreapps/coreuniverse",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:corestuff",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cubocore/coreapps/corestuff/-/raw/e796c5c893942dc8be127a9cbbb6f31c433ddf81/corestuff.png",
+      "https://gitlab.com/cubocore/coreapps/corestuff/-/raw/e796c5c893942dc8be127a9cbbb6f31c433ddf81/corestuff2.png"
+    ],
+    "page": "https://gitlab.com/cubocore/coreapps/corestuff",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:readability-cli",
+    "action": "use",
+    "images": [
+      "https://i.imgur.com/Es9QNpI.png"
+    ],
+    "page": "https://gitlab.com/gardenappl/readability-cli",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dexed-ide",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/basile.b/dexed/-/raw/4dab40bd6e54e00459ab4b74df3dadf470541e5d/docs/img/coedit_kde4_thumb.png"
+    ],
+    "page": "https://gitlab.com/basile.b/dexed",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:cryptocam-companion-appimage",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/cryptocam/cryptocam-companion/-/raw/a9fa11cd40563a62f19c6b97ad28dff719c10a27/screenshots/createdkey.png",
+      "https://gitlab.com/cryptocam/cryptocam-companion/-/raw/a9fa11cd40563a62f19c6b97ad28dff719c10a27/screenshots/keywindow.png",
+      "https://gitlab.com/cryptocam/cryptocam-companion/-/raw/a9fa11cd40563a62f19c6b97ad28dff719c10a27/screenshots/createkey.png"
+    ],
+    "page": "https://gitlab.com/cryptocam/cryptocam-companion",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:diec-offline-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/juxuanu/diec-offline/-/raw/cbd231effdcbe4276607bb034948abb5ed671466/docs/diec.gif"
+    ],
+    "page": "https://gitlab.com/juxuanu/diec-offline",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:devinorium",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/HttpAnimations/devinorium/-/raw/bdd824e25106a4907a57e1b096ac7dae6ae67461/flutter/test/goldens/agents-conversation/dark-en.png",
+      "https://gitlab.com/HttpAnimations/devinorium/-/raw/bdd824e25106a4907a57e1b096ac7dae6ae67461/flutter/test/goldens/editor-file/dark-en.png",
+      "https://gitlab.com/HttpAnimations/devinorium/-/raw/bdd824e25106a4907a57e1b096ac7dae6ae67461/flutter/test/goldens/agents-git-panel/dark-en.png"
+    ],
+    "page": "https://gitlab.com/HttpAnimations/devinorium",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:easyboot-bin",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/bztsrc/easyboot/-/raw/0bec35b9f174a8e32c348e5c18be6fdd21b94e04/docs/screenshot.png"
+    ],
+    "page": "https://gitlab.com/bztsrc/easyboot",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:earthwalker-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/glatteis/earthwalker/-/raw/3105f22f0a88de6512251c3b320b1e6becd97231/readme/image_ingame.png",
+      "https://gitlab.com/glatteis/earthwalker/-/raw/3105f22f0a88de6512251c3b320b1e6becd97231/readme/image_summary.png",
+      "https://gitlab.com/glatteis/earthwalker/-/raw/3105f22f0a88de6512251c3b320b1e6becd97231/readme/image_create_new.png"
+    ],
+    "page": "https://gitlab.com/glatteis/earthwalker",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:dualsensectl-gui",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/00sen/dualsensectl-gui/-/raw/3905b81d156e7a927f0d3aa42bbefca5856c1334/docs/screenshots/input.png",
+      "https://gitlab.com/00sen/dualsensectl-gui/-/raw/3905b81d156e7a927f0d3aa42bbefca5856c1334/docs/screenshots/lights.png",
+      "https://gitlab.com/00sen/dualsensectl-gui/-/raw/3905b81d156e7a927f0d3aa42bbefca5856c1334/docs/screenshots/triggers.png"
+    ],
+    "page": "https://gitlab.com/00sen/dualsensectl-gui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:edddy-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/tools/Edddy/-/raw/dccf60227ae38efb9b85d650180a3aae92e909dd/Screenshots/Screenshot_2023-06-10_15-34-05.png",
+      "https://gitlab.com/luckeyproductions/tools/Edddy/-/raw/dccf60227ae38efb9b85d650180a3aae92e909dd/Screenshots/Screenshot_2023-06-14_13-43-52.png"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/tools/Edddy",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:gambas3-eortologioqt5",
+    "action": "use",
+    "images": [
+      "https://i.imgur.com/izHkgtGl.png"
+    ],
+    "page": "https://gitlab.com/linuxer.gr/EortologioGambas3",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:gbml-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/supremesonicbrazil/GBML/-/raw/ea899ead146bfc3d69a51c07929786105ee69605/screenshot.png"
+    ],
+    "page": "https://gitlab.com/supremesonicbrazil/GBML",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:fontfinder",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/mmstick/fontfinder/-/raw/a71bce93ced854f262c7828d66c3b8bcae9ef696/screenshot01.png",
+      "https://gitlab.com/mmstick/fontfinder/-/raw/a71bce93ced854f262c7828d66c3b8bcae9ef696/screenshot02.png",
+      "https://gitlab.com/mmstick/fontfinder/-/raw/a71bce93ced854f262c7828d66c3b8bcae9ef696/screenshot03.png"
+    ],
+    "page": "https://gitlab.com/mmstick/fontfinder",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:fwallet",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/TheOneWithTheBraid/f_wallet/-/raw/276b0079e395e099acf7c86ddc37c722e4b4011b/assets/screenshots/mobile/dark.png",
+      "https://gitlab.com/TheOneWithTheBraid/f_wallet/-/raw/276b0079e395e099acf7c86ddc37c722e4b4011b/assets/screenshots/mobile/light.png",
+      "https://gitlab.com/TheOneWithTheBraid/f_wallet/-/raw/276b0079e395e099acf7c86ddc37c722e4b4011b/assets/screenshots/desktop/dark.png"
+    ],
+    "page": "https://gitlab.com/TheOneWithTheBraid/f_wallet",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:gelata-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/bscubed/gelata/-/raw/3b759d26fd4c6ece7289626c3cdefdfcc870f2ec/screenshots/gelata-1.png"
+    ],
+    "page": "https://gitlab.com/bscubed/gelata",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:git-file-history-rs",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/wykwit/git-file-history/-/raw/87513e70fc43362c545e1b78ae4c5ca961974fa9/.screenshot.png"
+    ],
+    "page": "https://gitlab.com/wykwit/git-file-history",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "nix-nixpkgs:qtgreet",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/marcusbritanicus/QtGreet/-/raw/42c1d64472cfd0ff7952810ea8131b375ac5fa9e/screenshots/3.jpg",
+      "https://gitlab.com/marcusbritanicus/QtGreet/-/raw/42c1d64472cfd0ff7952810ea8131b375ac5fa9e/screenshots/5.jpg"
+    ],
+    "page": "https://gitlab.com/marcusbritanicus/QtGreet",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:gdcalc",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/wef/gdcalc/-/raw/65c22606a8f14d406e1d2afb60ee412ffbe2ba8d/images/gdcalc-3.png",
+      "https://gitlab.com/wef/gdcalc/-/raw/65c22606a8f14d406e1d2afb60ee412ffbe2ba8d/images/gdcalc_alg.png",
+      "https://gitlab.com/wef/gdcalc/-/raw/65c22606a8f14d406e1d2afb60ee412ffbe2ba8d/images/gdcalc_sci.png"
+    ],
+    "page": "https://gitlab.com/wef/gdcalc",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:greenboost-gaming-suite",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/IsolatedOctopi/greenboost_gaming_suite/-/raw/386ebc71be16c4222cce2f8f62b8fc69de85d060/docs/screenshots/status.png",
+      "https://gitlab.com/IsolatedOctopi/greenboost_gaming_suite/-/raw/386ebc71be16c4222cce2f8f62b8fc69de85d060/docs/screenshots/games-all-settings.png",
+      "https://gitlab.com/IsolatedOctopi/greenboost_gaming_suite/-/raw/386ebc71be16c4222cce2f8f62b8fc69de85d060/docs/screenshots/games-smart-defaults.png"
+    ],
+    "page": "https://gitlab.com/IsolatedOctopi/greenboost_gaming_suite",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:greetd-retro95",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/lumi200/retro95-greeter/-/raw/0cae82408298d20df0a405fbf574435a57c43fc3/docs/retro95.png"
+    ],
+    "page": "https://gitlab.com/lumi200/retro95-greeter",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:ha-connect-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/The3DmaN/ha-connect/-/raw/0b0db1f762f9568fff4588835d17508aa29b4a25/img/screenshot.png"
+    ],
+    "page": "https://gitlab.com/The3DmaN/ha-connect",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:headsetcontrol-notificationd-bash-git",
+    "action": "use",
+    "images": [
+      "https://screenshot.tbspace.de/jpcefkgwhvy.png"
+    ],
+    "page": "https://gitlab.com/simon.ingelsson/headsetcontrol-notificationd",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:hexon-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/luckeyproductions/games/heXon/-/raw/3490debcb18807c8b6ba2316d2bf7b5b35f52aed/Screenshots/Screenshot_Sun_Jun__5_03_02_18_2016.png",
+      "https://gitlab.com/luckeyproductions/games/heXon/-/raw/3490debcb18807c8b6ba2316d2bf7b5b35f52aed/Screenshots/Screenshot_Thu_Dec_22_05_25_44_2016.png"
+    ],
+    "page": "https://gitlab.com/luckeyproductions/games/heXon",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:headlines",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/caveman250/Headlines/-/raw/de139879772a666ee4d80397da8cc1da0c8d302e/screenshots/headlines-2.png",
+      "https://gitlab.com/caveman250/Headlines/-/raw/de139879772a666ee4d80397da8cc1da0c8d302e/screenshots/headlines-1.png",
+      "https://gitlab.com/caveman250/Headlines/-/raw/de139879772a666ee4d80397da8cc1da0c8d302e/screenshots/headlines-3.png"
+    ],
+    "page": "https://gitlab.com/caveman250/Headlines",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:isleward",
+    "action": "use",
+    "images": [
+      "https://i.imgur.com/p4ktJ5O.png"
+    ],
+    "page": "https://gitlab.com/Isleward/isleward",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:idokremote-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/The3DmaN/idokremote/-/raw/dd279f57eaef2440d6703c6359311f86aaaad843/img/idokremote.jpg",
+      "https://gitlab.com/The3DmaN/idokremote/-/raw/dd279f57eaef2440d6703c6359311f86aaaad843/img/idokremote-ml.jpg",
+      "https://gitlab.com/The3DmaN/idokremote/-/raw/dd279f57eaef2440d6703c6359311f86aaaad843/img/idokremote-mi.jpg"
+    ],
+    "page": "https://gitlab.com/The3DmaN/idokremote",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:javagui",
+    "action": "use",
+    "images": [
+      "https://i.imgur.com/yQI2A64.png",
+      "https://i.imgur.com/Z3d1cAv.png"
+    ],
+    "page": "https://gitlab.com/linuxbombay/javagui",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:jackctl",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/IGBC/jackctl/-/raw/458cd910199d88e6f39f33be7c85669f670c6a04/images/Mixer.png"
+    ],
+    "page": "https://gitlab.com/IGBC/jackctl",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kame-editor-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/beelzy/kame-editor/-/raw/042726e6cf80330c3617f4785b03be2b37526694/screenshot.png"
+    ],
+    "page": "https://gitlab.com/beelzy/kame-editor",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:katfetch-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/KatHamer/katfetch/-/raw/effbab0d106c817fbd285c3ace5709c0d012918d/Screenshots/2020-10-28-163554_539x354_scrot.png"
+    ],
+    "page": "https://gitlab.com/KatHamer/katfetch",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kb-doom-software-renderer-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/bochmkrzysztof/doom-sr/-/raw/b5841c62365b7ccd148ca23fed5a711102877c73/Doom_Software_Renderer.png"
+    ],
+    "page": "https://gitlab.com/bochmkrzysztof/doom-sr",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
+  },
+  {
+    "appId": "pacman-aur:kyfm-git",
+    "action": "use",
+    "images": [
+      "https://gitlab.com/KisuYami/kyfm/-/raw/466c5bde2a37a8a466ef11dc92ec44eb6d920449/preview.png"
+    ],
+    "page": "https://gitlab.com/KisuYami/kyfm",
+    "addedBy": "llm",
+    "checkedOn": "2026-12-26"
   }
 ]

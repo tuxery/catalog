@@ -1,25 +1,23 @@
-import { parallel } from "helpers4/promise";
-import { fetchOrThrow, withUserAgent } from "../_shared/http";
+import { fetchOrThrow } from "../_shared/http";
 import { writeMetadata } from "../_shared/metadata";
-import { writeNdjson } from "../_shared/ndjson";
+import { readNdjson, writeNdjson } from "../_shared/ndjson";
+import { postQuery, queryBatch, RateLimitedError, type PostQuery } from "../github-stars/fetch";
 import type { AppImageCacheEntry, AppImageFetchMetadata } from "./types";
 
 const FEED_URL = "https://appimage.github.io/feed.json";
 
-// GitHub's REST API: 60 req/hr unauthenticated, 5000/hr with a token —
-// ~1,100 repos x 2 calls each (existence + latest release) makes a token
-// effectively required (37+ hours unauthenticated otherwise). Version
-// resolution is skipped entirely when no token is set, rather than
-// burning through the unauthenticated budget for nothing. GITHUB_TOKEN is
-// what CI injects; GH_TOKEN (the devcontainer's gh CLI token) is the local
-// fallback — a local refresh without either silently dropped every version
-// and kept dead repos (2026-09-25).
+// GitHub's GraphQL API answers for 100 repositories (existence + latest
+// release) in one query, ~50 queries for the whole feed. Through REST it
+// took two requests per repository, ~10,000 for the 5,000 an hour a token
+// gets: on 2026-12-26 GitHub stopped answering before the end of the feed,
+// 231 apps lost their version, and the CI jobs sharing the quota failed.
+const BATCH_SIZE = 100;
+const RELEASE_SELECTION = "latestRelease { tagName }";
+
+// GITHUB_TOKEN is what CI injects; GH_TOKEN (the devcontainer's gh CLI
+// token) is the local fallback. GraphQL refuses anonymous requests: without
+// a token nothing is looked up and every entry keeps its previous version.
 const GITHUB_TOKEN = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN;
-// Concurrent, not sequential (1,100 sequential lookups would take
-// several minutes) but capped rather than firing all at once — GitHub's
-// abuse-detection mechanism throttles/blocks bursts of concurrent
-// requests independent of the hourly rate limit.
-const LOOKUP_CONCURRENCY = 20;
 
 interface RawLink {
   type?: string;
@@ -93,8 +91,8 @@ export function mapItems(items: RawItem[]): AppImageCacheEntry[] {
 
 export interface RepoLookupResult {
   /**
-   * `false` only for a confirmed 404 on the repo itself — deleted,
-   * renamed, or made private. A repo that exists but has no releases
+   * `false` only for a repo GitHub says it doesn't serve: deleted, made
+   * private or blocked. A repo that exists but has no releases
    * (continuous-build-only projects, or ones that just haven't tagged
    * one) is `exists: true` with `version: undefined` — a legitimate
    * state, not a reason to drop the entry.
@@ -103,65 +101,67 @@ export interface RepoLookupResult {
   version?: string;
 }
 
-/**
- * Looks up one repo's existence and, if it exists, its current version
- * via the latest GitHub Release. A network/rate-limit error on either
- * call degrades to `exists: true` (ambiguous failures shouldn't drop a
- * real entry) rather than `exists: false`, which is reserved for a
- * confirmed 404. Not exported/tested directly (network I/O); see
- * `resolveEntries` for the part that's actually exercised without
- * hitting the real API.
- */
-async function lookupRepo(repo: string): Promise<RepoLookupResult> {
-  const headers: Record<string, string> = { Accept: "application/vnd.github+json" };
-  if (GITHUB_TOKEN) headers.Authorization = `Bearer ${GITHUB_TOKEN}`;
-
-  const repoResponse = await fetch(
-    `https://api.github.com/repos/${repo}`,
-    withUserAgent({ headers }),
-  );
-  if (repoResponse.status === 404) return { exists: false };
-  if (!repoResponse.ok) return { exists: true };
-
-  const releaseResponse = await fetch(
-    `https://api.github.com/repos/${repo}/releases/latest`,
-    withUserAgent({
-      headers,
-    }),
-  );
-  if (!releaseResponse.ok) return { exists: true };
-
-  const body = (await releaseResponse.json()) as { tag_name?: string };
-  return { exists: true, version: body.tag_name };
+interface ReleaseNode {
+  latestRelease?: { tagName?: string } | null;
 }
 
 /**
- * Resolves every entry's repo existence + version, `concurrency` at a
- * time — a plain `Promise.all` over 1,100 entries would fire every
- * request at once — dropping entries whose repo no longer exists. Pure
- * orchestration around the one network call in `lookupRepo`, injected so
- * this shape is testable without it.
+ * Looks up the existence and latest GitHub Release of `repos`,
+ * `BATCH_SIZE` per query, one query at a time (GitHub asks for serial
+ * requests, see `github-stars/fetch.ts`). A repo GitHub failed to answer
+ * for is absent from the result, never reported as gone or without a
+ * release; once GitHub keeps refusing for its rate limits, neither are the
+ * repos not reached yet.
  */
-export async function resolveEntries(
-  entries: AppImageCacheEntry[],
-  lookup: (repo: string) => Promise<RepoLookupResult>,
-  concurrency: number,
-): Promise<AppImageCacheEntry[]> {
-  const results = await parallel(
-    entries.map((entry) => async () => {
-      const result = await lookup(entry.repo);
-      return result.exists ? { ...entry, version: result.version } : undefined;
-    }),
-    concurrency,
-  );
-  return results.filter((entry) => entry !== undefined);
+export async function lookupRepos(
+  repos: readonly string[],
+  post: PostQuery = postQuery,
+  wait?: (ms: number) => Promise<unknown>,
+): Promise<Map<string, RepoLookupResult>> {
+  const wanted = [...new Set(repos)];
+  const results = new Map<string, RepoLookupResult>();
+  for (let index = 0; index < wanted.length; index += BATCH_SIZE) {
+    const batch = wanted.slice(index, index + BATCH_SIZE);
+    try {
+      // eslint-disable-next-line no-await-in-loop
+      const result = await queryBatch<ReleaseNode>(batch, post, wait, 0, RELEASE_SELECTION);
+      for (const [repo, node] of result.found) {
+        results.set(repo, { exists: true, version: node.latestRelease?.tagName });
+      }
+      for (const repo of result.missing) results.set(repo, { exists: false });
+    } catch (error) {
+      if (!(error instanceof RateLimitedError)) throw error;
+      console.warn(`appimage: ${error.message}; not asking for the remaining repositories.`);
+      break;
+    }
+  }
+  return results;
+}
+
+/**
+ * Applies the lookups to the feed's entries: the version GitHub gave, no
+ * entry at all for a repo confirmed gone, and the version of the
+ * `previous` cache for a repo GitHub didn't answer for. Pure.
+ */
+export function resolveEntries(
+  entries: readonly AppImageCacheEntry[],
+  lookups: ReadonlyMap<string, RepoLookupResult>,
+  previous: readonly AppImageCacheEntry[],
+): AppImageCacheEntry[] {
+  const previousVersions = new Map(previous.map((entry) => [entry.repo, entry.version]));
+  return entries.flatMap((entry) => {
+    const result = lookups.get(entry.repo);
+    if (!result) return [{ ...entry, version: previousVersions.get(entry.repo) }];
+    return result.exists ? [{ ...entry, version: result.version }] : [];
+  });
 }
 
 /**
  * Downloads the community-curated feed, resolves each entry's repo
  * existence + real version via GitHub (when `GITHUB_TOKEN` is set — see
  * the module-level comment), dropping entries whose repo is confirmed
- * gone, and writes the normalized, GitHub-linked entries to `cachePath`
+ * gone and keeping the previous version of those GitHub didn't answer
+ * for, and writes the normalized, GitHub-linked entries to `cachePath`
  * as NDJSON. See docs/sources.md.
  */
 export async function fetchAppImage(cachePath: string): Promise<number> {
@@ -169,9 +169,16 @@ export async function fetchAppImage(cachePath: string): Promise<number> {
   const body = (await response.json()) as RawFeed;
   const items = body.items ?? [];
   const mapped = mapItems(items);
-  const entries = GITHUB_TOKEN
-    ? await resolveEntries(mapped, lookupRepo, LOOKUP_CONCURRENCY)
-    : mapped;
+  const lookups = GITHUB_TOKEN
+    ? await lookupRepos(mapped.map((entry) => entry.repo))
+    : new Map<string, RepoLookupResult>();
+  const entries = resolveEntries(mapped, lookups, readNdjson<AppImageCacheEntry>(cachePath));
+  const unanswered = mapped.filter((entry) => !lookups.has(entry.repo)).length;
+  if (unanswered > 0) {
+    console.warn(
+      `::warning::appimage: no answer from GitHub for ${unanswered} of ${mapped.length} entries, keeping their previous version`,
+    );
+  }
 
   writeNdjson(cachePath, entries);
   writeMetadata<AppImageFetchMetadata>(cachePath, {
@@ -180,8 +187,9 @@ export async function fetchAppImage(cachePath: string): Promise<number> {
     url: FEED_URL,
     entryCount: entries.length,
     totalFeedItems: items.length,
-    versionsResolved: GITHUB_TOKEN ? entries.filter((entry) => entry.version).length : 0,
-    deadReposDropped: GITHUB_TOKEN ? mapped.length - entries.length : 0,
+    versionsResolved: entries.filter((entry) => entry.version).length,
+    deadReposDropped: mapped.length - entries.length,
+    lookupsUnanswered: unanswered,
   });
 
   return entries.length;

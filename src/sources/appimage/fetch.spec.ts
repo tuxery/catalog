@@ -1,6 +1,6 @@
 import { describe, expect, it, vi } from "vitest";
-import { mapItems, resolveEntries } from "./fetch";
-import type { RepoLookupResult } from "./fetch";
+import type { GraphqlResponse } from "../github-stars/fetch";
+import { lookupRepos, mapItems, resolveEntries } from "./fetch";
 import type { AppImageCacheEntry } from "./types";
 
 describe("mapItems", () => {
@@ -92,57 +92,77 @@ function entry(overrides: Partial<AppImageCacheEntry>): AppImageCacheEntry {
 }
 
 describe("resolveEntries", () => {
-  it("attaches each entry's resolved version", async () => {
-    const entries = [entry({ repo: "a/a" }), entry({ repo: "b/b" })];
-    const lookup = vi.fn<(repo: string) => Promise<RepoLookupResult>>(async (repo) => ({
-      exists: true,
-      version: `${repo}-v1`,
-    }));
+  it("takes the version GitHub gave, even when it gave none", () => {
+    const entries = [entry({ repo: "a/a" }), entry({ repo: "b/no-releases" })];
+    const lookups = new Map([
+      ["a/a", { exists: true, version: "v2" }],
+      ["b/no-releases", { exists: true }],
+    ]);
+    const previous = entries.map((e) => ({ ...e, version: "v1" }));
 
-    const resolved = await resolveEntries(entries, lookup, 2);
+    const resolved = resolveEntries(entries, lookups, previous);
 
-    expect(resolved.map((e) => e.version)).toEqual(["a/a-v1", "b/b-v1"]);
+    expect(resolved.map((e) => e.version)).toEqual(["v2", undefined]);
   });
 
-  it("leaves version undefined when a repo exists but has no releases", async () => {
-    const entries = [entry({ repo: "has-releases" }), entry({ repo: "no-releases" })];
-    const lookup = vi.fn<(repo: string) => Promise<RepoLookupResult>>(async (repo) => ({
-      exists: true,
-      version: repo === "no-releases" ? undefined : "v2.0.0",
-    }));
+  it("drops entries whose repo is confirmed gone", () => {
+    const entries = [entry({ repo: "a/here" }), entry({ repo: "b/gone" })];
+    const lookups = new Map([
+      ["a/here", { exists: true }],
+      ["b/gone", { exists: false }],
+    ]);
 
-    const resolved = await resolveEntries(entries, lookup, 2);
-
-    expect(resolved.find((e) => e.repo === "has-releases")?.version).toBe("v2.0.0");
-    expect(resolved.find((e) => e.repo === "no-releases")?.version).toBeUndefined();
+    expect(resolveEntries(entries, lookups, entries).map((e) => e.repo)).toEqual(["a/here"]);
   });
 
-  it("drops entries whose repo is confirmed gone", async () => {
-    const entries = [entry({ repo: "still-here" }), entry({ repo: "deleted-or-renamed" })];
-    const lookup = vi.fn<(repo: string) => Promise<RepoLookupResult>>(async (repo) => ({
-      exists: repo !== "deleted-or-renamed",
+  it("keeps the previous version of a repo GitHub didn't answer for", () => {
+    const entries = [entry({ repo: "a/known" }), entry({ repo: "b/new" })];
+    const previous = [entry({ repo: "a/known", version: "v1" })];
+
+    const resolved = resolveEntries(entries, new Map(), previous);
+
+    expect(resolved.map((e) => [e.repo, e.version])).toEqual([
+      ["a/known", "v1"],
+      ["b/new", undefined],
+    ]);
+  });
+});
+
+describe("lookupRepos", () => {
+  it("tells released, unreleased and gone repositories apart", async () => {
+    const post = vi.fn<(query: string) => Promise<GraphqlResponse>>(async () => ({
+      status: 200,
+      body: {
+        data: { r0: { latestRelease: { tagName: "v1" } }, r1: { latestRelease: null }, r2: null },
+        errors: [{ type: "NOT_FOUND", path: ["r2"] }],
+      },
     }));
 
-    const resolved = await resolveEntries(entries, lookup, 2);
+    const lookups = await lookupRepos(["a/a", "b/b", "c/c", "a/a"], post);
 
-    expect(resolved.map((e) => e.repo)).toEqual(["still-here"]);
+    expect(post).toHaveBeenCalledTimes(1);
+    expect([...lookups]).toEqual([
+      ["a/a", { exists: true, version: "v1" }],
+      ["b/b", { exists: true, version: undefined }],
+      ["c/c", { exists: false }],
+    ]);
   });
 
-  it("respects a concurrency cap smaller than the entry count", async () => {
-    const entries = Array.from({ length: 10 }, (_, i) => entry({ repo: `owner/repo-${i}` }));
-    let inFlight = 0;
-    let maxInFlight = 0;
-    const lookup = vi.fn<(repo: string) => Promise<RepoLookupResult>>(async () => {
-      inFlight++;
-      maxInFlight = Math.max(maxInFlight, inFlight);
-      await new Promise((resolve) => setTimeout(resolve, 1));
-      inFlight--;
-      return { exists: true, version: "v1" };
-    });
+  it("stops when GitHub keeps refusing, leaving the rest unanswered", async () => {
+    vi.spyOn(console, "warn").mockImplementation(() => {});
+    const repos = Array.from({ length: 250 }, (_, i) => `owner/repo-${i}`);
+    const data = Object.fromEntries(
+      Array.from({ length: 100 }, (_, i) => [`r${i}`, { latestRelease: { tagName: "v1" } }]),
+    );
+    const post = vi
+      .fn<(query: string) => Promise<GraphqlResponse>>()
+      .mockResolvedValueOnce({ status: 200, body: { data } })
+      .mockResolvedValue({ status: 403 });
 
-    await resolveEntries(entries, lookup, 3);
+    const lookups = await lookupRepos(repos, post, async () => {});
 
-    expect(lookup).toHaveBeenCalledTimes(10);
-    expect(maxInFlight).toBeLessThanOrEqual(3);
+    expect(lookups.size).toBe(100);
+    expect(lookups.has("owner/repo-100")).toBe(false);
+    vi.restoreAllMocks();
   });
 });

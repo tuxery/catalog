@@ -12,7 +12,7 @@ export interface AppImageCacheEntry {
   description: string;
   /** GitHub "owner/repo" that publishes the AppImage on its Releases page. */
   repo: string;
-  /** Latest GitHub Release tag — only resolved when GITHUB_TOKEN is set, see fetch.ts. */
+  /** Latest GitHub Release tag — the previous refresh's when GitHub didn't answer, see fetch.ts. */
   version?: string;
   iconFilename?: string;
   /** The first feed icon as a fetchable URL on `appimage.github.io/database`. */
@@ -31,8 +31,10 @@ export interface AppImageCacheEntry {
 export interface AppImageFetchMetadata extends FetchMetadata {
   /** Feed items before filtering out entries with no resolvable GitHub repo. */
   totalFeedItems: number;
-  /** How many entries got a real version from GitHub Releases — 0 when GITHUB_TOKEN wasn't set, see fetch.ts. */
+  /** How many entries have a version, kept ones included (see `lookupsUnanswered`). */
   versionsResolved: number;
-  /** How many entries were dropped for pointing at a repo confirmed gone (404) — 0 when GITHUB_TOKEN wasn't set, see fetch.ts. */
+  /** How many entries were dropped for pointing at a repo confirmed gone — 0 when GITHUB_TOKEN wasn't set, see fetch.ts. */
   deadReposDropped: number;
+  /** How many entries GitHub gave no answer for (rate limit, errors, no token): they keep their previous version. */
+  lookupsUnanswered: number;
 }

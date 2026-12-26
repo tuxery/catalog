@@ -20,7 +20,8 @@ const BATCH_SIZE = 100;
 // one 100-repository query takes ~4 s.
 const CONCURRENCY = 2;
 // Points left unspent for anything else using the same token (the
-// GitHub Releases and AppImage lookups use REST, a separate budget). CI's
+// GitHub Releases lookups use REST, a separate budget; AppImage's, run
+// before, take ~50 points of this one). CI's
 // GITHUB_TOKEN has 1,000 GraphQL points an hour, a personal token 5,000.
 const RATE_LIMIT_RESERVE = 50;
 // GitHub's secondary limit on GraphQL server time holds a token to about
@@ -155,7 +156,7 @@ export async function queryBatch<Node = RepositoryNode>(
       ? response.retryAfter * 1000
       : SECONDARY_LIMIT_WAIT_MS * 2 ** attempt;
     console.warn(
-      `github-stars: rate limited (${response.status} ${response.errorText ?? ""}), waiting ${ms / 1000} s`,
+      `GitHub GraphQL: rate limited (${response.status} ${response.errorText ?? ""}), waiting ${ms / 1000} s`,
     );
     await wait(ms);
     return queryBatch<Node>(repos, post, wait, attempt + 1, selection);

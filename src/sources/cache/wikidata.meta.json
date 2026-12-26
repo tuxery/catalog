@@ -1,8 +1,8 @@
 {
   "source": "wikidata",
-  "fetchedAt": "2026-12-19T10:07:54.086Z",
+  "fetchedAt": "2026-12-26T22:00:58.371Z",
   "url": "https://query.wikidata.org/sparql",
-  "entryCount": 9912,
+  "entryCount": 9923,
   "queries": {
     "packages": "SELECT ?item ?property ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property ?value .\n}",
     "label": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item rdfs:label ?value . FILTER(LANG(?value) = \"en\")\n}",
@@ -11,17 +11,17 @@
     "logos": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item wdt:P154 ?value .\n}"
   },
   "statements": {
-    "P4655": 923,
-    "P4435": 391,
-    "P4162": 7138,
-    "P3454": 4537,
-    "P3442": 4456,
-    "P3473": 2755,
-    "P3463": 1563,
+    "P4655": 930,
+    "P4435": 402,
+    "P4162": 7137,
+    "P3454": 4539,
+    "P3442": 4458,
+    "P3473": 2760,
+    "P3463": 1567,
     "P7788": 3499,
     "P3499": 4505,
-    "P9045": 627,
+    "P9045": 629,
     "P12433": 386,
-    "P8443": 1884
+    "P8443": 1885
   }
 }

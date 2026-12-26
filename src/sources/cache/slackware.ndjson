@@ -11,10 +11,10 @@
 {"name":"NetworkManager-openvpn","version":"1.12.5-2","summary":"NetworkManager-openvpn (OpenVPN Support for NetworkManager)","homepage":"https://github.com/GNOME/NetworkManager-openvpn","series":"xap"}
 {"name":"OpenCC","version":"1.4.2-2","summary":"OpenCC (Traditional and Simplified Chinese conversion)","homepage":"https://OpenCC.byvoid.com/","series":"x"}
 {"name":"PyQt-builder","version":"1.22.0-1","summary":"PyQt-builder (PEP 517 Compliant PyQt Builder)","homepage":"https://www.riverbankcomputing.com/software/pyqt-builder/","series":"l"}
-{"name":"PyQt5","version":"5.15.12.dev2608111417-3","summary":"PyQt5 (Python bindings for Qt5)","homepage":"http://www.riverbankcomputing.co.uk/software/pyqt/","series":"l"}
-{"name":"PyQt5_sip","version":"12.20.1-2","summary":"PyQt5_sip (PyQt5 sip Extension Module)","homepage":"https://pypi.org/project/PyQt5-sip/","series":"l"}
-{"name":"PyQt6","version":"6.12.1-2","summary":"PyQt6 (Python Bindings for Qt6)","homepage":"https://www.riverbankcomputing.com/software/pyqt/","series":"l"}
-{"name":"PyQt6_sip","version":"13.13.1-3","summary":"PyQt6_sip (sip module support for PyQt6)","homepage":"https://riverbankcomputing.com/","series":"l"}
+{"name":"PyQt5","version":"5.15.12-1","summary":"PyQt5 (Python bindings for Qt5)","homepage":"http://www.riverbankcomputing.co.uk/software/pyqt/","series":"l"}
+{"name":"PyQt5_sip","version":"12.20.2-1","summary":"PyQt5_sip (PyQt5 sip Extension Module)","homepage":"https://pypi.org/project/PyQt5-sip/","series":"l"}
+{"name":"PyQt6","version":"6.12.2-1","summary":"PyQt6 (Python Bindings for Qt6)","homepage":"https://www.riverbankcomputing.com/software/pyqt/","series":"l"}
+{"name":"PyQt6_sip","version":"13.13.2-1","summary":"PyQt6_sip (sip module support for PyQt6)","homepage":"https://riverbankcomputing.com/","series":"l"}
 {"name":"SDL2","version":"2.32.10-2","summary":"SDL2 (Simple DirectMedia Layer Version 2)","homepage":"http://www.libsdl.org","series":"l"}
 {"name":"SDL2_gfx","version":"1.1.0-1","summary":"SDL2_gfx (SDL2 graphics primitives and surface functions)","homepage":"http://www.ferzkopp.net/Software/SDL2_gfx/Docs/html/","series":"l"}
 {"name":"SDL2_image","version":"2.8.12-2","summary":"SDL2_image (SDL2 image loading library)","homepage":"https://github.com/libsdl-org/SDL_image","series":"l"}
@@ -63,7 +63,7 @@
 {"name":"anthy-unicode","version":"1.0.0.20260213-2","summary":"anthy-unicode (A library for Japanese text input)","homepage":"https://github.com/fujiwarat/anthy-unicode","series":"x"}
 {"name":"aom","version":"3.15.3-1","summary":"aom (AV1 video codec library)","homepage":"https://aomedia.org/av1/","series":"l"}
 {"name":"appres","version":"1.0.7-2","summary":"appres (X resource inspection utility)","series":"x"}
-{"name":"appstream","version":"1.2.3-2","summary":"appstream (AppStream metadata library)","homepage":"https://github.com/ximion/appstream","series":"l"}
+{"name":"appstream","version":"1.2.4-1","summary":"appstream (AppStream metadata library)","homepage":"https://github.com/ximion/appstream","series":"l"}
 {"name":"apr","version":"1.7.6-2","summary":"apr (Apache Portable Runtime)","series":"l"}
 {"name":"apr-util","version":"1.6.6-1","summary":"apr-util (Apache Portable Runtime utilities)","series":"l"}
 {"name":"argon2","version":"20190702-7","summary":"argon2 (Argon2 password-hashing function)","homepage":"https://github.com/P-H-C/phc-winner-argon2","series":"l"}
@@ -96,8 +96,8 @@
 {"name":"baloo-widgets","version":"26.12.0-1","summary":"baloo-widgets (widgets for baloo)","series":"kde"}
 {"name":"bash","version":"5.3.020-1","summary":"bash (sh-compatible shell)","series":"a"}
 {"name":"bc","version":"1.08.2-2","summary":"bc (An arbitrary precision calculator language)","series":"ap"}
-{"name":"bcachefs-tools","version":"1.40.2-1","summary":"bcachefs-tools (tools for bcachefs filesystem)","homepage":"https://bcachefs.org","series":"a"}
-{"name":"bdf2psf","version":"1.249-1","summary":"bdf2psf (convert fonts from bdf to psf format)","series":"x"}
+{"name":"bcachefs-tools","version":"1.40.1-2","summary":"bcachefs-tools (tools for bcachefs filesystem)","homepage":"https://bcachefs.org","series":"a"}
+{"name":"bdf2psf","version":"1.250-1","summary":"bdf2psf (convert fonts from bdf to psf format)","series":"x"}
 {"name":"bdftopcf","version":"1.1.2-2","summary":"bdftopcf (font compiler for the X server and font server)","series":"x"}
 {"name":"beforelight","version":"1.0.6-2","summary":"beforelight (X11 screensaver)","series":"x"}
 {"name":"biff+comsat","version":"0.17-5","summary":"biff+comsat (mail arrival notification daemon)","series":"n"}
@@ -140,7 +140,7 @@
 {"name":"calligra","version":"26.12.0-1","summary":"calligra (KDE office productivity suite)","homepage":"https://calligra-suite.org/","series":"kde"}
 {"name":"calligraplan","version":"4.0.1-3","summary":"calligraplan (project planner)","homepage":"https://www.calligra-suite.org/","series":"kde"}
 {"name":"cantor","version":"26.12.0-1","summary":"cantor (front-end to mathematics software)","series":"kde"}
-{"name":"cargo-c","version":"0.10.28-1","summary":"cargo-c (cargo C-ABI helpers)","homepage":"https://github.com/lu-zero/cargo-c/","series":"d"}
+{"name":"cargo-c","version":"0.10.28-2","summary":"cargo-c (cargo C-ABI helpers)","homepage":"https://github.com/lu-zero/cargo-c/","series":"d"}
 {"name":"cargo-vendor-filterer","version":"0.5.18-2","summary":"cargo-vendor-filterer (Vendor rust libraries based on filters)","homepage":"https://github.com/coreos/cargo-vendor-filterer","series":"d"}
 {"name":"cbindgen","version":"0.29.4-2","summary":"cbindgen (Generate C/C++ headers for Rust libraries)","homepage":"https://github.com/eqrion/cbindgen","series":"d"}
 {"name":"ccache","version":"4.14.4-1","summary":"ccache (a fast compiler cache)","homepage":"https://ccache.dev/","series":"d"}
@@ -163,7 +163,7 @@
 {"name":"colord-kde","version":"26.12.0-1","summary":"colord-kde (Interfaces and session daemon to colord for KDE)","homepage":"https://userbase.kde.org/Color_Management","series":"kde"}
 {"name":"compiz","version":"0.8.18-6","summary":"compiz (OpenGL window and compositing manager)","homepage":"https://github.com/compiz-reloaded/compiz","series":"x"}
 {"name":"conntrack-tools","version":"1.4.9-2","summary":"conntrack-tools (userspace tools for conntrack)","homepage":"https://www.netfilter.org/projects/conntrack-tools","series":"n"}
-{"name":"coreutils","version":"9.12-4","summary":"coreutils (core GNU utilities)","series":"a"}
+{"name":"coreutils","version":"9.13-1","summary":"coreutils (core GNU utilities)","series":"a"}
 {"name":"corrosion","version":"20261030_8babc44-1","summary":"corrosion (Tool for adding Rust to a CMake project)","homepage":"https://github.com/corrosion-rs/corrosion","series":"d"}
 {"name":"cpio","version":"2.15-2","summary":"cpio (backup and archiving utility)","series":"a"}
 {"name":"cpufetch","version":"1.07-1","summary":"cpufetch (CPU architecture fetching tool)","homepage":"https://github.com/Dr-Noob/cpufetch","series":"ap"}
@@ -207,8 +207,8 @@
 {"name":"diffutils","version":"3.12-2","summary":"diffutils (finds differences between files)","series":"ap"}
 {"name":"digikam","version":"9.2.0-2","summary":"digikam (KDE Photo Management Application)","homepage":"https://www.digikam.org/","series":"kde"}
 {"name":"distcc","version":"3.4-9","summary":"distcc (distributed C/C++ compiler/daemon)","series":"d"}
-{"name":"djvulibre","version":"3.5.30-2","summary":"djvulibre (web-centric document and image format)","homepage":"https://djvu.sourceforge.net","series":"l"}
-{"name":"dkms","version":"3.5.1-1","summary":"dkms (Dynamic Kernel Module Support)","homepage":"https://github.com/dell/dkms","series":"d"}
+{"name":"djvulibre","version":"3.5.30.1-1","summary":"djvulibre (web-centric document and image format)","homepage":"https://djvu.sourceforge.net","series":"l"}
+{"name":"dkms","version":"3.5.2-1","summary":"dkms (Dynamic Kernel Module Support)","homepage":"https://github.com/dell/dkms","series":"d"}
 {"name":"dmapi","version":"2.2.12-6","summary":"dmapi (Data Management API library)","series":"ap"}
 {"name":"dmidecode","version":"3.7-2","summary":"dmidecode (DMI table decoder)","series":"ap"}
 {"name":"dnsmasq","version":"2.93-2","summary":"dnsmasq (small DNS and DHCP server)","homepage":"https://www.thekelleys.org.uk/dnsmasq/","series":"n"}
@@ -220,7 +220,7 @@
 {"name":"doxygen","version":"1.18.0-2","summary":"doxygen (documentation generator)","homepage":"https://www.doxygen.org","series":"d"}
 {"name":"dracut","version":"113-3","summary":"dracut (creates an initrd for the kernel)","homepage":"https://github.com/dracut-ng/dracut-ng/wiki","series":"a"}
 {"name":"dragon","version":"26.12.0-1","summary":"dragon (KDE multimedia player)","series":"kde"}
-{"name":"dragon-media-backend","version":"0.90.1-1","summary":"dragon-media-backend (Dragon Media Backend library)","series":"kde"}
+{"name":"dragon-media-backend","version":"0.91.0-1","summary":"dragon-media-backend (Dragon Media Backend library)","series":"kde"}
 {"name":"dtc","version":"1.8.1-4","summary":"dtc (Device Tree Compiler)","homepage":"https://git.kernel.org/cgit/utils/dtc/dtc.git","series":"l"}
 {"name":"duktape","version":"2.7.0-2","summary":"duktape (embeddable JavaScript engine)","homepage":"https://duktape.org","series":"l"}
 {"name":"dvd+rw-tools","version":"7.1-6","summary":"dvd+rw-tools (DVD+-RW tools)","series":"ap"}
@@ -250,7 +250,7 @@
 {"name":"enchant","version":"2.8.22-1","summary":"enchant (a wrapper for spellcheck libraries)","homepage":"https://rrthomas.github.io/enchant/","series":"l"}
 {"name":"encodings","version":"1.1.0-2","summary":"encodings (X11 font encodings)","series":"x"}
 {"name":"enscript","version":"1.6.6-5","summary":"enscript (converts text files to PostScript and other formats)","series":"ap"}
-{"name":"epic5","version":"3.0.3-6","summary":"epic5 (Internet Relay Chat client)","series":"n"}
+{"name":"epic5","version":"3.0.3-7","summary":"epic5 (Internet Relay Chat client)","series":"n"}
 {"name":"esound","version":"0.2.41-6","summary":"esound (Enlightened Sound Daemon)","series":"l"}
 {"name":"espeak-ng","version":"1.52.0-2","summary":"espeak-ng (text-to-speech synthesizer)","homepage":"https://github.com/espeak-ng/espeak-ng","series":"l"}
 {"name":"etc","version":"16.0-1","summary":"etc (system configuration files)","series":"a"}
@@ -267,7 +267,7 @@
 {"name":"f3","version":"10.0-1","summary":"f3 (Fight Fake Flash)","homepage":"https://github.com/AltraMayor/f3","series":"ap"}
 {"name":"falkon","version":"26.12.0-1","summary":"falkon (KDE web browser)","series":"kde"}
 {"name":"farstream","version":"0.2.9-4","summary":"farstream (GStreamer videoconferencing support)","homepage":"https://www.freedesktop.org/wiki/Software/Farstream","series":"l"}
-{"name":"fast_float","version":"9.0.1-1","summary":"fast_float (fast_float number parsing library)","homepage":"https://github.com/fastfloat/fast_float","series":"l"}
+{"name":"fast_float","version":"9.0.2-1","summary":"fast_float (fast_float number parsing library)","homepage":"https://github.com/fastfloat/fast_float","series":"l"}
 {"name":"fcitx5","version":"5.1.25-1","summary":"fcitx5 (Input Method Framework)","homepage":"https://fcitx-im.org/wiki/Fcitx_5","series":"x"}
 {"name":"fcitx5-anthy","version":"5.1.12-1","summary":"fcitx5-anthy (Anthy wrapper for fcitx5)","homepage":"https://fcitx-im.org/wiki/Fcitx_5","series":"x"}
 {"name":"fcitx5-chinese-addons","version":"5.1.16-1","summary":"fcitx5-chinese-addons (Chinese related addon for fcitx5)","homepage":"https://fcitx-im.org/wiki/Fcitx_5","series":"x"}
@@ -284,7 +284,7 @@
 {"name":"fcitx5-unikey","version":"5.1.13-1","summary":"fcitx5-unikey (Vietnamese input support for fcitx5)","homepage":"https://fcitx-im.org/wiki/Fcitx_5","series":"x"}
 {"name":"fetchmail","version":"6.6.10-2","summary":"fetchmail (mail retrieval and forwarding utility)","series":"n"}
 {"name":"ffmpeg","version":"9.1-1","summary":"ffmpeg (software to record, convert and stream audio and video)","homepage":"https://ffmpeg.org/","series":"l"}
-{"name":"ffmpegthumbnailer","version":"2.4.2-1","summary":"ffmpegthumbnailer (Lightweight Video Thumbnailer)","homepage":"https://github.com/dirkvdb/ffmpegthumbnailer","series":"xap"}
+{"name":"ffmpegthumbnailer","version":"2.4.3-1","summary":"ffmpegthumbnailer (Lightweight Video Thumbnailer)","homepage":"https://github.com/dirkvdb/ffmpegthumbnailer","series":"xap"}
 {"name":"ffmpegthumbs","version":"26.12.0-1","summary":"ffmpegthumbs (video thumbnail generator using ffmpeg)","series":"kde"}
 {"name":"fftw","version":"3.3.11-2","summary":"fftw (Fastest Fourier Transform in the West)","homepage":"https://www.fftw.org/","series":"l"}
 {"name":"fig2dev","version":"3.2.9a-2","summary":"fig2dev (transform .fig files)","homepage":"https://sourceforge.net/projects/mcj/files/","series":"t"}
@@ -346,7 +346,7 @@
 {"name":"freeglut","version":"3.8.0-2","summary":"freeglut (alternative GLUT library)","homepage":"https://freeglut.sourceforge.net/","series":"x"}
 {"name":"freerdp","version":"3.35.0-1","summary":"freerdp (Free Remote Desktop Protocol)","homepage":"https://www.freerdp.com","series":"xap"}
 {"name":"freetype","version":"2.15.0-1","summary":"freetype (A free, high-quality, and portable font engine)","homepage":"http://www.freetype.org","series":"l"}
-{"name":"frei0r-plugins","version":"3.9.1-1","summary":"frei0r-plugins (API for video effects)","homepage":"https://frei0r.dyne.org","series":"l"}
+{"name":"frei0r-plugins","version":"3.9.2-1","summary":"frei0r-plugins (API for video effects)","homepage":"https://frei0r.dyne.org","series":"l"}
 {"name":"fribidi","version":"1.0.18-1","summary":"fribidi (Unicode BiDirectional algorithm library)","homepage":"https://github.com/fribidi/fribidi","series":"l"}
 {"name":"fslsfonts","version":"1.0.7-2","summary":"fslsfonts (produces a list of fonts served by an X font server)","series":"x"}
 {"name":"fstobdf","version":"1.0.8-2","summary":"fstobdf (copy fonts from an X11 font server)","series":"x"}
@@ -391,7 +391,7 @@
 {"name":"gi-docgen","version":"2026.1-3","summary":"gi-docgen (Document generator for GObject-based libraries)","homepage":"https://gnome.pages.gitlab.gnome.org/gi-docgen/","series":"l"}
 {"name":"giflib","version":"6.1.3-2","summary":"giflib (GIF image format library)","series":"l"}
 {"name":"gimp","version":"3.2.8-3","summary":"gimp (GNU Image Manipulation Program)","homepage":"https://www.gimp.org","series":"xap"}
-{"name":"git","version":"2.56.1-1","summary":"git (the stupid content tracker)","series":"d"}
+{"name":"git","version":"2.98.0-1","summary":"git (the stupid content tracker)","series":"d"}
 {"name":"gjs","version":"1.90.2-1","summary":"gjs (javascript bindings for GNOME)","homepage":"https://gitlab.gnome.org/GNOME/gjs/","series":"l"}
 {"name":"gkrellm","version":"2.5.1-2","summary":"gkrellm (GNU Krell Monitors)","series":"xap"}
 {"name":"glade","version":"3.40.0-7","summary":"glade (Glade UI Designer)","homepage":"http://glade.gnome.org/","series":"l"}
@@ -421,7 +421,7 @@
 {"name":"gnuplot","version":"6.0.6-1","summary":"gnuplot (plotting utility)","series":"xap"}
 {"name":"gnutls","version":"3.8.14-1","summary":"gnutls (GNU TLS library)","homepage":"https://www.gnu.org/software/gnutls/","series":"n"}
 {"name":"gobject-introspection","version":"1.86.0-3","summary":"gobject-introspection (GObject interface introspection library)","homepage":"https://gi.readthedocs.io/en/latest/","series":"l"}
-{"name":"google-go-lang","version":"1.27.3-1","summary":"google-go-lang (Google's Go language)","homepage":"https://go.dev","series":"d"}
+{"name":"google-go-lang","version":"1.27.5-1","summary":"google-go-lang (Google's Go language)","homepage":"https://go.dev","series":"d"}
 {"name":"googletest","version":"1.18.0-2","summary":"googletest (Google's C++ test framework)","homepage":"https://google.github.io/googletest","series":"d"}
 {"name":"gpa","version":"0.11.1-3","summary":"gpa (GNU Privacy Assistant)","series":"n"}
 {"name":"gparted","version":"1.8.1-2","summary":"gparted (Graphical partition editor)","series":"xap"}
@@ -436,7 +436,7 @@
 {"name":"grantleetheme","version":"26.12.0-1","summary":"grantleetheme (Grantlee theming support)","series":"kde"}
 {"name":"graphene","version":"1.10.8-2","summary":"graphene (a thin layer of types for graphic libraries)","homepage":"https://ebassi.github.io/graphene/","series":"l"}
 {"name":"graphite2","version":"1.3.15-3","summary":"graphite2 (rendering engine for graphite fonts)","homepage":"http://graphite.sil.org/","series":"l"}
-{"name":"graphviz","version":"16.1.3-1","summary":"graphviz (graph visualization tools)","homepage":"https://www.graphviz.org/","series":"l"}
+{"name":"graphviz","version":"16.1.3-2","summary":"graphviz (graph visualization tools)","homepage":"https://www.graphviz.org/","series":"l"}
 {"name":"grep","version":"3.12-2","summary":"grep (print lines matching a pattern)","series":"a"}
 {"name":"groff","version":"1.25.0-1","summary":"groff (document formatting system)","series":"ap"}
 {"name":"grub","version":"2.16-5","summary":"grub (the GRand Unified Bootloader)","homepage":"https://www.gnu.org/software/grub/","series":"a"}
@@ -500,7 +500,7 @@
 {"name":"icu4c","version":"79.1-1","summary":"icu4c (International Components for Unicode)","homepage":"http://www.icu-project.org/","series":"l"}
 {"name":"id3lib","version":"3.8.3-5","summary":"id3lib (ID3 tag manipulation library)","homepage":"http://id3lib.sourceforge.net/","series":"l"}
 {"name":"iftop","version":"1.0pre4-6","summary":"iftop (Display bandwidth usage on an interface)","homepage":"http://www.ex-parrot.com/~pdw/iftop/","series":"n"}
-{"name":"igt-gpu-tools","version":"2.6-1","summary":"igt-gpu-tools (DRM driver testing tools)","homepage":"https://cgit.freedesktop.org/drm/igt-gpu-tools","series":"x"}
+{"name":"igt-gpu-tools","version":"2.7-1","summary":"igt-gpu-tools (DRM driver testing tools)","homepage":"https://cgit.freedesktop.org/drm/igt-gpu-tools","series":"x"}
 {"name":"imagemagick","version":"7.1.2_38-1","summary":"imagemagick (a robust collection of image processing tools)","series":"l"}
 {"name":"imake","version":"1.0.11-2","summary":"imake (C preprocessor interface to the make utility)","series":"x"}
 {"name":"immer","version":"0.9.1-2","summary":"immer (persistent and immutable data structures for C++)","homepage":"https://github.com/arximboldi/immer","series":"l"}
@@ -510,14 +510,14 @@
 {"name":"infozip","version":"6.0-9","summary":"infozip (Info-ZIP's zip and unzip utilities)","series":"a"}
 {"name":"inih","version":"63-1","summary":"inih (INI Not Invented Here)","homepage":"https://github.com/benhoyt/inih","series":"a"}
 {"name":"iniparser","version":"4.3.2-1","summary":"iniparser (ini file parsing library)","homepage":"https://github.com/ndevilla/iniparser","series":"a"}
-{"name":"inotify-tools","version":"4.26.298-1","summary":"inotify-tools (command line utilities for inotify)","homepage":"http://wiki.github.com/rvoicilas/inotify-tools/","series":"a"}
+{"name":"inotify-tools","version":"4.26.312-1","summary":"inotify-tools (command line utilities for inotify)","homepage":"http://wiki.github.com/rvoicilas/inotify-tools/","series":"a"}
 {"name":"intel-gmmlib","version":"22.11.0-1","summary":"intel-gmmlib (Intel Graphics Memory Management Library)","homepage":"https://github.com/intel/gmmlib","series":"x"}
-{"name":"intel-media-driver","version":"26.4.4-1","summary":"intel-media-driver (Intel Media Driver for VAAPI)","homepage":"https://github.com/intel/media-driver","series":"x"}
+{"name":"intel-media-driver","version":"26.4.5-1","summary":"intel-media-driver (Intel Media Driver for VAAPI)","homepage":"https://github.com/intel/media-driver","series":"x"}
 {"name":"intel-microcode","version":"20261110-1","summary":"intel-microcode (Intel Processor Microcode)","series":"a"}
 {"name":"intel-vaapi-driver","version":"2.4.6-1","summary":"intel-vaapi-driver (VA driver for Intel G45 & HD Graphics family)","homepage":"https://github.com/irql-notlessorequal/intel-vaapi-driver","series":"x"}
 {"name":"intltool","version":"0.51.0-7","summary":"intltool (Utilities for translation support)","homepage":"https://edge.launchpad.net/intltool","series":"d"}
 {"name":"inxi","version":"3.3.41_1-2","summary":"inxi (system information tool)","homepage":"https://codeberg.org/smxi/inxi","series":"ap"}
-{"name":"iproute2","version":"7.3.0-1","summary":"iproute2 (IP routing utilities)","series":"n"}
+{"name":"iproute2","version":"7.4.0-1","summary":"iproute2 (IP routing utilities)","series":"n"}
 {"name":"ipset","version":"7.24-2","summary":"ipset (administration tool for kernel IP sets)","homepage":"http://ipset.netfilter.org/","series":"n"}
 {"name":"iptables","version":"1.8.13-2","summary":"iptables (IP packet filter administration)","homepage":"http://www.netfilter.org/projects/iptables/","series":"n"}
 {"name":"iptraf-ng","version":"1.2.2-2","summary":"iptraf-ng (console-based network monitoring program)","series":"n"}
@@ -654,10 +654,10 @@
 {"name":"keditbookmarks","version":"26.12.0-1","summary":"keditbookmarks (Bookmark organizer and editor)","series":"kde"}
 {"name":"keepsecret","version":"26.12.0-1","summary":"keepsecret (password manager GUI)","series":"kde"}
 {"name":"kemoticons5","version":"5.116.0-3","summary":"kemoticons5 (Convert text emoticons to graphical emoticons)","series":"kde"}
-{"name":"kernel-firmware","version":"20261214_e19d354-1","summary":"kernel-firmware (Firmware for the kernel)","series":"a"}
-{"name":"kernel-generic","version":"7.3.9-1","summary":"kernel-generic (general purpose Linux kernel/modules)","series":"a"}
-{"name":"kernel-headers","version":"7.3.9-1","summary":"kernel-headers (Linux kernel include files)","series":"d"}
-{"name":"kernel-source","version":"7.3.9-1","summary":"kernel-source (Linux kernel source)","series":"k"}
+{"name":"kernel-firmware","version":"20261222_b50f6f2-1","summary":"kernel-firmware (Firmware for the kernel)","series":"a"}
+{"name":"kernel-generic","version":"7.3.11-1","summary":"kernel-generic (general purpose Linux kernel/modules)","series":"a"}
+{"name":"kernel-headers","version":"7.3.11-1","summary":"kernel-headers (Linux kernel include files)","series":"d"}
+{"name":"kernel-source","version":"7.3.11-1","summary":"kernel-source (Linux kernel source)","series":"k"}
 {"name":"kexec-tools","version":"2.0.32-5","summary":"kexec-tools (load a Linux kernel from the running one)","series":"ap"}
 {"name":"keybinder3","version":"3.0_0.3.2-4","summary":"keybinder3 (keyboard shortcut library for GTK+ v3)","homepage":"https://github.com/engla/keybinder","series":"l"}
 {"name":"keysmith","version":"26.12.0-1","summary":"keysmith (2FA token generator)","homepage":"https://invent.kde.org/bshah/keysmith","series":"kde"}
@@ -744,7 +744,6 @@
 {"name":"kmines","version":"26.12.0-1","summary":"kmines (minesweeper clone for KDE)","series":"kde"}
 {"name":"kmix","version":"26.12.0-1","summary":"kmix (sound mixer)","series":"kde"}
 {"name":"kmod","version":"34.4-1","summary":"kmod (kernel module tools and library)","homepage":"https://www.kernel.org/pub/linux/utils/kernel/kmod/","series":"a"}
-{"name":"kmoretools","version":"20241216_a9863d18-3","summary":"kmoretools (support for downloading application assets)","homepage":"https://invent.kde.org/libraries/kmoretools","series":"kde"}
 {"name":"kmousetool","version":"26.12.0-1","summary":"kmousetool (Automatic mouse clicks)","series":"kde"}
 {"name":"kmouth","version":"26.12.0-1","summary":"kmouth (Speech synthesis frontend)","series":"kde"}
 {"name":"kmplot","version":"26.12.0-1","summary":"kmplot (a mathematical function plotter)","series":"kde"}
@@ -782,7 +781,6 @@
 {"name":"kpat","version":"26.12.0-1","summary":"kpat (patience card game for KDE)","series":"kde"}
 {"name":"kpeople","version":"6.33.0-1","summary":"kpeople (library providing access to your contacts)","series":"kde"}
 {"name":"kpeople5","version":"5.116.0-3","summary":"kpeople5 (library providing access to your contacts)","series":"kde"}
-{"name":"kpeoplevcard","version":"20241202_d4acaa3-3","summary":"kpeoplevcard (library to expose vcards to kpeople)","series":"kde"}
 {"name":"kpimtextedit","version":"26.12.0-1","summary":"kpimtextedit (textedit with PIM-specific features)","series":"kde"}
 {"name":"kpipewire","version":"6.7.6-2","summary":"kpipewire (Qt classes for PipeWire)","series":"kde"}
 {"name":"kpkpass","version":"26.12.0-1","summary":"kpkpass (Apple Wallet Pass reader)","series":"kde"}
@@ -796,7 +794,7 @@
 {"name":"kquickcharts","version":"6.33.0-1","summary":"kquickcharts (QtQuick chart module)","homepage":"https://api.kde.org/frameworks/kquickcharts/html/index.html","series":"kde"}
 {"name":"kquickcharts5","version":"5.116.0-3","summary":"kquickcharts5 (QtQuick chart module)","homepage":"https://api.kde.org/frameworks/kquickcharts5/html/index.html","series":"kde"}
 {"name":"kquickimageeditor","version":"0.7.0.1-2","summary":"kquickimageeditor (QtQuick components for image editing)","series":"kde"}
-{"name":"krb5","version":"1.22.4-1","summary":"krb5 (Network authentication protocol)","homepage":"http://web.mit.edu/kerberos/","series":"n"}
+{"name":"krb5","version":"1.22.5-1","summary":"krb5 (Network authentication protocol)","homepage":"http://web.mit.edu/kerberos/","series":"n"}
 {"name":"krdc","version":"26.12.0-1","summary":"krdc (remote desktop client for KDE)","homepage":"https://www.kde.org/applications/internet/krdc/","series":"kde"}
 {"name":"krdp","version":"6.7.6-2","summary":"krdp (KDE's RDP server library)","series":"kde"}
 {"name":"krename","version":"20261108_efe0939-2","summary":"krename (batch file rename tool)","homepage":"https://www.krename.net/","series":"kde"}
@@ -921,7 +919,7 @@
 {"name":"libaio","version":"0.3.113-2","summary":"libaio (asynchronous I/O library)","series":"l"}
 {"name":"libao","version":"1.2.2-5","summary":"libao (Audio Output library)","series":"l"}
 {"name":"libappindicator","version":"12.10.1-2","summary":"libappindicator (Plasma 5 systray support for GTK apps)","homepage":"https://launchpad.net/libappindicator","series":"l"}
-{"name":"libarchive","version":"3.8.11-1","summary":"libarchive (archive reading library)","homepage":"https://libarchive.org","series":"l"}
+{"name":"libarchive","version":"3.8.12-1","summary":"libarchive (archive reading library)","homepage":"https://libarchive.org","series":"l"}
 {"name":"libass","version":"0.17.5-3","summary":"libass (Subtitle renderer for the ASS/SSA)","homepage":"https://github.com/libass/libass","series":"l"}
 {"name":"libassuan","version":"3.0.2-2","summary":"libassuan (Interprocess Communication Library for GPG)","series":"n"}
 {"name":"libasyncns","version":"0.8-7","summary":"libasyncns (asynchronous name query library)","series":"l"}
@@ -935,7 +933,7 @@
 {"name":"libcanberra","version":"0.30-10","summary":"libcanberra (XDG Sound Theme and Name Spec implementation)","homepage":"http://0pointer.de/lennart/projects/libcanberra/","series":"l"}
 {"name":"libcap","version":"2.78-2","summary":"libcap (get/set POSIX capabilities)","homepage":"http://sites.google.com/site/fullycapable/","series":"l"}
 {"name":"libcap-ng","version":"1.0-2","summary":"libcap-ng (capabilities library and utilities)","homepage":"https://people.redhat.com/sgrubb/libcap-ng/","series":"l"}
-{"name":"libcbor","version":"0.15.1-1","summary":"libcbor (CBOR binary format generator/parser library)","homepage":"https://github.com/PJK/libcbor","series":"l"}
+{"name":"libcbor","version":"0.15.2-1","summary":"libcbor (CBOR binary format generator/parser library)","homepage":"https://github.com/PJK/libcbor","series":"l"}
 {"name":"libcddb","version":"1.3.2-10","summary":"libcddb (An online CD database library)","series":"l"}
 {"name":"libcdio","version":"2.4.0-2","summary":"libcdio (GNU CD access library)","series":"l"}
 {"name":"libcdio-paranoia","version":"10.2+2.0.2-3","summary":"libcdio-paranoia (CD paranoia libraries from libcdio)","series":"l"}
@@ -973,7 +971,7 @@
 {"name":"libgccjit","version":"16.2.0-1","summary":"libgccjit (JIT library for GCC)","series":"d"}
 {"name":"libgcrypt","version":"1.12.5-1","summary":"libgcrypt (General purpose crypto library)","series":"n"}
 {"name":"libgee","version":"0.20.8-2","summary":"libgee (GObject-based interfaces and classes)","homepage":"http://live.gnome.org/Libgee","series":"x"}
-{"name":"libgit2","version":"1.9.8-1","summary":"libgit2 (the Git linkable library)","homepage":"https://libgit2.org/","series":"l"}
+{"name":"libgit2","version":"2.0.0-1","summary":"libgit2 (the Git linkable library)","homepage":"https://libgit2.org/","series":"l"}
 {"name":"libglade","version":"2.6.4-10","summary":"libglade (GLADE library)","series":"l"}
 {"name":"libglvnd","version":"1.7.1-1","summary":"libglvnd (The GL Vendor-Neutral Dispatch library)","homepage":"https://github.com/NVIDIA/libglvnd","series":"x"}
 {"name":"libgnome-keyring","version":"3.12.0-5","summary":"libgnome-keyring (gnome-keyring library)","series":"l"}
@@ -982,7 +980,7 @@
 {"name":"libgphoto2","version":"2.5.34-2","summary":"libgphoto2 (Digital Camera Library)","homepage":"http://www.gphoto.org/","series":"l"}
 {"name":"libgpod","version":"0.8.3-17","summary":"libgpod (A library for connecting to some sort of media device ;-)","series":"l"}
 {"name":"libgravatar","version":"26.12.0-1","summary":"libgravatar (Gravatar support library)","series":"kde"}
-{"name":"libgsf","version":"1.14.61-1","summary":"libgsf (structured file I/O library)","series":"l"}
+{"name":"libgsf","version":"1.14.62-1","summary":"libgsf (structured file I/O library)","series":"l"}
 {"name":"libgtop","version":"2.41.5-1","summary":"libgtop (a top-like library)","series":"l"}
 {"name":"libgudev","version":"238-2","summary":"libgudev (udev GObject bindings library)","homepage":"http://wiki.gnome.org/Projects/libgudev","series":"a"}
 {"name":"libgusb","version":"0.4.9-2","summary":"libgusb (GObject wrapper for libusb1)","homepage":"https://github.com/hughsie/libgusb","series":"l"}
@@ -1051,7 +1049,7 @@
 {"name":"libnova","version":"0.15.0-3","summary":"libnova (celestial mechanics, astrometry and astrodynamics library)","homepage":"http://libnova.sourceforge.net/","series":"kde"}
 {"name":"libnsl","version":"2.0.1-2","summary":"libnsl (NIS/YP library)","homepage":"https://github.com/thkukuk/libnsl","series":"l"}
 {"name":"libnss_nis","version":"3.4-2","summary":"libnss_nis (glibc NSS NIS plugin)","homepage":"https://github.com/thkukuk/libnss_nis","series":"l"}
-{"name":"libnvme","version":"1.17-1","summary":"libnvme (NVMe library)","homepage":"https://github.com/linux-nvme/libnvme","series":"l"}
+{"name":"libnvme","version":"1.17.1-1","summary":"libnvme (NVMe library)","homepage":"https://github.com/linux-nvme/libnvme","series":"l"}
 {"name":"libodfgen","version":"0.1.9-1","summary":"libodfgen (Library for generating documents in Open Document Format)","homepage":"https://sourceforge.net/p/libwpd/wiki/libodfgen/","series":"l"}
 {"name":"libogg","version":"1.3.6-2","summary":"libogg (Ogg Bitstream library)","series":"l"}
 {"name":"liboggz","version":"1.1.3-2","summary":"liboggz (Ogg inspect/edit/validate tools and library)","series":"l"}
@@ -1062,7 +1060,7 @@
 {"name":"libpinyin","version":"2.10.3-2","summary":"libpinyin (Chinese pinyin input library)","homepage":"https://github.com/libpinyin/libpinyin","series":"x"}
 {"name":"libplacebo","version":"7.387.0-1","summary":"libplacebo (GPU-accelerated video processing library)","homepage":"https://code.videolan.org/videolan/libplacebo","series":"l"}
 {"name":"libplasma","version":"6.7.6-2","summary":"libplasma (Plasma libraries and components)","series":"kde"}
-{"name":"libplist","version":"2.8.1-2","summary":"libplist (A library for Apple Binary and XML Property Lists)","series":"l"}
+{"name":"libplist","version":"2.9.0-1","summary":"libplist (A library for Apple Binary and XML Property Lists)","series":"l"}
 {"name":"libpng","version":"1.6.59-1","summary":"libpng (Portable Network Graphics library)","series":"l"}
 {"name":"libportal","version":"0.11.0-1","summary":"libportal (Flatpak portal library)","homepage":"https://libportal.org","series":"x"}
 {"name":"libppd","version":"2.1.1-2","summary":"libppd (legacy printer driver library)","homepage":"http://www.openprinting.org","series":"l"}
@@ -1086,16 +1084,16 @@
 {"name":"libsigc++","version":"2.12.2-2","summary":"libsigc++ (typesafe callback system for standard C++)","homepage":"https://github.com/libsigcplusplus/libsigcplusplus","series":"l"}
 {"name":"libsigc++3","version":"3.8.1-2","summary":"libsigc++3 (callback system for standard C++ v3)","homepage":"https://github.com/libsigcplusplus/libsigcplusplus","series":"l"}
 {"name":"libsigsegv","version":"2.16-1","summary":"libsigsegv (user mode page fault handling library)","series":"l"}
-{"name":"libslirp","version":"4.9.8-1","summary":"libslirp (user mode networking library)","homepage":"https://gitlab.freedesktop.org/slirp/libslirp","series":"n"}
+{"name":"libslirp","version":"4.9.9-1","summary":"libslirp (user mode networking library)","homepage":"https://gitlab.freedesktop.org/slirp/libslirp","series":"n"}
 {"name":"libsndfile","version":"1.2.2-3","summary":"libsndfile (C library for reading and writing wav files)","homepage":"http://www.mega-nerd.com/libsndfile/","series":"l"}
-{"name":"libsodium","version":"1.0.22-2","summary":"libsodium (Sodium crypto library)","homepage":"https://libsodium.org","series":"l"}
+{"name":"libsodium","version":"1.0.23-1","summary":"libsodium (Sodium crypto library)","homepage":"https://libsodium.org","series":"l"}
 {"name":"libsoup","version":"2.74.3-3","summary":"libsoup (an HTTP client/server library)","series":"l"}
 {"name":"libsoup3","version":"3.8.2-1","summary":"libsoup3 (an HTTP client/server library, v3)","series":"l"}
 {"name":"libspectre","version":"0.2.12-3","summary":"libspectre (ghostscript wrapper library)","homepage":"http://libspectre.freedesktop.org","series":"l"}
 {"name":"libssh","version":"0.12.2-2","summary":"libssh (library implementing ssh protocols)","homepage":"http://www.libssh.org/","series":"l"}
 {"name":"libssh2","version":"1.11.1-2","summary":"libssh2 (SSH2 library)","homepage":"https://www.libssh2.org/","series":"l"}
 {"name":"libtasn1","version":"4.21.0-2","summary":"libtasn1 (ASN.1 library)","series":"l"}
-{"name":"libtatsu","version":"1.1.1-1","summary":"libtatsu (Library for Apple's Tatsu Signing Server)","homepage":"https://github.com/libimobiledevice/libtatsu","series":"l"}
+{"name":"libtatsu","version":"1.2.0-1","summary":"libtatsu (Library for Apple's Tatsu Signing Server)","homepage":"https://github.com/libimobiledevice/libtatsu","series":"l"}
 {"name":"libtheora","version":"1.2.0-3","summary":"libtheora (Theora video codec library)","series":"l"}
 {"name":"libtiff","version":"4.7.2-2","summary":"libtiff (a library for reading and writing TIFF files)","homepage":"http://www.simplesystems.org/libtiff","series":"l"}
 {"name":"libtirpc","version":"1.3.8-1","summary":"libtirpc (Transport-Independent RPC library)","homepage":"https://sourceforge.net/projects/libtirpc/","series":"n"}
@@ -1144,7 +1142,7 @@
 {"name":"libyaml","version":"0.2.7-1","summary":"libyaml (YAML parser, written in C)","homepage":"http://pyyaml.org/wiki/LibYAML","series":"l"}
 {"name":"libzip","version":"1.12.1-1","summary":"libzip (A library to read, create, and modify Zip archives)","homepage":"https://libzip.org","series":"l"}
 {"name":"lilo","version":"24.2-17","summary":"lilo (Linux Loader)","series":"a"}
-{"name":"links","version":"2.30-2","summary":"links (WWW browser for the console)","series":"n"}
+{"name":"links","version":"2.30-3","summary":"links (WWW browser for the console)","series":"n"}
 {"name":"linux-faqs","version":"20060228-1","summary":"linux-faqs (Linux FAQ collection from ibiblio.org)","series":"f"}
 {"name":"linux-howtos","version":"20160401-1","summary":"linux-howtos (HOWTOs from the Linux Documentation Project)","series":"f"}
 {"name":"linuxdoc-tools","version":"0.9.86-5","summary":"linuxdoc-tools (utilities for working with DocBook and SGML)","series":"ap"}
@@ -1169,7 +1167,7 @@
 {"name":"lvm2","version":"2.03.44-1","summary":"lvm2 (Logical Volume Manager version 2)","series":"a"}
 {"name":"lxc","version":"7.0.0-4","summary":"lxc (Linux Containers)","homepage":"https://linuxcontainers.org","series":"ap"}
 {"name":"lynx","version":"2.9.3-2","summary":"lynx (text mode browser)","homepage":"https://lynx.browser.org/","series":"n"}
-{"name":"lz4","version":"1.11.1-1","summary":"lz4 (fast lossless compression algorithm)","homepage":"https://lz4.github.io/lz4","series":"l"}
+{"name":"lz4","version":"1.12.0-1","summary":"lz4 (fast lossless compression algorithm)","homepage":"https://lz4.github.io/lz4","series":"l"}
 {"name":"lzip","version":"1.26-2","summary":"lzip (a lossless data compressor)","homepage":"https://www.nongnu.org/lzip/lzip.html","series":"a"}
 {"name":"lzlib","version":"1.16-2","summary":"lzlib (lzip compression library)","homepage":"https://www.nongnu.org/lzip/lzlib.html","series":"a"}
 {"name":"lzo","version":"2.10-5","summary":"lzo (LZO Compression Library)","homepage":"http://www.oberhumer.com/opensource/lzo/","series":"l"}
@@ -1181,10 +1179,10 @@
 {"name":"make","version":"4.4.1-2","summary":"make (GNU make utility to maintain groups of programs)","series":"d"}
 {"name":"makedepend","version":"1.0.10-2","summary":"makedepend (create dependencies in makefiles)","series":"x"}
 {"name":"man-db","version":"2.13.3-1","summary":"man-db (database-driven manual pager suite)","homepage":"https://www.nongnu.org/man-db/","series":"ap"}
-{"name":"man-pages","version":"6.20-1","summary":"man-pages (system documentation)","series":"ap"}
+{"name":"man-pages","version":"6.21-1","summary":"man-pages (system documentation)","series":"ap"}
 {"name":"marble","version":"26.12.0-2","summary":"marble (virtual globe)","series":"kde"}
 {"name":"mariadb","version":"12.3.4-1","summary":"mariadb (Drop-in replacement for the MySQL Database Server)","homepage":"http://mariadb.org/","series":"ap"}
-{"name":"marisa","version":"0.3.1-4","summary":"marisa (trie data structure library)","homepage":"https://code.google.com/p/marisa-trie/","series":"x"}
+{"name":"marisa","version":"0.3.1-5","summary":"marisa (trie data structure library)","homepage":"https://code.google.com/p/marisa-trie/","series":"x"}
 {"name":"markdownpart","version":"26.12.0-1","summary":"markdownpart (markdown viewer KPart)","series":"kde"}
 {"name":"marknote","version":"1.7.0-3","summary":"marknote (a note taking application)","homepage":"https://invent.kde.org/mbruchert/marknote","series":"kde"}
 {"name":"massif-visualizer","version":"26.12.0-1","summary":"massif-visualizer (visualizer for Valgrind Massif data files)","series":"kde"}
@@ -1197,8 +1195,8 @@
 {"name":"media-player-info","version":"26-2","summary":"media-player-info (media player capability data)","series":"l"}
 {"name":"mercurial","version":"7.2.6-2","summary":"mercurial (a distributed source management system)","series":"d"}
 {"name":"merkuro","version":"26.12.0-1","summary":"merkuro (calendar and task management application)","series":"kde"}
-{"name":"mesa","version":"26.3.2-1","summary":"mesa (a 3-D graphics library)","homepage":"https://www.mesa3d.org","series":"x"}
-{"name":"meson","version":"1.12.1-2","summary":"meson (A high performance build system)","homepage":"https://mesonbuild.com/","series":"d"}
+{"name":"mesa","version":"26.3.3-1","summary":"mesa (a 3-D graphics library)","homepage":"https://www.mesa3d.org","series":"x"}
+{"name":"meson","version":"1.13.1-1","summary":"meson (A high performance build system)","homepage":"https://mesonbuild.com/","series":"d"}
 {"name":"meson-python","version":"0.22.1-2","summary":"meson-python (Meson Python build backend, PEP517)","homepage":"https://github.com/mesonbuild/meson-python","series":"l"}
 {"name":"messagelib","version":"26.12.0-1","summary":"messagelib (KDE PIM messaging library)","series":"kde"}
 {"name":"metamail","version":"2.7-12","summary":"metamail (MIME extensions for mail)","series":"n"}
@@ -1216,13 +1214,13 @@
 {"name":"mobile-broadband-provider-info","version":"20261111-1","summary":"mobile-broadband-provider-info (service provider settings)","series":"n"}
 {"name":"moc","version":"2.6_alpha3-6","summary":"moc (console audio player)","homepage":"http://moc.daper.net","series":"ap"}
 {"name":"modemmanager-qt","version":"6.33.0-1","summary":"modemmanager-qt (ModemManager Qt bindings)","series":"kde"}
-{"name":"mold","version":"3.0.0-1","summary":"mold (a modern linker)","homepage":"https://github.com/rui314/mold","series":"d"}
+{"name":"mold","version":"3.1.0-1","summary":"mold (a modern linker)","homepage":"https://github.com/rui314/mold","series":"d"}
 {"name":"moon-buggy","version":"1.1.0-1","summary":"moon-buggy (drive some car across the moon)","homepage":"https://www.seehuhn.de/pages/moon-buggy","series":"y"}
 {"name":"moreutils","version":"0.70-2","summary":"moreutils (more UNIX-style utilities)","homepage":"https://joeyh.name/code/moreutils/","series":"a"}
 {"name":"mosh","version":"1.4.0-29","summary":"mosh (the MObile SHell)","homepage":"https://mosh.org","series":"n"}
 {"name":"most","version":"5.2.0-2","summary":"most (another pager, like 'more' and 'less')","series":"ap"}
-{"name":"motif","version":"2.5.2-3","summary":"motif (Motif X libraries)","homepage":"https://motif.ics.com","series":"x"}
-{"name":"mousepad","version":"0.7.0-2","summary":"mousepad (simple text editor)","homepage":"https://gitlab.xfce.org/apps/mousepad/","series":"xfce"}
+{"name":"motif","version":"2.6.0-1","summary":"motif (Motif X libraries)","homepage":"https://motif.ics.com","series":"x"}
+{"name":"mousepad","version":"0.7.1-1","summary":"mousepad (simple text editor)","homepage":"https://gitlab.xfce.org/apps/mousepad/","series":"xfce"}
 {"name":"movit","version":"1.7.3-1","summary":"movit (Modern Video Toolkit)","homepage":"https://movit.sesse.net","series":"l"}
 {"name":"mozilla-firefox","version":"153.9.0esr-1","summary":"mozilla-firefox (Mozilla Firefox web browser)","homepage":"https://www.mozilla.org/firefox","series":"xap"}
 {"name":"mozilla-nss","version":"3.135-1","summary":"mozilla-nss (Network Security Services)","series":"l"}
@@ -1233,12 +1231,12 @@
 {"name":"mpv","version":"0.42.0-1","summary":"mpv (a command-line media player)","homepage":"https://mpv.io/","series":"xap"}
 {"name":"mpv-mpris","version":"1.3-1","summary":"mpv-mpris (plugin to control mpv with media keys)","homepage":"https://github.com/hoyon/mpv-mpris","series":"xap"}
 {"name":"mpvqt","version":"1.2.1-2","summary":"mpvqt (Qt wrapper for libmpv)","series":"kde"}
-{"name":"mt-st","version":"1.9-1","summary":"mt-st (controls magnetic tape drive operation)","homepage":"https://github.com/iustin/mt-st","series":"a"}
+{"name":"mt-st","version":"1.10-1","summary":"mt-st (controls magnetic tape drive operation)","homepage":"https://github.com/iustin/mt-st","series":"a"}
 {"name":"mtdev","version":"1.1.7-2","summary":"mtdev (multitouch device library)","series":"x"}
 {"name":"mtr","version":"0.97-1","summary":"mtr (a network diagnostic tool)","homepage":"https://www.bitwizard.nl/mtr/","series":"n"}
 {"name":"mtx","version":"1.3.12-5","summary":"mtx (Controls tape autochangers)","series":"a"}
 {"name":"mujs","version":"1.3.11-1","summary":"mujs (lightweight Javascript interpreter)","homepage":"https://mujs.com","series":"l"}
-{"name":"mutt","version":"2.4.3-1","summary":"mutt (the Mutt mail user agent)","series":"n"}
+{"name":"mutt","version":"2.5.0-1","summary":"mutt (the Mutt mail user agent)","series":"n"}
 {"name":"mypaint-brushes","version":"2.0.2-2","summary":"mypaint-brushes (brushes for libmypaint)","homepage":"https://github.com/mypaint/mypaint-brushes","series":"x"}
 {"name":"nano","version":"9.4-1","summary":"nano (Nano's ANOther editor, an enhanced free Pico clone)","homepage":"http://www.nano-editor.org","series":"ap"}
 {"name":"nasm","version":"3.02-2","summary":"nasm (NASM assembler)","homepage":"https://www.nasm.us","series":"d"}
@@ -1254,7 +1252,7 @@
 {"name":"net-tools","version":"20181103_0eebece-6","summary":"net-tools (Linux networking utilities)","series":"n"}
 {"name":"netatalk","version":"4.6.2-1","summary":"netatalk (Appletalk file and print server)","series":"n"}
 {"name":"netdate","version":"bsd4-5","summary":"netdate (simple network time utility)","series":"n"}
-{"name":"nethack","version":"5.0.0-5","summary":"nethack (Rogue-like game)","homepage":"http://www.nethack.org","series":"y"}
+{"name":"nethack","version":"5.0.1-1","summary":"nethack (Rogue-like game)","homepage":"http://www.nethack.org","series":"y"}
 {"name":"netkit-bootparamd","version":"0.17-7","summary":"netkit-bootparamd (boot parameter server)","series":"n"}
 {"name":"netkit-ftp","version":"0.17-10","summary":"netkit-ftp (the old BSD FTP client)","series":"n"}
 {"name":"netkit-ntalk","version":"0.17-10","summary":"netkit-ntalk (talk client and talkd daemon)","series":"n"}
@@ -1264,7 +1262,7 @@
 {"name":"netkit-rwall","version":"0.17-6","summary":"netkit-rwall (send a message to all users)","series":"n"}
 {"name":"netkit-rwho","version":"0.17-6","summary":"netkit-rwho (who is logged in on local machines)","series":"n"}
 {"name":"netkit-timed","version":"0.17-5","summary":"netkit-timed (time server daemon)","series":"n"}
-{"name":"netpbm","version":"11.16.09-1","summary":"netpbm (graphics conversion utilities)","homepage":"http://netpbm.sourceforge.net","series":"l"}
+{"name":"netpbm","version":"11.16.10-1","summary":"netpbm (graphics conversion utilities)","homepage":"http://netpbm.sourceforge.net","series":"l"}
 {"name":"netpipes","version":"4.2-6","summary":"netpipes (TCP/IP pipe utilities)","series":"n"}
 {"name":"nettle","version":"3.10.2-2","summary":"nettle (small cryptographic library)","homepage":"http://www.lysator.liu.se/~nisse/nettle/","series":"n"}
 {"name":"netwatch","version":"1.3.1_2-7","summary":"netwatch (a network monitor)","series":"n"}
@@ -1277,14 +1275,14 @@
 {"name":"nfacct","version":"1.0.2-5","summary":"nfacct (tool to create/retrieve/delete accounting objects)","series":"n"}
 {"name":"nfs-utils","version":"3.2.1-1","summary":"nfs-utils (Network File System daemons and utilities)","homepage":"https://linux-nfs.org","series":"n"}
 {"name":"nftables","version":"1.1.7-2","summary":"nftables (packet filtering and classification)","homepage":"http://www.netfilter.org/projects/nftables/","series":"n"}
-{"name":"nghttp2","version":"1.71.0-1","summary":"nghttp2 (HTTP/2 library)","homepage":"https://nghttp2.org/","series":"n"}
-{"name":"nghttp3","version":"1.19.0-1","summary":"nghttp3 (thin HTTP/3 layer over a QUIC stack)","homepage":"https://github.com/ngtcp2/nghttp3","series":"n"}
-{"name":"ngtcp2","version":"1.26.0-1","summary":"ngtcp2 (QUIC protocol library)","homepage":"https://github.com/ngtcp2/ngtcp2","series":"n"}
+{"name":"nghttp2","version":"1.72.0-1","summary":"nghttp2 (HTTP/2 library)","homepage":"https://nghttp2.org/","series":"n"}
+{"name":"nghttp3","version":"1.20.0-1","summary":"nghttp3 (thin HTTP/3 layer over a QUIC stack)","homepage":"https://github.com/ngtcp2/nghttp3","series":"n"}
+{"name":"ngtcp2","version":"1.27.0-1","summary":"ngtcp2 (QUIC protocol library)","homepage":"https://github.com/ngtcp2/ngtcp2","series":"n"}
 {"name":"ninja","version":"1.13.2-2","summary":"ninja (build system with a focus on speed)","series":"d"}
 {"name":"nlohmann-json","version":"3.12.0-2","summary":"nlohmann-json (JSON for modern C++)","homepage":"https://github.com/nlohmann/json","series":"l"}
 {"name":"nmap","version":"7.993-3","summary":"nmap (network scanner)","homepage":"https://nmap.org","series":"n"}
-{"name":"nn","version":"6.7.3-10","summary":"nn (the NN newsreader)","series":"n"}
-{"name":"nodejs","version":"24.24.0-1","summary":"nodejs (JavaScript runtime environment)","homepage":"https://nodejs.org/","series":"l"}
+{"name":"nn","version":"6.7.5-1","summary":"nn (the NN newsreader)","homepage":"https://www.nndev.org","series":"n"}
+{"name":"nodejs","version":"26.15.1-1","summary":"nodejs (JavaScript runtime environment)","homepage":"https://nodejs.org/","series":"l"}
 {"name":"normalize","version":"0.7.7-6","summary":"normalize (adjusts volume levels of audio files)","series":"ap"}
 {"name":"noto-cjk-fonts-ttf","version":"2.004-2","summary":"noto-cjk-fonts-ttf (Google's Noto CJK fonts)","homepage":"https://github.com/googlefonts/noto-cjk","series":"x"}
 {"name":"noto-emoji","version":"2.051-2","summary":"noto-emoji (Google's Noto Emoji fonts)","homepage":"https://github.com/googlei18n/noto-emoji","series":"x"}
@@ -1298,7 +1296,7 @@
 {"name":"nv-codec-headers","version":"13.1.15.0-2","summary":"nv-codec-headers (Headers for NVidia's codec APIs)","series":"d"}
 {"name":"nvi","version":"1.81.6-5","summary":"nvi (ex/vi text editor)","homepage":"http://www.bostic.com/vi/","series":"a"}
 {"name":"nvme-cli","version":"3.3-2","summary":"nvme-cli (NVMe storage command line utility)","homepage":"https://github.com/linux-nvme/nvme-cli","series":"ap"}
-{"name":"obexftp","version":"0.24.2-19","summary":"obexftp (Access devices via ObexFTP, such as mobile phones)","series":"n"}
+{"name":"obexftp","version":"0.24.2-20","summary":"obexftp (Access devices via ObexFTP, such as mobile phones)","series":"n"}
 {"name":"ocean-sound-theme","version":"6.7.6-2","summary":"ocean-sound-theme (Ocean sound theme for Plasma)","homepage":"https://invent.kde.org/plasma/ocean-sound-theme","series":"kde"}
 {"name":"ocl-icd","version":"2.3.5-2","summary":"ocl-icd (OpenCL ICD bindings)","homepage":"https://github.com/OCL-dev/ocl-icd","series":"l"}
 {"name":"oclock","version":"1.0.6-2","summary":"oclock (X11 on-screen clock)","series":"x"}
@@ -1319,8 +1317,8 @@
 {"name":"openrsync","version":"20250126_a257c0f-2","summary":"openrsync (BSD licensed rsync implementation)","homepage":"https://github.com/kristapsdz/openrsync","series":"n"}
 {"name":"opensc","version":"0.27.1-2","summary":"opensc (PKCS#11/15 smart card support)","homepage":"https://github.com/OpenSC/OpenSC/wiki/","series":"l"}
 {"name":"openssh","version":"10.6p2-2","summary":"openssh (Secure Shell daemon and clients)","series":"n"}
-{"name":"openssl","version":"3.5.10-1","summary":"openssl (Secure Sockets Layer toolkit)","series":"n"}
-{"name":"openssl-solibs","version":"3.5.10-1","summary":"openssl-solibs (OpenSSL shared libraries)","series":"a"}
+{"name":"openssl","version":"3.5.10-2","summary":"openssl (Secure Sockets Layer toolkit)","series":"n"}
+{"name":"openssl-solibs","version":"3.5.10-2","summary":"openssl-solibs (OpenSSL shared libraries)","series":"a"}
 {"name":"opentimelineio","version":"0.18.1-2","summary":"opentimelineio (interchange format and API for editorial cuts)","homepage":"https://opentimeline.io/","series":"l"}
 {"name":"openvpn","version":"2.7.10-1","summary":"openvpn (secure IP tunnel daemon)","series":"n"}
 {"name":"oprofile","version":"1.4.0-22","summary":"oprofile (system profiling tool)","homepage":"https://oprofile.sourceforge.net","series":"d"}
@@ -1428,7 +1426,7 @@
 {"name":"pycups","version":"2.0.4-4","summary":"pycups (Python bindings for the CUPS API)","homepage":"http://cyberelk.net/tim/software/pycups/","series":"l"}
 {"name":"pycurl","version":"7.49.1-1","summary":"pycurl (Python interface to cURL library)","homepage":"http://pycurl.sourceforge.net","series":"l"}
 {"name":"pygobject3","version":"3.58.2-1","summary":"pygobject3 (GObject bindings for Python, v3)","homepage":"https://pygobject.readthedocs.io","series":"l"}
-{"name":"pyparsing","version":"3.3.3-2","summary":"pyparsing (parsing module for python)","homepage":"http://pypi.python.org/pypi/pyparsing/","series":"l"}
+{"name":"pyparsing","version":"3.3.4-1","summary":"pyparsing (parsing module for python)","homepage":"http://pypi.python.org/pypi/pyparsing/","series":"l"}
 {"name":"python-Jinja2","version":"3.1.6-3","summary":"python-Jinja2 (A very fast and expressive template engine)","homepage":"https://palletsprojects.com/p/jinja/","series":"l"}
 {"name":"python-MarkupSafe","version":"3.0.4-2","summary":"python-MarkupSafe (Safely add untrusted strings to HTML/XML markup)","homepage":"https://palletsprojects.com/p/markupsafe/","series":"l"}
 {"name":"python-PyYAML","version":"6.0.5-1","summary":"python-PyYAML (YAML parser and emitter for Python)","homepage":"https://pyyaml.org/","series":"l"}
@@ -1461,7 +1459,7 @@
 {"name":"python-importlib_metadata","version":"8.7.0-3","summary":"python-importlib_metadata (access Python package metadata)","homepage":"https://github.com/python/importlib_metadata","series":"l"}
 {"name":"python-installer","version":"1.1.0-2","summary":"python-installer (Library for installing Python packages from wheels)","series":"l"}
 {"name":"python-lxml","version":"6.2.1-1","summary":"python-lxml (Python bindings for libxml2/libxslt)","series":"l"}
-{"name":"python-markdown","version":"3.11.4-2","summary":"python-markdown (Python Markdown implementation)","homepage":"https://Python-Markdown.github.io/","series":"l"}
+{"name":"python-markdown","version":"3.11.5-1","summary":"python-markdown (Python Markdown implementation)","homepage":"https://Python-Markdown.github.io/","series":"l"}
 {"name":"python-notify2","version":"0.3.1-14","summary":"python-notify2 (Python interface to DBus notifications)","homepage":"https://pypi.python.org/pypi/notify2","series":"l"}
 {"name":"python-numpy","version":"2.5.5-2","summary":"python-numpy (Python module for scientific computing)","homepage":"https://www.numpy.org/","series":"l"}
 {"name":"python-packaging","version":"26.4-2","summary":"python-packaging (Core utilities for Python packages)","homepage":"https://pypi.org/project/packaging/","series":"l"}
@@ -1475,7 +1473,7 @@
 {"name":"python-psutil","version":"7.2.2-3","summary":"python-psutil (Process monitoring for Python)","homepage":"https://github.com/giampaolo/psutil","series":"l"}
 {"name":"python-pybind11","version":"3.1.0-3","summary":"python-pybind11 (interoperability between C++ and Python)","homepage":"https://github.com/pybind/pybind11","series":"l"}
 {"name":"python-pycparser","version":"3.12-2","summary":"python-pycparser (C parser written in Python)","homepage":"https://github.com/eliben/pycparser","series":"l"}
-{"name":"python-pygments","version":"2.21.0-3","summary":"python-pygments (Python syntax highlighter)","homepage":"https://pypi.org/project/pygments","series":"l"}
+{"name":"python-pygments","version":"2.21.1-1","summary":"python-pygments (Python syntax highlighter)","homepage":"https://pypi.org/project/pygments","series":"l"}
 {"name":"python-pyproject-hooks","version":"1.3.3-2","summary":"python-pyproject-hooks (Call pyproject.toml-based build backend hooks)","series":"l"}
 {"name":"python-pyproject_metadata","version":"0.12.1-3","summary":"python-pyproject_metadata (PEP 621 metadata parsing)","homepage":"https://github.com/pypa/pyproject-metadata","series":"l"}
 {"name":"python-pysol_cards","version":"0.24.0-3","summary":"python-pysol_cards (deal PySol FC card games)","homepage":"https://github.com/shlomif/pysol_cards","series":"l"}
@@ -1483,7 +1481,7 @@
 {"name":"python-requests","version":"2.34.2-3","summary":"python-requests (HTTP request library for python)","homepage":"http://docs.python-requests.org/en/master/","series":"l"}
 {"name":"python-roman-numerals","version":"4.1.0-3","summary":"python-roman-numerals (Roman numerals library)","homepage":"https://pypi.org/project/roman-numerals","series":"l"}
 {"name":"python-sane","version":"2.9.2-3","summary":"python-sane (SANE interface for python)","homepage":"https://github.com/python-pillow/Sane","series":"l"}
-{"name":"python-scikit-build-core","version":"1.2.0-1","summary":"python-scikit-build-core (extension build system using CMake)","homepage":"https://github.com/scikit-build/scikit-build-core","series":"l"}
+{"name":"python-scikit-build-core","version":"1.2.1-1","summary":"python-scikit-build-core (extension build system using CMake)","homepage":"https://github.com/scikit-build/scikit-build-core","series":"l"}
 {"name":"python-setuptools","version":"84.2.1-2","summary":"python-setuptools (a collection of enhancements to Python distutils)","homepage":"https://pypi.python.org/pypi/setuptools","series":"d"}
 {"name":"python-setuptools-gettext","version":"0.1.20-2","summary":"python-setuptools-gettext (gettext plugin for setuptools)","homepage":"https://pypi.org/project/setuptools-gettext/","series":"l"}
 {"name":"python-setuptools_scm","version":"10.3.4-2","summary":"python-setuptools_scm (manages versions in SCM metadata)","homepage":"https://github.com/pypa/setuptools_scm/","series":"l"}
@@ -1509,11 +1507,11 @@
 {"name":"qalculate-qt","version":"5.13.0-1","summary":"qalculate-qt (Qt calculator frontend)","homepage":"http://qalculate.github.io/","series":"xap"}
 {"name":"qca","version":"2.3.12-3","summary":"qca (Qt Cryptographic Architecture)","homepage":"https://github.com/KDE/qca","series":"kde"}
 {"name":"qcoro","version":"0.13.0-4","summary":"qcoro (Coroutines for Qt)","homepage":"https://github.com/danvratil/qcoro","series":"kde"}
-{"name":"qemu","version":"11.1.4-1","summary":"qemu (the Quick Emulator)","homepage":"https://qemu.org","series":"ap"}
-{"name":"qemu-guest-agent","version":"11.1.4-1","summary":"qemu-guest-agent (QEMU Guest Agent daemon)","homepage":"https://qemu.org","series":"ap"}
+{"name":"qemu","version":"11.2.0-1","summary":"qemu (the Quick Emulator)","homepage":"https://qemu.org","series":"ap"}
+{"name":"qemu-guest-agent","version":"11.2.0-1","summary":"qemu-guest-agent (QEMU Guest Agent daemon)","homepage":"https://qemu.org","series":"ap"}
 {"name":"qgpgme","version":"2.2.0-3","summary":"qgpgme (Qt API bindings for GPGME)","homepage":"https://gnupg.org/software/gpgme/index.html","series":"kde"}
 {"name":"qml-box2d","version":"20250930_e3674e0-3","summary":"qml-box2d (QML Box2D plugin)","series":"kde"}
-{"name":"qpdf","version":"12.4.3-1","summary":"qpdf (Command-line tools and library for transforming PDF files)","homepage":"http://qpdf.sourceforge.net/","series":"ap"}
+{"name":"qpdf","version":"12.4.4-1","summary":"qpdf (Command-line tools and library for transforming PDF files)","homepage":"http://qpdf.sourceforge.net/","series":"ap"}
 {"name":"qqc2-breeze-style","version":"6.7.6-2","summary":"qqc2-breeze-style (QQC2 Breeze Style)","series":"kde"}
 {"name":"qqc2-desktop-style","version":"6.33.0-1","summary":"qqc2-desktop-style (desktop integration for Qt Quick Controls 2)","homepage":"https://api.kde.org/frameworks/qqc2-desktop-style/html/","series":"kde"}
 {"name":"qqc2-desktop-style5","version":"5.116.1-3","summary":"qqc2-desktop-style5 (desktop integration for Qt Quick Controls 2)","homepage":"https://api.kde.org/frameworks/qqc2-desktop-style5/html/","series":"kde"}
@@ -1521,14 +1519,14 @@
 {"name":"qrencode","version":"4.1.1-4","summary":"qrencode (QR Code encoding library)","homepage":"http://fukuchi.org/works/qrencode","series":"l"}
 {"name":"qt5","version":"5.15.19_20260520_aa749695-8","summary":"qt5 (Qt GUI toolkit, version 5)","homepage":"http://www.qt.io/","series":"l"}
 {"name":"qt6","version":"6.12.1_20261117_88bc9efb-3","summary":"qt6 (Qt GUI toolkit, version 6)","homepage":"http://www.qt.io/","series":"l"}
-{"name":"qt6-webengine","version":"6.140.1-1","summary":"qt6-webengine (Qt WebEngine and Qt Pdf)","series":"l"}
+{"name":"qt6-webengine","version":"6.140.1-2","summary":"qt6-webengine (Qt WebEngine and Qt Pdf)","series":"l"}
 {"name":"qtkeychain","version":"0.18.0-2","summary":"qtkeychain (Qt password storage API)","homepage":"https://github.com/frankosterfeld/qtkeychain","series":"l"}
 {"name":"quazip","version":"1.7.2-3","summary":"quazip (C++ wrapper for Minizip)","homepage":"https://stachenov.github.io/quazip/","series":"l"}
 {"name":"quota","version":"4.11-2","summary":"quota (Linux disk quota utilities)","homepage":"https://sourceforge.net/projects/linuxquota/","series":"a"}
 {"name":"radeontool","version":"1.6.3-5","summary":"radeontool (small utility for ati radeon-based laptops)","homepage":"http://people.freedesktop.org/~airlied/radeontool/","series":"ap"}
 {"name":"range-v3","version":"0.12.0-2","summary":"range-v3 (Range library for C++14/17/20)","homepage":"https://github.com/ericniebler/range-v3","series":"l"}
 {"name":"rcs","version":"5.10.1-2","summary":"rcs (Revision Control System)","series":"d"}
-{"name":"rdesktop","version":"1.9.0-5","summary":"rdesktop (Remote Desktop Protocol client)","homepage":"https://www.rdesktop.org","series":"xap"}
+{"name":"rdesktop","version":"1.9.1-1","summary":"rdesktop (Remote Desktop Protocol client)","homepage":"https://github.com/marcofortina/rdesktop","series":"xap"}
 {"name":"rdfind","version":"1.8.0-2","summary":"rdfind (redundant data finder)","homepage":"https://github.com/pauldreik/rdfind","series":"ap"}
 {"name":"rdist","version":"6.1.5-7","summary":"rdist (remote file distribution program)","series":"n"}
 {"name":"re2c","version":"4.6-2","summary":"re2c (regular expressions to C/C++ conversion tool)","homepage":"http://re2c.org","series":"d"}
@@ -1537,7 +1535,7 @@
 {"name":"rendercheck","version":"1.6-2","summary":"rendercheck (test X11 Render support)","series":"x"}
 {"name":"rgb","version":"1.1.1-2","summary":"rgb (X color name database)","series":"x"}
 {"name":"rinutils","version":"0.10.3-2","summary":"rinutils (set of C headers)","homepage":"https://github.com/shlomif/rinutils","series":"d"}
-{"name":"ristretto","version":"0.14.0-2","summary":"ristretto (Xfce image viewer)","homepage":"https://gitlab.xfce.org/apps/ristretto","series":"xfce"}
+{"name":"ristretto","version":"0.14.1-1","summary":"ristretto (Xfce image viewer)","homepage":"https://gitlab.xfce.org/apps/ristretto","series":"xfce"}
 {"name":"rnnoise","version":"0.2-2","summary":"rnnoise (noise suppression library)","homepage":"https://gitlab.xiph.org/xiph/rnnoise","series":"l"}
 {"name":"rocs","version":"26.12.0-1","summary":"rocs (graph theory IDE)","homepage":"https://www.kde.org/applications/education/rocs","series":"kde"}
 {"name":"rp-pppoe","version":"4.0-6","summary":"rp-pppoe (Roaring Penguin PPPoE client)","homepage":"https://dianne.skoll.ca/projects/rp-pppoe/","series":"n"}
@@ -1547,14 +1545,14 @@
 {"name":"rpm2tgz","version":"1.2.2-8","summary":"rpm2tgz (a tool for converting an RPM archive into a tar+gz one)","series":"a"}
 {"name":"rsync","version":"3.5.2-1","summary":"rsync (remote file sync)","homepage":"https://rsync.samba.org","series":"n"}
 {"name":"rttr","version":"0.9.6-5","summary":"rttr (C++ Reflection library)","homepage":"http://www.rttr.org/","series":"l"}
-{"name":"ruby","version":"4.0.10-1","summary":"ruby (Interpreted object-oriented scripting language)","homepage":"https://www.ruby-lang.org/","series":"d"}
-{"name":"rubygem-asciidoctor","version":"2.0.26-3","summary":"rubygem-asciidoctor (text processor and publishing toolchain)","homepage":"https://asciidoctor.org","series":"l"}
-{"name":"rust","version":"1.100.1-2","summary":"rust (a safe, concurrent, practical language)","homepage":"https://rust-lang.org","series":"d"}
+{"name":"ruby","version":"4.1.0-1","summary":"ruby (Interpreted object-oriented scripting language)","homepage":"https://www.ruby-lang.org/","series":"d"}
+{"name":"rubygem-asciidoctor","version":"2.0.26-4","summary":"rubygem-asciidoctor (text processor and publishing toolchain)","homepage":"https://asciidoctor.org","series":"l"}
+{"name":"rust","version":"1.101.0-1","summary":"rust (a safe, concurrent, practical language)","homepage":"https://rust-lang.org","series":"d"}
 {"name":"rust-bindgen","version":"0.73.2-1","summary":"rust-bindgen (Generate Rust FFI bindings to C and C++ libraries)","homepage":"https://github.com/rust-lang/rust-bindgen","series":"d"}
 {"name":"rxvt-unicode","version":"9.32-1","summary":"rxvt-unicode (terminal emulator)","homepage":"http://software.schmorp.de/pkg/rxvt-unicode.html","series":"xap"}
 {"name":"rzip","version":"2.1-5","summary":"rzip (a large-file compression program)","series":"ap"}
 {"name":"s-nail","version":"14.9.25-2","summary":"s-nail (mail sending and receiving utility)","homepage":"https://www.sdaoden.eu/code.html#s-mailx","series":"n"}
-{"name":"samba","version":"4.25.4-1","summary":"samba (CIFS file and print server)","series":"n"}
+{"name":"samba","version":"4.25.4-2","summary":"samba (CIFS file and print server)","series":"n"}
 {"name":"sane","version":"1.4.0-4","summary":"sane (Scanner Access Now Easy)","homepage":"http://www.sane-project.org","series":"xap"}
 {"name":"sassc","version":"3.6.2-3","summary":"sassc (Sass CSS preprocessor)","homepage":"https://sass-lang.com","series":"d"}
 {"name":"sazanami-fonts-ttf","version":"20040629-6","summary":"sazanami-fonts-ttf (Japanese TrueType Unicode fonts)","homepage":"http://sourceforge.jp/projects/efont/","series":"x"}
@@ -1563,12 +1561,12 @@
 {"name":"sc-im","version":"0.8.5-3","summary":"sc-im (A curses based spreadsheet calculator)","homepage":"https://github.com/andmarti1424/sc-im","series":"ap"}
 {"name":"scdoc","version":"1.11.5-2","summary":"scdoc (simple man page generator)","homepage":"https://git.sr.ht/~sircmpwn/scdoc","series":"ap"}
 {"name":"scons","version":"4.11.1-3","summary":"scons (A software construction tool)","homepage":"http://www.scons.org/","series":"d"}
-{"name":"screen","version":"5.0.3-1","summary":"screen (screen manager with VT100/ANSI terminal emulation)","series":"ap"}
+{"name":"screen","version":"5.0.4-1","summary":"screen (screen manager with VT100/ANSI terminal emulation)","series":"ap"}
 {"name":"sddm","version":"0.21.0-11","summary":"sddm (QML based X11 display manager)","homepage":"https://github.com/sddm/sddm","series":"x"}
 {"name":"sddm-kcm","version":"6.7.6-2","summary":"sddm-kcm (configure SDDM in kde)","homepage":"https://github.com/sddm/sddm-kcm","series":"kde"}
 {"name":"sdl","version":"1.2.15-17","summary":"sdl (Simple DirectMedia Layer library)","series":"l"}
 {"name":"sdparm","version":"1.12-5","summary":"sdparm (fetch and change SCSI attributes)","series":"a"}
-{"name":"seamonkey","version":"2.53.24-2","summary":"seamonkey (an open-source web browser suite)","homepage":"https://www.seamonkey-project.org/","series":"xap"}
+{"name":"seamonkey","version":"2.53.25-1","summary":"seamonkey (an open-source web browser suite)","homepage":"https://www.seamonkey-project.org/","series":"xap"}
 {"name":"seatd","version":"0.9.3-2","summary":"seatd (a minimal seat management deamon/library)","homepage":"https://sr.ht/~kennylevinsen/seatd/","series":"l"}
 {"name":"sed","version":"4.10-2","summary":"sed (stream editor)","series":"a"}
 {"name":"seejpeg","version":"1.10-6","summary":"seejpeg (console JPEG viewer)","series":"ap"}
@@ -1577,13 +1575,13 @@
 {"name":"setxkbmap","version":"1.3.5-2","summary":"setxkbmap (change X11 keyboard layout)","series":"x"}
 {"name":"seyon","version":"2.20c-8","summary":"seyon (telecommunications package)","series":"xap"}
 {"name":"sg3_utils","version":"1.49-2","summary":"sg3_utils (utilities and test programs for the linux sg driver)","homepage":"https://sg.danny.cz/sg/sg3_utils.html","series":"l"}
-{"name":"shadow","version":"4.20.5-1","summary":"shadow (shadow password suite)","homepage":"https://github.com/shadow-maint/shadow","series":"a"}
+{"name":"shadow","version":"4.21.1-1","summary":"shadow (shadow password suite)","homepage":"https://github.com/shadow-maint/shadow","series":"a"}
 {"name":"shared-mime-info","version":"2.4-3","summary":"shared-mime-info (MIME database)","homepage":"https://freedesktop.org/wiki/Software/shared-mime-info/","series":"l"}
 {"name":"sharutils","version":"4.15.2-5","summary":"sharutils (GNU shell archive packing utilities)","series":"a"}
 {"name":"showfont","version":"1.0.7-2","summary":"showfont (displays data about a font from an X font server)","series":"x"}
-{"name":"simdutf","version":"9.5.1-1","summary":"simdutf (SIMD Unicode routines)","homepage":"https://github.com/simdutf/simdutf","series":"l"}
+{"name":"simdutf","version":"9.6.0-1","summary":"simdutf (SIMD Unicode routines)","homepage":"https://github.com/simdutf/simdutf","series":"l"}
 {"name":"sinhala_lklug-font-ttf","version":"20060929-6","summary":"sinhala_lklug-font-ttf (Sinhala Unicode TrueType font)","homepage":"http://sinhala.sourceforge.net/","series":"x"}
-{"name":"sip","version":"6.17.4-1","summary":"sip (a tool for generating Python bindings)","homepage":"http://www.riverbankcomputing.co.uk/software/sip/","series":"l"}
+{"name":"sip","version":"6.17.5-1","summary":"sip (a tool for generating Python bindings)","homepage":"http://www.riverbankcomputing.co.uk/software/sip/","series":"l"}
 {"name":"skanlite","version":"26.12.0-1","summary":"skanlite (scanning program)","series":"kde"}
 {"name":"skanpage","version":"26.12.0-1","summary":"skanpage (scanning program)","homepage":"https://invent.kde.org/utilities/skanpage/","series":"kde"}
 {"name":"skkdic","version":"20210919-2","summary":"skkdic (dictionaries for SKK)","homepage":"http://openlab.ring.gr.jp/skk/","series":"x"}
@@ -1604,7 +1602,7 @@
 {"name":"sonnet","version":"6.33.0-1","summary":"sonnet (Multi-language spell checker)","series":"kde"}
 {"name":"sonnet5","version":"5.116.0-3","summary":"sonnet5 (Multi-language spell checker)","series":"kde"}
 {"name":"sound-theme-freedesktop","version":"0.8-5","summary":"sound-theme-freedesktop (freedesktop.org sound theme)","homepage":"http://freedesktop.org/wiki/Specifications/sound-theme-spec","series":"l"}
-{"name":"sox","version":"14.9.0.1-1","summary":"sox (universal sound sample translator)","homepage":"https://codeberg.org/sox_ng/sox_ng","series":"ap"}
+{"name":"sox","version":"14.9.0.2-1","summary":"sox (universal sound sample translator)","homepage":"https://codeberg.org/sox_ng/sox_ng","series":"ap"}
 {"name":"spdlog","version":"1.17.0-3","summary":"spdlog (Fast C++ logging library)","homepage":"https://github.com/gabime/spdlog","series":"l"}
 {"name":"spectacle","version":"6.7.6-3","summary":"spectacle (screen capture program)","series":"kde"}
 {"name":"speech-dispatcher","version":"0.12.1-4","summary":"speech-dispatcher (device independent speech synthesizer)","homepage":"http://devel.freebsoft.org/speechd/","series":"l"}
@@ -1624,10 +1622,10 @@
 {"name":"stellarsolver","version":"2.9-3","summary":"stellarsolver (internal astrometric solver)","homepage":"https://github.com/rlancaste/stellarsolver","series":"kde"}
 {"name":"step","version":"26.12.0-1","summary":"step (interactive physics simulator)","series":"kde"}
 {"name":"stow","version":"2.4.1-2","summary":"stow (symlink farm manager)","homepage":"https://www.gnu.org/software/stow/","series":"ap"}
-{"name":"strace","version":"7.3-1","summary":"strace (trace system calls and signals)","series":"d"}
-{"name":"stunnel","version":"5.82-1","summary":"stunnel (Universal SSL tunnel)","series":"n"}
+{"name":"strace","version":"7.4-1","summary":"strace (trace system calls and signals)","series":"d"}
+{"name":"stunnel","version":"5.83-1","summary":"stunnel (Universal SSL tunnel)","series":"n"}
 {"name":"subtitlecomposer","version":"0.8.2-5","summary":"subtitlecomposer (subtitle editor)","homepage":"https://subtitlecomposer.kde.org/","series":"kde"}
-{"name":"subversion","version":"1.15.0-1","summary":"subversion (a version control system)","homepage":"https://subversion.apache.org","series":"d"}
+{"name":"subversion","version":"1.15.0-2","summary":"subversion (a version control system)","homepage":"https://subversion.apache.org","series":"d"}
 {"name":"sudo","version":"1.9.17p2-2","summary":"sudo (give limited root privileges to certain users)","homepage":"https://www.sudo.ws","series":"ap"}
 {"name":"suitesparse","version":"7.14.1-1","summary":"suitesparse (sparse matrix libraries)","homepage":"https://suitesparse.com","series":"l"}
 {"name":"svgalib","version":"1.9.25-8","summary":"svgalib (A low level graphics library for Linux)","series":"l"}
@@ -1658,7 +1656,7 @@
 {"name":"tcp_wrappers","version":"7.6-8","summary":"tcp_wrappers (TCP/IP daemon wrapper library and utilities)","series":"n"}
 {"name":"tcpdump","version":"4.99.7-1","summary":"tcpdump (network monitoring tool)","homepage":"https://www.tcpdump.org","series":"n"}
 {"name":"tcsh","version":"6.24.16-2","summary":"tcsh (C shell)","series":"a"}
-{"name":"tdb","version":"1.4.16-1","summary":"tdb (a trivial database library)","homepage":"https://tdb.samba.org","series":"l"}
+{"name":"tdb","version":"1.4.16-2","summary":"tdb (a trivial database library)","homepage":"https://tdb.samba.org","series":"l"}
 {"name":"telnet","version":"0.17-9","summary":"telnet (the telnet client and daemon)","series":"n"}
 {"name":"terminus-font","version":"4.49.1-4","summary":"terminus-font (a clean fixed width font)","homepage":"http://terminus-font.sourceforge.net","series":"ap"}
 {"name":"tesseract","version":"5.5.4-1","summary":"tesseract (an OCR system)","homepage":"https://github.com/tesseract-ocr/tesseract","series":"l"}
@@ -1675,7 +1673,7 @@
 {"name":"tidy-html5","version":"5.8.0-3","summary":"tidy-html5 (tidy up HTML and XML documents)","homepage":"https://www.html-tidy.org","series":"l"}
 {"name":"time","version":"1.10-2","summary":"time (the GNU time command for measuring program resource use)","series":"a"}
 {"name":"timedated","version":"2026.12.06-1","summary":"timedated (timedate daemon for org.freedesktop.timedate1)","homepage":"https://forge.slackware.nl/rizitis/timedated","series":"n"}
-{"name":"tin","version":"2.6.6-3","summary":"tin (the Tin newsreader)","series":"n"}
+{"name":"tin","version":"2.6.7-1","summary":"tin (the Tin newsreader)","series":"n"}
 {"name":"tix","version":"8.4.3-7","summary":"tix (an extension to the Tk toolkit)","series":"tcl"}
 {"name":"tk","version":"8.6.18-2","summary":"tk (Tk toolkit for Tcl)","homepage":"https://www.tcl.tk","series":"tcl"}
 {"name":"tmux","version":"3.8a-1","summary":"tmux (terminal multiplexer)","homepage":"https://github.com/tmux/tmux/wiki","series":"ap"}
@@ -1715,15 +1713,15 @@
 {"name":"vde2","version":"2.3.3-2","summary":"vde2 (virtual distributed ethernet)","homepage":"https://github.com/virtualsquare/vde-2","series":"l"}
 {"name":"vid.stab","version":"1.1.2-2","summary":"vid.stab (video stabilization library)","homepage":"http://public.hronopik.de/vid.stab/","series":"l"}
 {"name":"viewres","version":"1.0.8-2","summary":"viewres (view widget class hierarchy of the Athena Widget Set)","series":"x"}
-{"name":"vim","version":"9.2.1514-1","summary":"vim (Vi IMproved)","series":"ap"}
-{"name":"vim-gvim","version":"9.2.1514-1","summary":"vim-gvim (gvim, the X/GTK3 enabled version of vim)","series":"xap"}
+{"name":"vim","version":"9.2.1600-1","summary":"vim (Vi IMproved)","series":"ap"}
+{"name":"vim-gvim","version":"9.2.1600-1","summary":"vim-gvim (gvim, the X/GTK3 enabled version of vim)","series":"xap"}
 {"name":"virglrenderer","version":"1.3.0-2","summary":"virglrenderer (GL renderer library based on virtio)","homepage":"https://docs.mesa3d.org/drivers/virgl/","series":"x"}
 {"name":"vlan","version":"1.9-6","summary":"vlan (VLAN (802.1q) configuration program)","series":"n"}
 {"name":"volume_key","version":"0.3.12-13","summary":"volume_key (manipulate storage keys)","homepage":"https://pagure.io/volume_key/","series":"a"}
 {"name":"vorbis-tools","version":"1.4.3-2","summary":"vorbis-tools (Ogg Vorbis Tools)","series":"ap"}
 {"name":"vsftpd","version":"3.0.5-5","summary":"vsftpd (Very Secure FTP Daemon)","homepage":"https://security.appspot.com/vsftpd.html","series":"n"}
-{"name":"vte","version":"0.84.3-1","summary":"vte (terminal emulator widget)","series":"l"}
-{"name":"vulkan-sdk","version":"1.4.363.0-1","summary":"vulkan-sdk (Vulkan ICD Loader and Validation Layers)","homepage":"https://www.khronos.org/vulkan/","series":"x"}
+{"name":"vte","version":"0.84.3-2","summary":"vte (terminal emulator widget)","series":"l"}
+{"name":"vulkan-sdk","version":"1.4.370.0-1","summary":"vulkan-sdk (Vulkan ICD Loader and Validation Layers)","homepage":"https://www.khronos.org/vulkan/","series":"x"}
 {"name":"wacomtablet","version":"6.7.6-2","summary":"wacomtablet (kcm for Wacom tablets)","homepage":"https://github.com/KDE/wacomtablet","series":"kde"}
 {"name":"wasm-component-ld","version":"0.5.31-1","summary":"wasm-component-ld (WebAssembly wrapper)","homepage":"https://github.com/bytecodealliance/wasm-component-ld","series":"d"}
 {"name":"wavpack","version":"5.9.0-2","summary":"wavpack (WAV audio file compressor)","homepage":"http://www.wavpack.com","series":"l"}
@@ -1774,7 +1772,7 @@
 {"name":"xcursor-themes","version":"1.0.7-2","summary":"xcursor-themes (X11 cursor themes)","series":"x"}
 {"name":"xcursorgen","version":"1.0.9-2","summary":"xcursorgen (prepares X11 cursor sets for use with libXcursor)","series":"x"}
 {"name":"xdbedizzy","version":"1.1.0-6","summary":"xdbedizzy (X11 test utility)","series":"x"}
-{"name":"xdg-desktop-portal","version":"1.22.1-2","summary":"xdg-desktop-portal (XDG portal frontend service)","series":"x"}
+{"name":"xdg-desktop-portal","version":"1.22.2-1","summary":"xdg-desktop-portal (XDG portal frontend service)","series":"x"}
 {"name":"xdg-desktop-portal-gtk","version":"1.15.3-2","summary":"xdg-desktop-portal-gtk (GTK implementation for xdg-desktop-portal)","series":"x"}
 {"name":"xdg-desktop-portal-kde","version":"6.7.6-2","summary":"xdg-desktop-portal-kde (implementation for xdg-desktop-portal)","series":"kde"}
 {"name":"xdg-user-dirs","version":"0.20-2","summary":"xdg-user-dirs (manage XDG user directories)","homepage":"https://freedesktop.org/wiki/Software/xdg-user-dirs","series":"x"}
@@ -1808,23 +1806,23 @@
 {"name":"xf86-video-vesa","version":"2.6.0-3","summary":"xf86-video-vesa (Generic VESA video driver for the Xorg X server)","series":"x"}
 {"name":"xf86dga","version":"1.0.3-6","summary":"xf86dga (simple test client for the XFree86-DGA extension)","series":"x"}
 {"name":"xfce4-appfinder","version":"4.20.0-2","summary":"xfce4-appfinder (Application finder)","series":"xfce"}
-{"name":"xfce4-clipman-plugin","version":"1.7.0-2","summary":"xfce4-clipman-plugin (clipman plugin for the Xfce panel)","series":"xfce"}
+{"name":"xfce4-clipman-plugin","version":"1.7.1-1","summary":"xfce4-clipman-plugin (clipman plugin for the Xfce panel)","series":"xfce"}
 {"name":"xfce4-dev-tools","version":"4.20.0-2","summary":"xfce4-dev-tools (Xfce development tools)","series":"xfce"}
 {"name":"xfce4-notifyd","version":"0.9.7-2","summary":"xfce4-notifyd (Xfce Notify Daemon)","series":"xfce"}
 {"name":"xfce4-panel","version":"4.20.9-1","summary":"xfce4-panel (panel for Xfce)","series":"xfce"}
-{"name":"xfce4-panel-profiles","version":"1.1.1-2","summary":"xfce4-panel-profiles (simple app to manage Xfce panel layouts)","homepage":"https://gitlab.xfce.org/apps/xfce4-panel-profiles","series":"xfce"}
+{"name":"xfce4-panel-profiles","version":"1.1.2-1","summary":"xfce4-panel-profiles (simple app to manage Xfce panel layouts)","homepage":"https://gitlab.xfce.org/apps/xfce4-panel-profiles","series":"xfce"}
 {"name":"xfce4-power-manager","version":"4.20.1-2","summary":"xfce4-power-manager (Power Management Daemon for Xfce)","series":"xfce"}
 {"name":"xfce4-pulseaudio-plugin","version":"0.5.1-2","summary":"xfce4-pulseaudio-plugin (PulseAudio plugin for Xfce panel)","series":"xfce"}
-{"name":"xfce4-screensaver","version":"4.20.2-2","summary":"xfce4-screensaver (screen saver and locker for Xfce)","series":"xfce"}
+{"name":"xfce4-screensaver","version":"4.20.3-1","summary":"xfce4-screensaver (screen saver and locker for Xfce)","series":"xfce"}
 {"name":"xfce4-screenshooter","version":"1.11.4-1","summary":"xfce4-screenshooter (screenshooter plugin for Xfce)","series":"xfce"}
 {"name":"xfce4-session","version":"4.20.5-1","summary":"xfce4-session (Xfce session manager)","series":"xfce"}
 {"name":"xfce4-settings","version":"4.20.5-2","summary":"xfce4-settings (Xfce settings manager)","series":"xfce"}
-{"name":"xfce4-systemload-plugin","version":"1.4.0-2","summary":"xfce4-systemload-plugin (systemload plugin for the Xfce panel)","series":"xfce"}
-{"name":"xfce4-taskmanager","version":"1.6.0-2","summary":"xfce4-taskmanager (running apps / task manager application)","series":"xfce"}
-{"name":"xfce4-terminal","version":"1.2.0-2","summary":"xfce4-terminal (Xfce's Terminal Emulator)","series":"xfce"}
+{"name":"xfce4-systemload-plugin","version":"1.4.1-1","summary":"xfce4-systemload-plugin (systemload plugin for the Xfce panel)","series":"xfce"}
+{"name":"xfce4-taskmanager","version":"1.6.1-1","summary":"xfce4-taskmanager (running apps / task manager application)","series":"xfce"}
+{"name":"xfce4-terminal","version":"1.2.1-1","summary":"xfce4-terminal (Xfce's Terminal Emulator)","series":"xfce"}
 {"name":"xfce4-weather-plugin","version":"0.12.0-3","summary":"xfce4-weather-plugin (weather plugin for the Xfce panel)","series":"xfce"}
 {"name":"xfce4-whiskermenu-plugin","version":"2.10.1-3","summary":"xfce4-whiskermenu-plugin (alternate application launcher for Xfce)","homepage":"http://gottcode.org/xfce4-whiskermenu-plugin","series":"xfce"}
-{"name":"xfce4-xkb-plugin","version":"0.9.0-2","summary":"xfce4-xkb-plugin (xkb plugin for the Xfce panel)","homepage":"https://docs.xfce.org/panel-plugins/xfce4-xkb-plugin","series":"xfce"}
+{"name":"xfce4-xkb-plugin","version":"0.9.1-1","summary":"xfce4-xkb-plugin (xkb plugin for the Xfce panel)","homepage":"https://docs.xfce.org/panel-plugins/xfce4-xkb-plugin","series":"xfce"}
 {"name":"xfconf","version":"4.20.0-2","summary":"xfconf (Xfce configuration storage system)","series":"xfce"}
 {"name":"xfd","version":"1.1.6-1","summary":"xfd (X11 font utility)","series":"x"}
 {"name":"xfdesktop","version":"4.20.3-1","summary":"xfdesktop (Xfce desktop manager)","series":"xfce"}
@@ -1866,7 +1864,7 @@
 {"name":"xmodmap","version":"1.0.12-2","summary":"xmodmap (X11 keyboard utility)","series":"x"}
 {"name":"xmore","version":"1.0.4-2","summary":"xmore (plain text display program for the X Window System)","series":"x"}
 {"name":"xorg-cf-files","version":"1.0.9-2","summary":"xorg-cf-files (X11 config files for imake)","series":"x"}
-{"name":"xorg-docs","version":"1.7.3-2","summary":"xorg-docs (documentation for X11)","series":"x"}
+{"name":"xorg-docs","version":"1.7.4-1","summary":"xorg-docs (documentation for X11)","series":"x"}
 {"name":"xorg-server","version":"26.1.0-1","summary":"xorg-server (The Xorg server, the core of the X Window System)","homepage":"https://www.x.org","series":"x"}
 {"name":"xorg-server-xephyr","version":"26.1.0-1","summary":"xorg-server-xephyr (Improved nested X server/client)","series":"x"}
 {"name":"xorg-server-xnest","version":"26.1.0-1","summary":"xorg-server-xnest (a nested X server)","series":"x"}
@@ -1891,7 +1889,7 @@
 {"name":"xsm","version":"1.0.6-2","summary":"xsm (X11 Session Manager)","series":"x"}
 {"name":"xsnow","version":"3.9.11-1","summary":"xsnow (let it snow on your desktop)","homepage":"http://ratrabbit.nl/ratrabbit/xsnow/","series":"xap"}
 {"name":"xstdcmap","version":"1.0.6-2","summary":"xstdcmap (X11 color utility)","series":"x"}
-{"name":"xterm","version":"414-1","summary":"xterm (terminal emulator for X)","series":"x"}
+{"name":"xterm","version":"415-1","summary":"xterm (terminal emulator for X)","series":"x"}
 {"name":"xtrans","version":"1.6.0-2","summary":"xtrans (X network transport library)","series":"x"}
 {"name":"xvidtune","version":"1.0.4-2","summary":"xvidtune (X11 video utility)","series":"x"}
 {"name":"xvinfo","version":"1.1.6-2","summary":"xvinfo (X11 X-Video utility)","series":"x"}

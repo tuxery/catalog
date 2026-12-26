@@ -1,8 +1,8 @@
 {
   "source": "xbps-void",
-  "fetchedAt": "2026-12-19T09:58:17.990Z",
+  "fetchedAt": "2026-12-26T21:52:43.154Z",
   "url": "https://repo-default.voidlinux.org/current/x86_64-repodata, https://repo-default.voidlinux.org/current/nonfree/x86_64-repodata, https://repo-default.voidlinux.org/current/multilib/x86_64-repodata",
-  "entryCount": 20638,
+  "entryCount": 20670,
   "reposFetched": [
     "main",
     "nonfree",

@@ -1,8 +1,8 @@
 {
   "source": "rpm-opensuse-appstream",
-  "fetchedAt": "2026-12-19T09:57:51.811Z",
+  "fetchedAt": "2026-12-26T21:52:28.582Z",
   "url": "https://downloadcontent.opensuse.org/tumbleweed/repo/oss, https://downloadcontent.opensuse.org/tumbleweed/repo/non-oss",
-  "entryCount": 933,
+  "entryCount": 943,
   "reposFetched": [
     "oss",
     "non-oss"

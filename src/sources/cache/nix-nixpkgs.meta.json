@@ -1,6 +1,6 @@
 {
   "source": "nix-nixpkgs",
-  "fetchedAt": "2026-12-19T09:56:33.539Z",
+  "fetchedAt": "2026-12-26T21:51:24.428Z",
   "url": "https://channels.nixos.org/nixos-unstable/packages.json.br, https://channels.nixos.org/nixos-26.05/packages.json.br",
-  "entryCount": 261387
+  "entryCount": 261974
 }

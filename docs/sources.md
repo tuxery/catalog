@@ -170,10 +170,12 @@ because a paragraph per cell made the table unreadable.
    404 — deleted/renamed/private, the feed itself going stale) and, if
    it exists, its real version resolved via the latest GitHub Release
    (86% success on the survivors — the rest exist but have no tagged
-   release, e.g. continuous-build-only projects). Needs `GITHUB_TOKEN`
-   (or, locally, the devcontainer's `GH_TOKEN`) set (5000 req/hr vs. 60
-   unauthenticated, ~2,100 repos × 2 calls each), skipped entirely otherwise rather than burning the
-   unauthenticated budget for nothing. Depends entirely on community
+   release, e.g. continuous-build-only projects). Both come from one
+   GraphQL query per 100 repos (~50 for the whole feed, since 2026-12-26:
+   two REST requests per repo had outgrown the 5,000 an hour a token
+   gets). A repo GitHub doesn't answer for keeps its previous version.
+   Needs `GITHUB_TOKEN` (or, locally, the devcontainer's `GH_TOKEN`);
+   without it every version is the previous one. Depends entirely on community
    curation — not every AppImage publisher is listed.
    `src/sources/appimage/fetch.ts`.
 5. **GitHub Releases** (generic; `.deb`, `.rpm`, `.AppImage`, raw
@@ -201,7 +203,6 @@ because a paragraph per cell made the table unreadable.
    per-repo Release lookups). Not exhaustive by nature (topic-tagging is
    self-selected, and a real tagged Release undercounts too — some real
    apps ship via a shell-installer instead, e.g. winapps-org/winapps).
-   Shares plumbing with AppImage's per-repo Release lookup.
    `src/sources/github-releases/fetch.ts`.
 6. **AUR** (Arch, community) — `aur.archlinux.org/packages-meta-ext-v1.json.gz`,
    a full metadata dump regenerated every ~5 min, single file, no auth.

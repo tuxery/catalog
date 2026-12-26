@@ -2521,10 +2521,6 @@
         "appId": "com.snes9x.Snes9x"
       },
       {
-        "source": "snap-snapcraft",
-        "appId": "snes9x-gtk"
-      },
-      {
         "source": "pacman-arch",
         "appId": "snes9x"
       }

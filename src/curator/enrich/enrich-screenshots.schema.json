@@ -116,9 +116,58 @@
         },
         "required": ["appId", "checkedOn", "action"],
         "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "appId": {
+            "type": "string",
+            "description": "The app's catalog id, as in its page URL, e.g. \"gimp\"."
+          },
+          "checkedOn": {
+            "type": "string",
+            "format": "date",
+            "pattern": "^(?:(?:\\d\\d[2468][048]|\\d\\d[13579][26]|\\d\\d0[48]|[02468][048]00|[13579][26]00)-02-29|\\d{4}-(?:(?:0[13578]|1[02])-(?:0[1-9]|[12]\\d|3[01])|(?:0[469]|11)-(?:0[1-9]|[12]\\d|30)|(?:02)-(?:0[1-9]|1\\d|2[0-8])))$",
+            "description": "The day the images (or their absence) were last checked."
+          },
+          "model": {
+            "description": "The model that searched, when an LLM did.",
+            "type": "string"
+          },
+          "action": {
+            "type": "string",
+            "const": "video",
+            "description": "Show these videos. A human's pick replaces any source's; an LLM's find only fills an app no source has a video for."
+          },
+          "videos": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "format": "uri"
+            },
+            "description": "Direct links to files a browser plays (MP4 or WebM), never a streaming page, in display order. For a repository, pin the commit."
+          },
+          "page": {
+            "type": "string",
+            "format": "uri",
+            "description": "The project's own page the videos are shown on."
+          },
+          "addedBy": {
+            "type": "string",
+            "enum": ["human", "llm"],
+            "description": "Who picked the videos."
+          },
+          "reviewed": {
+            "description": "Set to true once a human has watched an LLM's find.",
+            "type": "boolean"
+          }
+        },
+        "required": ["appId", "checkedOn", "action", "videos", "page", "addedBy"],
+        "additionalProperties": false
       }
     ]
   },
   "title": "Enrich: screenshots",
-  "description": "Screenshots picked by hand or found by an LLM on a project's own pages, source images to hide, and apps already searched without result. Only links are kept, never the images."
+  "description": "Screenshots and videos picked by hand or found by an LLM on a project's own pages, source images to hide, and apps already searched without result. Only links are kept, never the files."
 }

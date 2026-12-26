@@ -41,6 +41,21 @@ function use(overrides: Partial<Extract<ScreenshotOverride, { action: "use" }>> 
 
 const hide = { appId: "example", action: "hide" as const, checkedOn: "2026-12-24", reason: "test" };
 
+const SOURCE_VIDEO = "https://flathub.example/demo.webm";
+const FOUND_VIDEO = "https://example.org/demo.mp4";
+
+function video(overrides: Partial<Extract<ScreenshotOverride, { action: "video" }>> = {}) {
+  return {
+    appId: "example",
+    action: "video" as const,
+    videos: [FOUND_VIDEO],
+    page: "https://example.org/",
+    addedBy: "llm" as const,
+    checkedOn: "2026-12-26",
+    ...overrides,
+  };
+}
+
 function valid(entries: unknown[]): boolean {
   return ScreenshotOverridesListSchema.safeParse(entries).success;
 }
@@ -102,6 +117,24 @@ describe("applyScreenshotOverrides", () => {
     expect(renamed.screenshots).toEqual([FOUND]);
   });
 
+  it("gives an LLM's video to an app that has none, beside its source's screenshots", () => {
+    const listed = sourced();
+    applyScreenshotOverrides([listed], [video()]);
+    expect(listed.videos).toEqual([FOUND_VIDEO]);
+    expect(listed.screenshots).toEqual(FLATHUB);
+    expect(listed.screenshotsOrigin).toEqual({ source: "flatpak-flathub" });
+  });
+
+  it("keeps a source's video over an LLM's find, and lets a human's pick replace it", () => {
+    const found = app({ videos: [SOURCE_VIDEO] });
+    applyScreenshotOverrides([found], [video()]);
+    expect(found.videos).toEqual([SOURCE_VIDEO]);
+
+    const picked = app({ videos: [SOURCE_VIDEO] });
+    applyScreenshotOverrides([picked], [video({ addedBy: "human" })]);
+    expect(picked.videos).toEqual([FOUND_VIDEO]);
+  });
+
   it("changes nothing for a search without result or an id that no longer resolves", () => {
     const listed = sourced();
     applyScreenshotOverrides(
@@ -120,6 +153,12 @@ describe("ScreenshotOverridesListSchema", () => {
     expect(valid([use(), hide])).toBe(true);
     expect(valid([use({ images: ["http://example.org/shot.png"] })])).toBe(false);
     expect(valid([use(), use({ addedBy: "human" })])).toBe(false);
+  });
+
+  it("accepts videos beside images for one app, as https links only", () => {
+    expect(valid([use(), video()])).toBe(true);
+    expect(valid([video({ videos: ["http://example.org/demo.mp4"] })])).toBe(false);
+    expect(valid([video(), video({ addedBy: "human" })])).toBe(false);
   });
 
   it("accepts the committed file", () => {

@@ -1,10 +1,10 @@
 {
   "source": "github-stars",
-  "fetchedAt": "2026-12-19T10:35:10.770Z",
+  "fetchedAt": "2026-12-26T22:26:10.098Z",
   "url": "https://api.github.com/graphql",
-  "entryCount": 105344,
-  "repositoriesReferenced": 107027,
+  "entryCount": 106953,
+  "repositoriesReferenced": 108686,
   "repositoriesQueried": 40000,
-  "repositoriesMissing": 1683,
-  "cursor": "augustinwinther/structured-uib"
+  "repositoriesMissing": 1733,
+  "cursor": "jet1oeil/opendbviewer"
 }

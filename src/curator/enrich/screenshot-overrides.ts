@@ -56,6 +56,25 @@ const ScreenshotOverrideSchema = z.discriminatedUnion("action", [
       .literal("none")
       .describe("Searched, nothing usable found: the next search round skips this app."),
   }),
+  entryBase.extend({
+    action: z
+      .literal("video")
+      .describe(
+        "Show these videos. A human's pick replaces any source's; an LLM's find only fills an app no source has a video for.",
+      ),
+    videos: z
+      .array(HttpsUrlSchema)
+      .min(1)
+      .describe(
+        "Direct links to files a browser plays (MP4 or WebM), never a streaming page, in display order. For a repository, pin the commit.",
+      ),
+    page: HttpsUrlSchema.describe("The project's own page the videos are shown on."),
+    addedBy: z.enum(["human", "llm"]).describe("Who picked the videos."),
+    reviewed: z
+      .boolean()
+      .optional()
+      .describe("Set to true once a human has watched an LLM's find."),
+  }),
 ]);
 
 export type ScreenshotOverride = z.infer<typeof ScreenshotOverrideSchema>;
@@ -70,7 +89,7 @@ export const ScreenshotOverridesListSchema = z
   .meta({
     title: "Enrich: screenshots",
     description:
-      "Screenshots picked by hand or found by an LLM on a project's own pages, source images to hide, and apps already searched without result. Only links are kept, never the images.",
+      "Screenshots and videos picked by hand or found by an LLM on a project's own pages, source images to hide, and apps already searched without result. Only links are kept, never the files.",
   });
 
 /** Where an app's `screenshots` come from, for the site to credit them. */
@@ -103,10 +122,11 @@ function hideScreenshots(app: CatalogApp, images: string[] | undefined): void {
 
 /**
  * Applies `entries`: hidden images go first, so an LLM's find can fill
- * the gap they leave. An entry is keyed by the app's id, or by the id one
- * of its default builds would have alone, so it survives a group picking
- * another naming package. One that no longer resolves is skipped. Mutates
- * `apps` in place.
+ * the gap they leave. Videos follow the same rank as images: a human's
+ * replace a source's, an LLM's only fill an app that has none. An entry is
+ * keyed by the app's id, or by the id one of its default builds would have
+ * alone, so it survives a group picking another naming package. One that
+ * no longer resolves is skipped. Mutates `apps` in place.
  */
 export function applyScreenshotOverrides(apps: CatalogApp[], entries: ScreenshotOverride[]): void {
   if (entries.length === 0) return;
@@ -130,5 +150,11 @@ export function applyScreenshotOverrides(apps: CatalogApp[], entries: Screenshot
     if (!app || (entry.addedBy === "llm" && app.screenshots)) continue;
     const automatic = entry.addedBy === "llm" && !entry.reviewed;
     setScreenshots(app, entry.images, { page: entry.page, ...(automatic && { automatic }) });
+  }
+  for (const entry of entries) {
+    if (entry.action !== "video") continue;
+    const app = find(entry.appId);
+    if (!app || (entry.addedBy === "llm" && app.videos)) continue;
+    app.videos = entry.videos;
   }
 }

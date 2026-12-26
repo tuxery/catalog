@@ -147,7 +147,7 @@ export interface CatalogApp {
   screenshots?: string[];
   /** Where `screenshots` come from: the source, or the project page an override took them from. Set exactly when `screenshots` is. */
   screenshotsOrigin?: ScreenshotsOrigin;
-  /** Video files, one per screenshot that has one — see `SourcedPackage.videos`. */
+  /** Video files: a source's, one per screenshot that has one (see `SourcedPackage.videos`), or those of `config/enrich-screenshots.json`. */
   videos?: string[];
   /**
    * A count-weighted average across every member package's own rating —

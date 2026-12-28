@@ -243,8 +243,17 @@ export interface SearchFields {
 /** How many of them, from the top, also carry their icon: what a suggestion shows beside the name. Past that the list is only compared with typos. */
 export const SEARCH_SUGGEST_ICONS = 2000;
 
-/** One app of the list: id, name, the label of where it sits (subcategory, else category, else ""), and its icon when it is among the first `SEARCH_SUGGEST_ICONS` and has one. */
-export type SearchSuggestEntry = [string, string, string] | [string, string, string, string];
+/**
+ * One app of the list: id, name, the label of where it sits (subcategory,
+ * else category, else ""), its icon when it is among the first
+ * `SEARCH_SUGGEST_ICONS` and has one, and the terms picked for it in
+ * `config/search-keywords.json` when it has some (the icon is then "" for
+ * an app without one, so the terms keep their place).
+ */
+export type SearchSuggestEntry =
+  | [string, string, string]
+  | [string, string, string, string]
+  | [string, string, string, string, string[]];
 
 /**
  * The best-known apps, most prominent first: what `app` compares a search
@@ -252,13 +261,25 @@ export type SearchSuggestEntry = [string, string, string] | [string, string, str
  * suggests while somebody types, with an icon and a label for the ones most
  * likely to be shown. Among apps of the same name (a few products share
  * one) only the most prominent is kept.
+ *
+ * The terms picked for an app go with it: the full search ranks Firefox
+ * first for "browser" and GIMP for "photoshop" because the keyword file
+ * says so, and a suggestion that only knew the names offered "DB Browser
+ * for SQLite" and nothing.
  */
 export function computeSearchSuggest(
   apps: readonly AppRecord[],
   prominence: ReadonlyMap<string, number>,
-  size: number = SEARCH_SUGGEST_SIZE,
-  icons: number = SEARCH_SUGGEST_ICONS,
+  options: {
+    /** How many apps to list. */
+    size?: number;
+    /** How many of them, from the top, carry their icon. */
+    icons?: number;
+    /** `SearchKeywordsConfig.apps`: the terms picked for an app, by its id. */
+    pickedTerms?: Readonly<Record<string, readonly string[]>>;
+  } = {},
 ): SearchSuggestEntry[] {
+  const { size = SEARCH_SUGGEST_SIZE, icons = SEARCH_SUGGEST_ICONS, pickedTerms = {} } = options;
   const ranked = apps.map((app) => ({ app, score: prominence.get(app.id) ?? 0 }));
   // Stable across publishes: ties by id, never by the dataset's order. A
   // fresh array, sorted in place (toSorted() needs ES2023, see turso-client.ts).
@@ -274,11 +295,11 @@ export function computeSearchSuggest(
       app.category === undefined || app.category === UNCLASSIFIED_CATEGORY
         ? ""
         : (app.subcategory ?? app.category);
-    out.push(
-      out.length < icons && app.iconUrl !== undefined
-        ? [app.id, app.name, label, app.iconUrl]
-        : [app.id, app.name, label],
-    );
+    const icon = out.length < icons ? app.iconUrl : undefined;
+    const terms = [...new Set((pickedTerms[app.id] ?? []).map(cleanTerm).filter(Boolean))];
+    if (terms.length > 0) out.push([app.id, app.name, label, icon ?? "", terms]);
+    else if (icon === undefined) out.push([app.id, app.name, label]);
+    else out.push([app.id, app.name, label, icon]);
     if (out.length >= size) break;
   }
   return out;

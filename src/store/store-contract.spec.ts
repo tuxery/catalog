@@ -98,8 +98,9 @@ describe("store contract (store-contract.json)", () => {
   it("writes the best-known apps under the contract's key, with its fields in order", async () => {
     const meta = await publishedMeta();
     const suggest = JSON.parse(meta.get(contract.searchSuggest.metaKey) ?? "null") as unknown[][];
-    // id, name, label and, for an app with an icon near the top, that icon.
-    expect(contract.searchSuggest.fields).toEqual(["id", "name", "label", "icon"]);
+    // id, name, label and, for an app with an icon near the top, that icon;
+    // the terms picked for an app follow, when it has some.
+    expect(contract.searchSuggest.fields).toEqual(["id", "name", "label", "icon", "terms"]);
     expect(suggest[0]).toEqual([
       expect.stringMatching(/^app-/),
       expect.stringMatching(/^App /),

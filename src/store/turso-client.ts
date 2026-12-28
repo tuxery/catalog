@@ -1471,7 +1471,14 @@ function computeMeta(
   return {
     bulk: [
       ...computeListingRows(dataset.apps, listingIds),
-      [SEARCH_SUGGEST_META_KEY, JSON.stringify(computeSearchSuggest(dataset.apps, prominence))],
+      [
+        SEARCH_SUGGEST_META_KEY,
+        JSON.stringify(
+          computeSearchSuggest(dataset.apps, prominence, {
+            pickedTerms: dataset.searchKeywords?.apps,
+          }),
+        ),
+      ],
       ...[...browseCounts].map(([key, count]): [string, string] => [key, String(count)]),
       ...[...sourceIdChunks].map(([key, ids]): [string, string] => [key, JSON.stringify(ids)]),
       ...[...categoryIdChunks].map(([key, ids]): [string, string] => [key, JSON.stringify(ids)]),

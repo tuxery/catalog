@@ -2,6 +2,7 @@ import { createClient } from "@libsql/client";
 import { describe, expect, it } from "vitest";
 import contract from "./store-contract.json";
 import { AGE_FILTERS, createTursoClient, type AppRecord } from "./turso-client";
+import { pickedKeyword, SEARCH_INDEX_VERSION, SEARCH_SUGGEST_SIZE } from "./search-index";
 
 // Pins what publish() writes to store-contract.json, the file `app`'s
 // catalog.ts is pinned to on its side (CI keeps the two copies equal).
@@ -61,6 +62,39 @@ describe("store contract (store-contract.json)", () => {
     const browseKeys = JSON.parse(meta.get(contract.browseKeys.metaKey) ?? "null") as object;
     expect(Object.keys(browseKeys).toSorted()).toEqual(contract.browseKeys.fields.toSorted());
     expect(browseKeys).toMatchObject({ generation: GENERATION });
+  });
+
+  it("writes the search index in the contract's layout, and says so under its key", async () => {
+    const db = await publish();
+    const meta = await db.execute({
+      sql: "SELECT value FROM meta WHERE key = ?",
+      args: [contract.searchIndex.metaKey],
+    });
+    expect(JSON.parse(String(meta.rows[0]?.value))).toEqual({
+      version: contract.searchIndex.version,
+    });
+    expect(SEARCH_INDEX_VERSION).toBe(contract.searchIndex.version);
+
+    const fts = await db.execute("SELECT * FROM apps_fts LIMIT 1");
+    expect(fts.columns).toEqual(contract.searchIndex.ftsColumns);
+    // The same two fields under `apps`' own names, for a search with a filter.
+    const { keywords, prominence } = contract.searchIndex.appsColumns;
+    const row = await db.execute(
+      `SELECT apps.${keywords} AS k, apps.${prominence} AS p, apps_fts.keywords, apps_fts.prominence
+       FROM apps JOIN apps_fts ON apps_fts.rowid = apps.rowid WHERE apps.id = 'app-1'`,
+    );
+    expect(row.rows[0]?.keywords).toBe(row.rows[0]?.k);
+    expect(row.rows[0]?.prominence).toBe(row.rows[0]?.p);
+    expect(pickedKeyword("photoshop")).toBe(
+      contract.searchIndex.pickedKeyword.replace("{term}", "photoshop"),
+    );
+  });
+
+  it("writes the best-known apps under the contract's key, as [id, name] pairs", async () => {
+    const meta = await publishedMeta();
+    const suggest = JSON.parse(meta.get(contract.searchSuggest.metaKey) ?? "null") as unknown[];
+    expect(suggest[0]).toEqual([expect.any(String), expect.any(String)]);
+    expect(SEARCH_SUGGEST_SIZE).toBe(contract.searchSuggest.size);
   });
 
   it("writes every browse key in the contract's formats, with its unset filter", async () => {

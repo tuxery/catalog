@@ -46,5 +46,13 @@
     "countSub": "countSub:{generation}:{interface}:{type}:{license}:{age}:{category}:{subcategory}",
     "subcategoryIds": "subcategoryIds:{generation}:{chunk}:{category}:{subcategory}",
     "subcategoryCounts": "subcategoryCounts:{type}"
-  }
+  },
+  "searchIndex": {
+    "metaKey": "searchIndex",
+    "version": 2,
+    "ftsColumns": ["id", "name", "short_description", "keywords", "prominence"],
+    "appsColumns": { "keywords": "search_keywords", "prominence": "search_prominence" },
+    "pickedKeyword": "[{term}]"
+  },
+  "searchSuggest": { "metaKey": "searchSuggest", "size": 4000 }
 }

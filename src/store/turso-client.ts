@@ -11,6 +11,20 @@ import {
   type PublishReport,
 } from "./incremental";
 import { packageOwners, updateAliases, type AliasReport } from "./id-aliases";
+import {
+  appsFtsSql,
+  broadLabels,
+  computeSearchSuggest,
+  FTS_COLUMNS,
+  FTS_COLUMNS_FROM_APPS,
+  SEARCH_INDEX_META_KEY,
+  SEARCH_INDEX_VERSION,
+  SEARCH_SUGGEST_META_KEY,
+  searchKeywords,
+  searchProminence,
+  type SearchFields,
+  type SearchKeywordsConfig,
+} from "./search-index";
 
 export type { PublishReport } from "./incremental";
 
@@ -125,6 +139,11 @@ export interface TursoDataset {
    * listing; ids the dataset doesn't list are left out.
    */
   mustHaveIds?: readonly string[];
+  /**
+   * Extra words apps are found by (`config/search-keywords.json`), folded
+   * into each app's `search_keywords`: see search-index.ts.
+   */
+  searchKeywords?: SearchKeywordsConfig;
   apps: AppRecord[];
 }
 
@@ -212,6 +231,8 @@ const INSERT_COLUMNS = [
   "age_bracket",
   "subcategory",
   "screenshots_origin_json",
+  "search_keywords",
+  "search_prominence",
 ];
 
 function appsTableSql(tableName: string): string {
@@ -267,7 +288,9 @@ function appsTableSql(tableName: string): string {
       kudos_json TEXT,
       age_bracket INTEGER,
       subcategory TEXT,
-      screenshots_origin_json TEXT
+      screenshots_origin_json TEXT,
+      search_keywords TEXT,
+      search_prominence INTEGER
     )
   `;
 }
@@ -1180,7 +1203,7 @@ function toJsonColumn(value: unknown): string | null {
   return value === undefined ? null : JSON.stringify(value);
 }
 
-function toRow(app: AppRecord): unknown[] {
+function toRow(app: AppRecord, search: SearchFields): unknown[] {
   return [
     app.id,
     app.name,
@@ -1233,6 +1256,8 @@ function toRow(app: AppRecord): unknown[] {
     app.ageBracket ?? null,
     app.subcategory ?? null,
     toJsonColumn(app.screenshotsOrigin),
+    search.keywords,
+    search.prominence,
   ];
 }
 
@@ -1276,8 +1301,11 @@ function toStoredPackage(pkg: unknown): unknown {
 // transaction instead, so search always matches the live table. Cost:
 // one counted row write per app per publish (~172k, the same again as the
 // `apps` insert itself).
-const APPS_FTS_SQL = (tableName: string): string =>
-  `CREATE VIRTUAL TABLE ${tableName} USING fts5(id, name, short_description, tokenize='trigram', detail='full')`;
+//
+// Since search index version 2 (search-index.ts) the table also carries
+// each app's `keywords` and `prominence`, copied from `apps`' own
+// `search_keywords`/`search_prominence` columns: its definition is
+// `appsFtsSql` there.
 
 /**
  * Publishes a dataset to a Turso/libSQL database — same code path for a
@@ -1296,7 +1324,23 @@ export function createTursoClient(config: TursoConfig, client?: Client): TursoCl
 
   return {
     async publish(dataset, options = {}) {
-      const rows = new Map(dataset.apps.map((app) => [app.id, toRow(app)] as const));
+      const mustHaveIds = new Set(dataset.mustHaveIds);
+      const prominence = new Map(
+        dataset.apps.map((app) => [app.id, searchProminence(app, mustHaveIds)] as const),
+      );
+      const broad = broadLabels(dataset.apps);
+      const rows = new Map(
+        dataset.apps.map(
+          (app) =>
+            [
+              app.id,
+              toRow(app, {
+                keywords: searchKeywords(app, dataset.searchKeywords, broad),
+                prominence: prominence.get(app.id) ?? 0,
+              }),
+            ] as const,
+        ),
+      );
       const owners = packageOwners(dataset.apps);
       let fullReason = "asked for (--full)";
       if (!options.full) {
@@ -1305,11 +1349,12 @@ export function createTursoClient(config: TursoConfig, client?: Client): TursoCl
           INSERT_COLUMNS,
           APPS_INDEXES_SQL,
           nullableColumnTypes(),
+          appsFtsSql("apps_fts"),
         );
         if (live.ok) {
           // The live generation, so every browse key keeps its name and only
           // the values that changed are rewritten.
-          const meta = computeMeta(dataset, live.generation ?? generationOf(dataset));
+          const meta = computeMeta(dataset, live.generation ?? generationOf(dataset), prominence);
           return publishIncremental(
             db,
             {
@@ -1330,7 +1375,7 @@ export function createTursoClient(config: TursoConfig, client?: Client): TursoCl
           );
         }
       }
-      const aliases = await publishFull(db, dataset, rows, owners);
+      const aliases = await publishFull(db, dataset, rows, owners, prominence);
       return {
         mode: "full",
         fullReason,
@@ -1400,6 +1445,7 @@ function generationOf(dataset: TursoDataset): string {
 function computeMeta(
   dataset: TursoDataset,
   generation: string,
+  prominence: ReadonlyMap<string, number>,
 ): { bulk: Array<[string, string]>; swap: Array<[string, string]> } {
   const categoryCountsAll = countByCategory(dataset.apps);
   const categoryCountsGame = countByCategory(
@@ -1425,15 +1471,13 @@ function computeMeta(
   return {
     bulk: [
       ...computeListingRows(dataset.apps, listingIds),
+      [SEARCH_SUGGEST_META_KEY, JSON.stringify(computeSearchSuggest(dataset.apps, prominence))],
       ...[...browseCounts].map(([key, count]): [string, string] => [key, String(count)]),
       ...[...sourceIdChunks].map(([key, ids]): [string, string] => [key, JSON.stringify(ids)]),
       ...[...categoryIdChunks].map(([key, ids]): [string, string] => [key, JSON.stringify(ids)]),
       ...[...ageIdChunks].map(([key, ids]): [string, string] => [key, JSON.stringify(ids)]),
       ...[...subcategoryCounts].map(([key, count]): [string, string] => [key, String(count)]),
-      ...[...subcategoryIdChunks].map(([key, ids]): [string, string] => [
-        key,
-        JSON.stringify(ids),
-      ]),
+      ...[...subcategoryIdChunks].map(([key, ids]): [string, string] => [key, JSON.stringify(ids)]),
     ],
     swap: [
       ["generatedAt", dataset.generatedAt],
@@ -1444,17 +1488,24 @@ function computeMeta(
         ? [["sourceTerms", JSON.stringify(dataset.sourceTerms)] as [string, string]]
         : []),
       ["totalApps", String(dataset.apps.length)],
+      // Written with the swap that puts the matching `apps_fts` live: `app`
+      // picks its search query from it.
+      [SEARCH_INDEX_META_KEY, JSON.stringify({ version: SEARCH_INDEX_VERSION })],
       ["categoryCounts:all", JSON.stringify(categoryCountsAll)],
       ["categoryCounts:game", JSON.stringify(categoryCountsGame)],
       ["categoryCounts:app", JSON.stringify(categoryCountsApp)],
       ["subcategoryCounts:all", JSON.stringify(countBySubcategory(dataset.apps))],
       [
         "subcategoryCounts:game",
-        JSON.stringify(countBySubcategory(dataset.apps.filter((app) => app.contentType === "game"))),
+        JSON.stringify(
+          countBySubcategory(dataset.apps.filter((app) => app.contentType === "game")),
+        ),
       ],
       [
         "subcategoryCounts:app",
-        JSON.stringify(countBySubcategory(dataset.apps.filter((app) => app.contentType !== "game"))),
+        JSON.stringify(
+          countBySubcategory(dataset.apps.filter((app) => app.contentType !== "game")),
+        ),
       ],
       [
         BROWSE_KEYS_META_KEY,
@@ -1487,6 +1538,7 @@ async function publishFull(
   dataset: TursoDataset,
   rows: ReadonlyMap<string, readonly unknown[]>,
   owners: ReadonlyMap<string, string>,
+  prominence: ReadonlyMap<string, number>,
 ): Promise<AliasReport> {
   // Hashes aren't trusted until `endPublish`: a run dying half way makes
   // the next incremental publish compare every row (see incremental.ts).
@@ -1526,13 +1578,13 @@ async function publishFull(
     );
   }
 
-  // See APPS_FTS_SQL. Same rowids as `apps_next` (and so `apps`, the
+  // See `appsFtsSql`. Same rowids as `apps_next` (and so `apps`, the
   // rename keeps them), so an incremental publish finds an app's search
   // row by rowid. `optimize` merges the bulk insert's segments into one,
   // which every later search would otherwise pay for.
-  await db.execute(APPS_FTS_SQL("apps_fts_next"));
+  await db.execute(appsFtsSql("apps_fts_next"));
   await db.execute(
-    `INSERT INTO apps_fts_next (rowid, id, name, short_description) SELECT rowid, id, name, short_description FROM apps_next`,
+    `INSERT INTO apps_fts_next (rowid, ${FTS_COLUMNS}) SELECT rowid, ${FTS_COLUMNS_FROM_APPS} FROM apps_next`,
   );
   await db.execute(`INSERT INTO apps_fts_next (apps_fts_next) VALUES ('optimize')`);
 
@@ -1544,7 +1596,7 @@ async function publishFull(
   );
 
   const generation = generationOf(dataset);
-  const meta = computeMeta(dataset, generation);
+  const meta = computeMeta(dataset, generation, prominence);
   // Browse rows are written before the swap, invisible until `browseKeys`
   // flips in the swap transaction below — see the comment above
   // BROWSE_KEYS_META_KEY. Listing rows aren't generation-scoped: each is

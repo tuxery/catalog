@@ -18,6 +18,9 @@ rather than as a comment scattered across packages.
 - [`rich-fields.md`](rich-fields.md) — which sources fill each rich
   field (icon, license, screenshots, ...), which one wins when they
   disagree, and how to add a source to a field.
+- [`search.md`](search.md) — what the site's search finds an app by
+  (keywords, `config/search-keywords.json`), how prominent each app is,
+  and what a change costs to publish.
 
 Roadmap and task tracking stay on the
 [Tuxery GitHub Project](https://github.com/orgs/tuxery/projects/1), not

@@ -26,6 +26,7 @@ import { FamilyCompanionsListSchema, FamilyRelationsListSchema } from "../src/cu
 import { GoldenListSchema } from "../src/pipeline/audit";
 import { TriageSuggestionsListSchema } from "../src/pipeline/triage-prompt";
 import { HomeMustHaveListSchema } from "../src/pipeline/home-must-have";
+import { SearchKeywordsListSchema } from "../src/pipeline/search-keywords";
 
 /**
  * Regenerates every `config/*.json` file's checked-in `.schema.json`
@@ -64,6 +65,7 @@ const SCHEMAS: { schema: z.ZodType; outFile: string }[] = [
     outFile: "../src/pipeline/audit-llm-suggestions.schema.json",
   },
   { schema: HomeMustHaveListSchema, outFile: "../src/pipeline/home-must-have.schema.json" },
+  { schema: SearchKeywordsListSchema, outFile: "../src/pipeline/search-keywords.schema.json" },
   {
     schema: AppStoreTagsListSchema,
     outFile: "../src/curator/enrich/enrich-app-store-tags.schema.json",

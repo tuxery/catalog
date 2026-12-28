@@ -1,0 +1,649 @@
+[
+  {
+    "terms": ["browser", "internet", "navigateur", "navigateur web", "surf the web"],
+    "category": "Web Browsers"
+  },
+  {
+    "terms": ["browser", "web browser", "navigateur", "navigateur web", "internet"],
+    "apps": [
+      "firefox",
+      "chromium",
+      "com.google.Chrome",
+      "brave",
+      "app.zen_browser.zen",
+      "com.microsoft.Edge",
+      "vivaldi",
+      "opera"
+    ],
+    "note": "The browsers people ask for by name come before the 580 other apps of the category."
+  },
+  {
+    "terms": ["chrome", "google chrome"],
+    "apps": ["com.google.Chrome", "chromium", "io.github.ungoogled_software.ungoogled_chromium"],
+    "note": "Chromium is what Chrome is built on: neither its name nor its description says \"chrome\"."
+  },
+  {
+    "terms": ["internet explorer", "safari", "edge"],
+    "apps": ["firefox", "chromium", "com.google.Chrome", "brave", "com.microsoft.Edge"]
+  },
+  {
+    "terms": ["mail", "e-mail", "courriel", "messagerie", "boîte mail"],
+    "category": "Email",
+    "subcategory": "Email Clients"
+  },
+  {
+    "terms": ["outlook", "gmail", "apple mail"],
+    "apps": ["thunderbird", "org.gnome.Evolution.desktop", "org.gnome.Geary", "mailspring"]
+  },
+  {
+    "terms": [
+      "office",
+      "microsoft office",
+      "ms office",
+      "office 365",
+      "word",
+      "excel",
+      "powerpoint",
+      "word processor",
+      "spreadsheet",
+      "presentation",
+      "slides",
+      "docx",
+      "xlsx",
+      "pptx",
+      "bureautique",
+      "traitement de texte",
+      "tableur",
+      "diaporama",
+      "writer",
+      "calc",
+      "impress"
+    ],
+    "apps": ["libreoffice", "onlyoffice-desktopeditors", "wps-office"]
+  },
+  {
+    "terms": ["suite bureautique", "documents"],
+    "category": "Productivity",
+    "subcategory": "Office & Writing"
+  },
+  {
+    "terms": [
+      "pdf",
+      "pdf reader",
+      "pdf viewer",
+      "acrobat",
+      "adobe reader",
+      "lecteur pdf",
+      "open a pdf"
+    ],
+    "apps": ["okular", "evince", "org.gnome.Papers"]
+  },
+  {
+    "terms": ["pdf", "lecteur pdf", "fusionner pdf", "merge pdf"],
+    "category": "Productivity",
+    "subcategory": "PDF & Documents"
+  },
+  {
+    "terms": ["pdf editor", "merge pdf", "split pdf", "modifier un pdf"],
+    "apps": ["pdfarranger", "net.code_industry.MasterPDFEditor", "xournalpp"]
+  },
+  {
+    "terms": [
+      "photoshop",
+      "adobe photoshop",
+      "photo editor",
+      "image editor",
+      "retouche photo",
+      "retouche d'image",
+      "éditeur d'image"
+    ],
+    "apps": ["gimp", "krita", "pinta"]
+  },
+  {
+    "terms": ["paint", "ms paint", "microsoft paint", "dessin", "dessiner"],
+    "apps": ["kolourpaint", "pinta", "drawing", "krita", "tux-paint"]
+  },
+  {
+    "terms": [
+      "illustrator",
+      "adobe illustrator",
+      "vector graphics",
+      "svg editor",
+      "dessin vectoriel"
+    ],
+    "apps": ["inkscape"]
+  },
+  {
+    "terms": ["indesign", "publisher", "desktop publishing", "mise en page"],
+    "apps": ["net.scribus.Scribus"]
+  },
+  {
+    "terms": ["lightroom", "raw photos", "develop raw", "développement photo"],
+    "apps": ["darktable", "com.rawtherapee.RawTherapee", "digikam"]
+  },
+  {
+    "terms": ["photos", "photo library", "photo manager", "galerie photo", "google photos"],
+    "apps": ["shotwell", "digikam", "gwenview", "org.gnome.Loupe", "eog"]
+  },
+  {
+    "terms": ["photo", "picture", "image viewer", "visionneuse", "voir des photos"],
+    "category": "Photo & Video",
+    "subcategory": "Photo Viewers & Editors"
+  },
+  {
+    "terms": [
+      "video editor",
+      "edit videos",
+      "premiere",
+      "adobe premiere",
+      "final cut",
+      "imovie",
+      "movie maker",
+      "montage vidéo",
+      "monter une vidéo"
+    ],
+    "apps": ["kdenlive", "shotcut", "openshot-qt", "pacman-aur:davinci-resolve"]
+  },
+  {
+    "terms": ["montage vidéo", "video editor", "movie editor"],
+    "category": "Photo & Video",
+    "subcategory": "Video Editing"
+  },
+  {
+    "terms": [
+      "video player",
+      "media player",
+      "movie player",
+      "watch a movie",
+      "windows media player",
+      "quicktime",
+      "lecteur vidéo",
+      "lecteur multimédia",
+      "regarder un film"
+    ],
+    "apps": [
+      "vlc",
+      "io.mpv.Mpv",
+      "org.gnome.Totem.desktop",
+      "io.github.celluloid_player.Celluloid",
+      "tv.kodi.Kodi"
+    ]
+  },
+  {
+    "terms": ["lecteur vidéo", "films", "movies"],
+    "category": "Photo & Video",
+    "subcategory": "Video Players & Media Centers"
+  },
+  {
+    "terms": [
+      "screen recorder",
+      "record my screen",
+      "screencast",
+      "enregistrer l'écran",
+      "capture vidéo"
+    ],
+    "apps": ["obs-studio", "kooha", "simplescreenrecorder"]
+  },
+  {
+    "terms": ["streaming", "twitch", "live stream", "webcam"],
+    "category": "Photo & Video",
+    "subcategory": "Recording & Streaming"
+  },
+  {
+    "terms": ["screenshot", "snipping tool", "print screen", "capture d'écran"],
+    "apps": ["flameshot"]
+  },
+  {
+    "terms": [
+      "music player",
+      "mp3 player",
+      "itunes",
+      "apple music",
+      "winamp",
+      "lecteur de musique",
+      "écouter de la musique"
+    ],
+    "apps": [
+      "org.gnome.Rhythmbox3.desktop",
+      "elisa",
+      "amberol",
+      "org.gnome.Lollypop",
+      "clementine",
+      "org.strawberrymusicplayer.strawberry",
+      "spotify",
+      "vlc"
+    ]
+  },
+  {
+    "terms": ["musique", "lecteur audio", "mp3", "radio", "podcast"],
+    "category": "Music & Audio",
+    "subcategory": "Players & Streaming"
+  },
+  {
+    "terms": ["audio editor", "record audio", "garageband", "éditeur audio", "enregistrer du son"],
+    "apps": ["audacity", "org.tenacityaudio.Tenacity", "ardour-snap", "io.lmms.LMMS"]
+  },
+  {
+    "terms": ["torrent", "bittorrent", "utorrent", "téléchargement torrent"],
+    "apps": [
+      "qbittorrent-arnatious",
+      "com.transmissionbt.Transmission",
+      "fragments",
+      "ktorrent",
+      "org.deluge_torrent.deluge"
+    ]
+  },
+  {
+    "terms": ["youtube", "download videos", "youtube downloader", "télécharger une vidéo"],
+    "apps": [
+      "video-downloader",
+      "org.nickvision.tubeconverter",
+      "io.freetubeapp.FreeTube",
+      "yt-dlp"
+    ]
+  },
+  {
+    "terms": [
+      "zip",
+      "unzip",
+      "rar",
+      "winrar",
+      "winzip",
+      "7zip",
+      "7-zip",
+      "archive",
+      "compress files",
+      "décompresser",
+      "fichier zip"
+    ],
+    "apps": ["io.github.peazip.PeaZip", "org.gnome.FileRoller", "ark", "deb-debian:7zip"]
+  },
+  {
+    "terms": [
+      "file manager",
+      "file explorer",
+      "explorer",
+      "finder",
+      "gestionnaire de fichiers",
+      "explorateur de fichiers"
+    ],
+    "apps": ["org.kde.dolphin.desktop", "appimagehub:2088271", "appimagehub:2086839"]
+  },
+  {
+    "terms": ["notepad", "bloc-notes", "text editor", "éditeur de texte", "textedit"],
+    "apps": ["gnome-text-editor", "gedit", "kate", "notepadqq", "org.xfce.mousepad"]
+  },
+  {
+    "terms": ["éditeur de texte", "bloc-notes"],
+    "category": "Utilities",
+    "subcategory": "Text Editors"
+  },
+  {
+    "terms": [
+      "vscode",
+      "vs code",
+      "visual studio code",
+      "visual studio",
+      "code editor",
+      "ide",
+      "éditeur de code"
+    ],
+    "apps": ["code", "com.vscodium.codium", "kate"]
+  },
+  {
+    "terms": ["notes", "note taking", "evernote", "onenote", "notion", "prise de notes"],
+    "apps": ["obsidian", "joplin", "xournalpp", "rnote"]
+  },
+  {
+    "terms": ["prise de notes", "notes"],
+    "category": "Productivity",
+    "subcategory": "Notes & Knowledge"
+  },
+  {
+    "terms": ["calculator", "calculatrice", "calculette"],
+    "apps": ["gnome-calculator", "kcalc", "kalk"]
+  },
+  {
+    "terms": ["calendar", "agenda", "calendrier", "contacts", "carnet d'adresses"],
+    "category": "Productivity",
+    "subcategory": "Calendar & Contacts"
+  },
+  {
+    "terms": ["to-do", "todo", "tasks", "liste de tâches", "gestion de projet"],
+    "category": "Productivity",
+    "subcategory": "Tasks & Projects"
+  },
+  {
+    "terms": [
+      "chat",
+      "messenger",
+      "instant messaging",
+      "imessage",
+      "messagerie instantanée",
+      "discussion"
+    ],
+    "apps": ["signal-desktop", "telegram-desktop", "discord", "element-desktop"]
+  },
+  {
+    "terms": ["messagerie instantanée", "chat", "tchat"],
+    "category": "Messaging & Calls",
+    "subcategory": "Messengers"
+  },
+  {
+    "terms": [
+      "video call",
+      "video conference",
+      "meeting",
+      "skype",
+      "facetime",
+      "google meet",
+      "microsoft teams",
+      "visioconférence",
+      "visio",
+      "appel vidéo"
+    ],
+    "apps": ["zoom-client", "org.jitsi.jitsi-meet", "teams-for-linux", "discord", "signal-desktop"]
+  },
+  {
+    "terms": ["visioconférence", "appel vidéo", "video call"],
+    "category": "Messaging & Calls",
+    "subcategory": "Calls & Video Meetings"
+  },
+  {
+    "terms": [
+      "password manager",
+      "passwords",
+      "1password",
+      "lastpass",
+      "gestionnaire de mots de passe",
+      "mots de passe"
+    ],
+    "apps": ["keepassxc", "bitwarden"]
+  },
+  {
+    "terms": ["mots de passe", "password manager", "2fa", "authenticator"],
+    "category": "Security",
+    "subcategory": "Passwords & Authentication"
+  },
+  {
+    "terms": ["vpn", "privacy", "vie privée", "confidentialité"],
+    "category": "Security",
+    "subcategory": "VPN & Privacy"
+  },
+  {
+    "terms": ["antivirus", "firewall", "pare-feu", "virus"],
+    "category": "Security",
+    "subcategory": "Firewall & Antivirus"
+  },
+  {
+    "terms": [
+      "cloud",
+      "dropbox",
+      "google drive",
+      "onedrive",
+      "icloud",
+      "sync files",
+      "synchronisation",
+      "stockage en ligne"
+    ],
+    "apps": [
+      "com.nextcloud.desktopclient.nextcloud",
+      "com.dropbox.Client.desktop",
+      "me.kozec.syncthingtk"
+    ]
+  },
+  {
+    "terms": ["stockage en ligne", "cloud", "synchronisation de fichiers"],
+    "category": "File Sharing & Downloads",
+    "subcategory": "Cloud Storage & Sync"
+  },
+  {
+    "terms": [
+      "backup",
+      "time machine",
+      "sauvegarde",
+      "sauvegarder mes fichiers",
+      "restore",
+      "snapshot"
+    ],
+    "apps": ["deb-debian:timeshift"]
+  },
+  {
+    "terms": ["sauvegarde", "backup", "partition", "usb", "clé usb", "disque dur"],
+    "category": "System Tools",
+    "subcategory": "Disks, Storage & Backup"
+  },
+  {
+    "terms": [
+      "bootable usb",
+      "usb installer",
+      "rufus",
+      "clé usb bootable",
+      "iso to usb",
+      "flash an iso"
+    ],
+    "apps": ["appimage:resin-io:etcher", "pacman-aur:ventoy", "com.system76.Popsicle"]
+  },
+  {
+    "terms": [
+      "task manager",
+      "gestionnaire des tâches",
+      "activity monitor",
+      "moniteur système",
+      "cpu usage",
+      "ram usage"
+    ],
+    "apps": ["mission-center", "net.nokyan.Resources", "htop", "btop"]
+  },
+  {
+    "terms": [
+      "cleaner",
+      "ccleaner",
+      "nettoyage",
+      "free up space",
+      "libérer de l'espace",
+      "disk space"
+    ],
+    "apps": ["org.bleachbit.BleachBit", "org.gnome.baobab"]
+  },
+  {
+    "terms": [
+      "remote desktop",
+      "teamviewer",
+      "anydesk",
+      "bureau à distance",
+      "prise en main à distance",
+      "rdp",
+      "vnc"
+    ],
+    "apps": [
+      "remmina",
+      "com.rustdesk.RustDesk",
+      "com.anydesk.Anydesk.desktop",
+      "pacman-aur:teamviewer"
+    ]
+  },
+  {
+    "terms": ["bureau à distance", "remote desktop", "ssh"],
+    "category": "Networking",
+    "subcategory": "Remote Access"
+  },
+  {
+    "terms": [
+      "virtual machine",
+      "virtualbox",
+      "vmware",
+      "parallels",
+      "machine virtuelle",
+      "run windows"
+    ],
+    "apps": ["gnome-boxes", "appimage:ivan-hc:VirtualBox-appimage"]
+  },
+  {
+    "terms": [
+      "windows apps",
+      "exe",
+      "run windows programs",
+      "programmes windows",
+      "logiciels windows"
+    ],
+    "apps": ["com.usebottles.bottles", "org.winehq.Wine"]
+  },
+  {
+    "terms": [
+      "windows games",
+      "epic games",
+      "gog",
+      "game launcher",
+      "jeux windows",
+      "lanceur de jeux"
+    ],
+    "apps": ["steam", "net.lutris.Lutris", "com.heroicgameslauncher.hgl", "com.usebottles.bottles"]
+  },
+  {
+    "terms": ["emulator", "émulateur", "retro games", "rétrogaming", "roms"],
+    "category": "Gaming Tools",
+    "subcategory": "Emulators"
+  },
+  {
+    "terms": ["minecraft"],
+    "apps": ["org.prismlauncher.PrismLauncher", "com.mojang.Minecraft"]
+  },
+  {
+    "terms": ["modélisation 3d", "3d modeling", "animation 3d"],
+    "apps": ["blender"]
+  },
+  {
+    "terms": ["cad", "autocad", "cao", "dessin technique", "solidworks", "fusion 360"],
+    "apps": ["freecad", "org.librecad.librecad"]
+  },
+  {
+    "terms": ["ebook", "e-book", "epub", "kindle", "livre numérique", "liseuse"],
+    "apps": ["calibre", "foliate"]
+  },
+  {
+    "terms": ["livres", "ebook", "epub", "bande dessinée"],
+    "category": "Books & Reference",
+    "subcategory": "E-book & Comic Readers"
+  },
+  {
+    "terms": [
+      "dictionary",
+      "translate",
+      "translator",
+      "dictionnaire",
+      "traduction",
+      "traducteur",
+      "google translate",
+      "deepl"
+    ],
+    "category": "Books & Reference",
+    "subcategory": "Dictionaries & Translation"
+  },
+  {
+    "terms": ["scanner", "scan a document", "numériser", "numérisation"],
+    "apps": ["org.gnome.SimpleScan"]
+  },
+  {
+    "terms": ["printer", "imprimante", "imprimer", "scanner"],
+    "category": "System Tools",
+    "subcategory": "Printers & Scanners"
+  },
+  {
+    "terms": ["weather", "météo", "news", "actualités", "rss", "flux rss"],
+    "category": "News & Weather"
+  },
+  {
+    "terms": ["maps", "gps", "google maps", "cartes", "itinéraire"],
+    "apps": ["steinbro-gnome-maps", "app.organicmaps.desktop", "marble"]
+  },
+  {
+    "terms": [
+      "accounting",
+      "budget",
+      "money",
+      "quicken",
+      "comptabilité",
+      "comptes",
+      "gestion de budget"
+    ],
+    "category": "Finance",
+    "subcategory": "Accounting & Budgeting"
+  },
+  {
+    "terms": [
+      "chatgpt",
+      "ai assistant",
+      "ai chat",
+      "llm",
+      "intelligence artificielle",
+      "assistant ia"
+    ],
+    "category": "AI",
+    "subcategory": "Assistants & Chat Clients"
+  },
+  {
+    "terms": ["local ai", "run ai locally", "llm", "ia locale"],
+    "apps": [
+      "ollama",
+      "com.jeffser.Alpaca",
+      "io.gpt4all.gpt4all",
+      "ai.lmstudio.lm-studio",
+      "jan-ai"
+    ]
+  },
+  {
+    "terms": ["kids", "children", "enfants", "learn", "learning", "apprendre", "école", "school"],
+    "category": "Educational"
+  },
+  {
+    "terms": ["learn", "learning", "study", "apprendre", "réviser", "cours", "flashcards"],
+    "category": "Education"
+  },
+  {
+    "terms": ["solitaire", "card games", "poker", "jeux de cartes"],
+    "category": "Board & Cards",
+    "subcategory": "Cards, Solitaire & Casino"
+  },
+  {
+    "terms": ["chess", "échecs"],
+    "category": "Board & Cards",
+    "subcategory": "Chess & Go"
+  },
+  {
+    "terms": ["sudoku", "tetris", "puzzle", "casse-tête", "jeux de réflexion", "mots croisés"],
+    "category": "Puzzle"
+  },
+  {
+    "terms": ["jeux de course", "racing games", "car games", "jeux de voiture"],
+    "category": "Racing"
+  },
+  {
+    "terms": ["jeux de tir", "fps", "shooting games"],
+    "category": "Shooter"
+  },
+  {
+    "terms": ["jeux de stratégie", "strategy games"],
+    "category": "Strategy"
+  },
+  {
+    "terms": ["jeux de rôle", "rpg"],
+    "category": "Role-Playing"
+  },
+  {
+    "terms": [
+      "software center",
+      "app store",
+      "logithèque",
+      "install apps",
+      "flatpak",
+      "permissions"
+    ],
+    "apps": ["com.github.tchx84.Flatseal", "io.github.flattool.Warehouse.desktop"]
+  },
+  {
+    "terms": ["themes", "wallpaper", "fond d'écran", "thèmes", "personnaliser", "customize"],
+    "category": "Desktop & Settings",
+    "subcategory": "Themes & Wallpapers"
+  }
+]

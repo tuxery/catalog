@@ -9,6 +9,11 @@ import { hasCacheFile, RESTRICTED_SOURCES } from "../src/sources/_shared/cache-p
 import { readSqldStats, startSqld, waitForSqld } from "./_sqld";
 import { readSourceTerms } from "../src/pipeline/source-terms";
 import { readHomeMustHave } from "../src/pipeline/home-must-have";
+import {
+  readSearchKeywords,
+  toSearchKeywordsConfig,
+  unknownSearchKeywordTargets,
+} from "../src/pipeline/search-keywords";
 import { tursoCredentials } from "./_turso-env";
 
 const DATASET_PATH = fileURLToPath(new URL("../dist/dataset.json", import.meta.url));
@@ -45,7 +50,7 @@ function describeReport(report: PublishReport): string {
   return (
     `${mode}: ${report.inserted} inserted, ${report.updated} updated, ` +
     `${report.deleted} deleted, ${report.unchanged} unchanged; ` +
-    `${report.searchRowsWritten} search rows, ` +
+    `${report.searchRowsWritten} search rows${report.searchIndexRebuilt ? " (index rebuilt)" : ""}, ` +
     `${report.metaWritten} meta rows written, ${report.metaDeleted} deleted` +
     (report.aliases
       ? `; id aliases: ${report.aliases.added} added, ${report.aliases.repointed} repointed, ` +
@@ -89,6 +94,7 @@ const dataset = {
   // publish, rebuilt dataset or not.
   sourceTerms: readSourceTerms(),
   mustHaveIds: readHomeMustHave(),
+  searchKeywords: toSearchKeywordsConfig(readSearchKeywords()),
 };
 
 // An id the dataset doesn't list (an app whose id changed, or that left
@@ -98,6 +104,14 @@ const unlistedMustHaves = dataset.mustHaveIds.filter((id) => !listedIds.has(id))
 if (unlistedMustHaves.length > 0) {
   console.warn(
     `config/home-must-have.json: not in this dataset, left out of the homepage row: ${unlistedMustHaves.join(", ")}`,
+  );
+}
+
+// The same for the search's extra words: a term pointing at nothing finds nothing.
+const unknownKeywordTargets = unknownSearchKeywordTargets(dataset.searchKeywords, dataset.apps);
+if (unknownKeywordTargets.length > 0) {
+  console.warn(
+    `config/search-keywords.json: not in this dataset, terms left out: ${unknownKeywordTargets.join(", ")}`,
   );
 }
 

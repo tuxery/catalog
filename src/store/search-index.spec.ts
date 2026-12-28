@@ -143,11 +143,34 @@ describe("computeSearchSuggest", () => {
       ["firefox", 99],
       ["c", 50],
     ]);
-    expect(computeSearchSuggest(apps, prominence)).toEqual([
-      ["firefox", "Firefox"],
-      ["c", "Calc"],
-      ["a", "notes"],
-    ]);
+    expect(computeSearchSuggest(apps, prominence).map(([id]) => id)).toEqual(["firefox", "c", "a"]);
     expect(computeSearchSuggest(apps, prominence, 2)).toHaveLength(2);
+  });
+
+  it("gives each app the label of where it sits, and the first ones their icon", () => {
+    const apps = [
+      app("firefox", { name: "Firefox", category: "Web Browsers", iconUrl: "https://x/f.png" }),
+      app("vlc", {
+        name: "VLC",
+        category: "Photo & Video",
+        subcategory: "Video Players & Media Centers",
+        iconUrl: "https://x/v.png",
+      }),
+      app("xz", { name: "xz", category: "To Classify" }),
+      app("gimp", { name: "GIMP", category: "Graphics & Design", iconUrl: "https://x/g.png" }),
+    ];
+    const prominence = new Map([
+      ["firefox", 99],
+      ["vlc", 98],
+      ["xz", 40],
+      ["gimp", 30],
+    ]);
+    expect(computeSearchSuggest(apps, prominence, 10, 3)).toEqual([
+      ["firefox", "Firefox", "Web Browsers", "https://x/f.png"],
+      ["vlc", "VLC", "Video Players & Media Centers", "https://x/v.png"],
+      ["xz", "xz", ""],
+      // Past the first three: no icon, whatever the app has.
+      ["gimp", "GIMP", "Graphics & Design"],
+    ]);
   });
 });

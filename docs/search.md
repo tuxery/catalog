@@ -7,12 +7,12 @@ what they read. Code: [`src/store/search-index.ts`](../src/store/search-index.ts
 
 ## What is published
 
-| Where                                                     | What                                                           | Read by `app` for                                                |
-| --------------------------------------------------------- | -------------------------------------------------------------- | ---------------------------------------------------------------- |
-| `apps.search_keywords`, copied to `apps_fts.keywords`     | words an app is found by beyond its name and short description | matching, and part of the score                                  |
-| `apps.search_prominence`, copied to `apps_fts.prominence` | how likely an app is the one meant, 0 to 100                   | most of the order                                                |
-| `meta.searchIndex`                                        | `{"version": 2}`: the index has the two columns above          | choosing the ranked query, or the previous one on an older store |
-| `meta.searchSuggest`                                      | the 4,000 most prominent apps as `[id, name]`, best first      | "did you mean" and suggestions while typing                      |
+| Where                                                     | What                                                                                                                                              | Read by `app` for                                                |
+| --------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------- |
+| `apps.search_keywords`, copied to `apps_fts.keywords`     | words an app is found by beyond its name and short description                                                                                    | matching, and part of the score                                  |
+| `apps.search_prominence`, copied to `apps_fts.prominence` | how likely an app is the one meant, 0 to 100                                                                                                      | most of the order                                                |
+| `meta.searchIndex`                                        | `{"version": 2}`: the index has the two columns above                                                                                             | choosing the ranked query, or the previous one on an older store |
+| `meta.searchSuggest`                                      | the 4,000 most prominent apps as `[id, name, label, icon]`, best first (`label`: the subcategory, else the category; `icon`: for the first 2,000) | "did you mean" and suggestions while typing                      |
 
 The names are pinned by `src/store/store-contract.json` (`searchIndex`,
 `searchSuggest`), like everything the two repositories share.

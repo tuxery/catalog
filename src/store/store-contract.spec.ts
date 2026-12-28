@@ -2,7 +2,12 @@ import { createClient } from "@libsql/client";
 import { describe, expect, it } from "vitest";
 import contract from "./store-contract.json";
 import { AGE_FILTERS, createTursoClient, type AppRecord } from "./turso-client";
-import { pickedKeyword, SEARCH_INDEX_VERSION, SEARCH_SUGGEST_SIZE } from "./search-index";
+import {
+  pickedKeyword,
+  SEARCH_INDEX_VERSION,
+  SEARCH_SUGGEST_ICONS,
+  SEARCH_SUGGEST_SIZE,
+} from "./search-index";
 
 // Pins what publish() writes to store-contract.json, the file `app`'s
 // catalog.ts is pinned to on its side (CI keeps the two copies equal).
@@ -90,11 +95,19 @@ describe("store contract (store-contract.json)", () => {
     );
   });
 
-  it("writes the best-known apps under the contract's key, as [id, name] pairs", async () => {
+  it("writes the best-known apps under the contract's key, with its fields in order", async () => {
     const meta = await publishedMeta();
-    const suggest = JSON.parse(meta.get(contract.searchSuggest.metaKey) ?? "null") as unknown[];
-    expect(suggest[0]).toEqual([expect.any(String), expect.any(String)]);
+    const suggest = JSON.parse(meta.get(contract.searchSuggest.metaKey) ?? "null") as unknown[][];
+    // id, name, label and, for an app with an icon near the top, that icon.
+    expect(contract.searchSuggest.fields).toEqual(["id", "name", "label", "icon"]);
+    expect(suggest[0]).toEqual([
+      expect.stringMatching(/^app-/),
+      expect.stringMatching(/^App /),
+      "Calculators & Converters",
+      expect.stringMatching(/^icon-/),
+    ]);
     expect(SEARCH_SUGGEST_SIZE).toBe(contract.searchSuggest.size);
+    expect(SEARCH_SUGGEST_ICONS).toBe(contract.searchSuggest.iconsFor);
   });
 
   it("writes every browse key in the contract's formats, with its unset filter", async () => {

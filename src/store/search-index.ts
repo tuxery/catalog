@@ -33,7 +33,7 @@ export const SEARCH_INDEX_VERSION = 2;
 /** `meta` key of the best-known apps' names, for "did you mean" and suggestions (pinned to store-contract.json's `searchSuggest`). */
 export const SEARCH_SUGGEST_META_KEY = "searchSuggest";
 
-/** How many apps `SEARCH_SUGGEST_META_KEY` lists: about 150 KB of JSON, 50 KB compressed. */
+/** How many apps `SEARCH_SUGGEST_META_KEY` lists. */
 export const SEARCH_SUGGEST_SIZE = 4000;
 
 /**
@@ -240,29 +240,45 @@ export interface SearchFields {
   prominence: number;
 }
 
+/** How many of them, from the top, also carry their icon: what a suggestion shows beside the name. Past that the list is only compared with typos. */
+export const SEARCH_SUGGEST_ICONS = 2000;
+
+/** One app of the list: id, name, the label of where it sits (subcategory, else category, else ""), and its icon when it is among the first `SEARCH_SUGGEST_ICONS` and has one. */
+export type SearchSuggestEntry = [string, string, string] | [string, string, string, string];
+
 /**
- * The best-known apps, most prominent first, as `[id, name]` pairs: what
- * `app` compares a search without result against ("firefx": did you mean
- * Firefox?) and what it suggests while somebody types. Among apps of the
- * same name (a few products share one) only the most prominent is kept.
+ * The best-known apps, most prominent first: what `app` compares a search
+ * without result against ("firefx": did you mean Firefox?) and what it
+ * suggests while somebody types, with an icon and a label for the ones most
+ * likely to be shown. Among apps of the same name (a few products share
+ * one) only the most prominent is kept.
  */
 export function computeSearchSuggest(
   apps: readonly AppRecord[],
   prominence: ReadonlyMap<string, number>,
   size: number = SEARCH_SUGGEST_SIZE,
-): Array<[string, string]> {
+  icons: number = SEARCH_SUGGEST_ICONS,
+): SearchSuggestEntry[] {
   const ranked = apps.map((app) => ({ app, score: prominence.get(app.id) ?? 0 }));
   // Stable across publishes: ties by id, never by the dataset's order. A
   // fresh array, sorted in place (toSorted() needs ES2023, see turso-client.ts).
   // eslint-disable-next-line unicorn/no-array-sort
   ranked.sort((a, b) => b.score - a.score || (a.app.id < b.app.id ? -1 : 1));
   const names = new Set<string>();
-  const out: Array<[string, string]> = [];
+  const out: SearchSuggestEntry[] = [];
   for (const { app } of ranked) {
     const key = app.name.toLowerCase();
     if (names.has(key)) continue;
     names.add(key);
-    out.push([app.id, app.name]);
+    const label =
+      app.category === undefined || app.category === UNCLASSIFIED_CATEGORY
+        ? ""
+        : (app.subcategory ?? app.category);
+    out.push(
+      out.length < icons && app.iconUrl !== undefined
+        ? [app.id, app.name, label, app.iconUrl]
+        : [app.id, app.name, label],
+    );
     if (out.length >= size) break;
   }
   return out;

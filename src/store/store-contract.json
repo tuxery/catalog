@@ -54,5 +54,10 @@
     "appsColumns": { "keywords": "search_keywords", "prominence": "search_prominence" },
     "pickedKeyword": "[{term}]"
   },
-  "searchSuggest": { "metaKey": "searchSuggest", "size": 4000 }
+  "searchSuggest": {
+    "metaKey": "searchSuggest",
+    "size": 4000,
+    "iconsFor": 2000,
+    "fields": ["id", "name", "label", "icon"]
+  }
 }

@@ -121,7 +121,7 @@ describe("createTursoClient", () => {
 
     const insertBatch = batch.mock.calls[0]?.[0] as { args: unknown[] }[];
     const args = insertBatch[0]?.args;
-    expect(args?.slice(-8)).toEqual([
+    expect(args?.slice(-10, -2)).toEqual([
       JSON.stringify(companions),
       JSON.stringify({ plugin: 1 }),
       JSON.stringify(relations),
@@ -435,11 +435,14 @@ describe("createTursoClient", () => {
     const fill = statements.findIndex((sql) => sql.includes("INSERT INTO apps_fts_next ("));
     const optimize = statements.findIndex((sql) => sql.includes("VALUES ('optimize')"));
     expect(statements[create]).toContain("fts5(id, name, short_description");
-    expect(statements[create]).toContain("tokenize='trigram'");
+    expect(statements[create]).toContain("keywords, prominence UNINDEXED");
+    expect(statements[create]).toContain("tokenize='trigram remove_diacritics 1'");
     expect(statements[create]).toContain("detail='full'");
     expect(statements[fill]).toContain("FROM apps_next");
     // apps' own rowids, so an incremental publish finds a search row by rowid.
-    expect(statements[fill]).toContain("SELECT rowid, id, name, short_description");
+    expect(statements[fill]).toContain(
+      "SELECT rowid, id, name, short_description, search_keywords, search_prominence",
+    );
     expect(create).toBeLessThan(fill);
     expect(fill).toBeLessThan(optimize);
 

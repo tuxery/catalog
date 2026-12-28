@@ -1,0 +1,77 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "anyOf": [
+      {
+        "type": "object",
+        "properties": {
+          "terms": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 3,
+              "pattern": "^[^|]+$"
+            },
+            "description": "Words or short phrases people type that neither the apps' names nor their descriptions contain: a product they know from another system (`photoshop`), an everyday word (`spreadsheet`), a word in another language (`navigateur`). Three characters at least: the search can't look up less."
+          },
+          "apps": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1
+            },
+            "description": "Ids of the apps to find with these terms (`CatalogApp.id`, the last part of the /app/<id>/ url). Keep it to the few apps somebody typing the term would want: every app listed ranks by its own prominence."
+          },
+          "note": {
+            "description": "Why these terms lead here, when it isn't obvious. Never published.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "terms",
+          "apps"
+        ],
+        "additionalProperties": false
+      },
+      {
+        "type": "object",
+        "properties": {
+          "terms": {
+            "minItems": 1,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 3,
+              "pattern": "^[^|]+$"
+            },
+            "description": "Words or short phrases people type that neither the apps' names nor their descriptions contain: a product they know from another system (`photoshop`), an everyday word (`spreadsheet`), a word in another language (`navigateur`). Three characters at least: the search can't look up less."
+          },
+          "category": {
+            "type": "string",
+            "minLength": 1,
+            "description": "A category label: every app in it gets the terms."
+          },
+          "subcategory": {
+            "description": "Narrows `category` to one of its subcategories, by its label.",
+            "type": "string",
+            "minLength": 1
+          },
+          "note": {
+            "description": "Why these terms lead here, when it isn't obvious. Never published.",
+            "type": "string"
+          }
+        },
+        "required": [
+          "terms",
+          "category"
+        ],
+        "additionalProperties": false
+      }
+    ]
+  },
+  "title": "Store: extra words apps are found by",
+  "description": "Words the search should also find apps by, on top of their name, description, category, subcategory, developer and package names (which are indexed without being listed here). Published in each app's `search_keywords`; an app id, category or subcategory the dataset doesn't have is left out (`pnpm seed` names it)."
+}

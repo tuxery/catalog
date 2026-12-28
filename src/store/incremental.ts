@@ -2,6 +2,7 @@ import { createHash } from "node:crypto";
 import { chunk } from "helpers4/array";
 import type { Client, InStatement, Row } from "@libsql/client";
 import { updateAliases, type AliasReport } from "./id-aliases";
+import { appsFtsSql, FTS_COLUMNS, FTS_COLUMNS_FROM_APPS } from "./search-index";
 
 // Incremental publish: write only what changed since the live dataset,
 // instead of rebuilding `apps`, its search index and its 15 indexes from
@@ -23,7 +24,7 @@ import { updateAliases, type AliasReport } from "./id-aliases";
 //   is compared instead (~1 row read per app, the read quota is 50x the
 //   write one).
 // - `ftsRowidsAligned`: the search index's rowids are `apps`' own, so one
-//   app's search row is found by rowid (see turso-client.ts' APPS_FTS_SQL).
+//   app's search row is found by rowid (see search-index.ts' `appsFtsSql`).
 
 /** Prefix of the `meta` rows holding the row hashes. */
 const ROW_HASHES_PREFIX = "rowHashes:";
@@ -139,8 +140,10 @@ export interface PublishReport {
   updated: number;
   deleted: number;
   unchanged: number;
-  /** Search rows rewritten (an app's name or short description changed, or it came or went). */
+  /** Search rows rewritten (an app's name, short description, keywords or prominence changed, or it came or went), or every row when the index was rebuilt. */
   searchRowsWritten: number;
+  /** The search index had another layout than this code's and was rebuilt from `apps` (see `rebuildSearchIndex`). */
+  searchIndexRebuilt?: boolean;
   /** Columns added in place before the publish (see `inspectLiveStore`). */
   addedColumns?: string[];
   metaWritten: number;
@@ -219,11 +222,44 @@ export type LiveStore =
       trustHashes: boolean;
       /** Columns this code has and the live table lacks, as `[name, SQL type]`: added in place before the publish. */
       addColumns: Array<[string, string]>;
+      /** The live search index doesn't have this code's columns or tokenizer: rebuilt from `apps` once its rows are written. */
+      rebuildSearch: boolean;
     }
   | { ok: false; reason: string };
 
 function normalizeSql(sql: string): string {
   return sql.replaceAll(/\s+/g, " ").trim().toLowerCase();
+}
+
+/** A virtual table's definition without its name (SQLite rewrites and quotes it on a rename): `using fts5(...)`. */
+function virtualTableDefinition(sql: string): string {
+  const normalized = normalizeSql(sql);
+  return normalized.slice(Math.max(0, normalized.indexOf(" using ")));
+}
+
+/**
+ * Builds the search index again from `apps`, under this code's layout, and
+ * swaps it in: one `INSERT ... SELECT` on the server, one row written per
+ * app, where a full publish rewrites `apps` and its indexes too (~17 per
+ * app). For a change of the index alone (a column, the tokenizer). Readers
+ * keep the previous index until the rename, an atomic step.
+ */
+export async function rebuildSearchIndex(db: Client): Promise<void> {
+  await db.execute(`DROP TABLE IF EXISTS apps_fts_old`);
+  await db.execute(`DROP TABLE IF EXISTS apps_fts_next`);
+  await db.execute(appsFtsSql("apps_fts_next"));
+  await db.execute(
+    `INSERT INTO apps_fts_next (rowid, ${FTS_COLUMNS}) SELECT rowid, ${FTS_COLUMNS_FROM_APPS} FROM apps`,
+  );
+  await db.execute(`INSERT INTO apps_fts_next (apps_fts_next) VALUES ('optimize')`);
+  await db.batch(
+    [
+      { sql: `ALTER TABLE apps_fts RENAME TO apps_fts_old` },
+      { sql: `ALTER TABLE apps_fts_next RENAME TO apps_fts` },
+      { sql: `DROP TABLE IF EXISTS apps_fts_old` },
+    ],
+    "write",
+  );
 }
 
 async function metaValue(db: Client, key: string): Promise<string | undefined> {
@@ -245,6 +281,8 @@ export async function inspectLiveStore(
   indexesSql: readonly string[],
   /** Nullable columns (name to SQL type) that may be added in place; any other missing column needs a full publish. */
   addable: ReadonlyMap<string, string> = new Map(),
+  /** The search index as this code builds it; another live definition is rebuilt from `apps`, not a reason for a full publish. */
+  ftsSql: string = appsFtsSql("apps_fts"),
 ): Promise<LiveStore> {
   const tables = await db.execute(
     `SELECT name FROM sqlite_master WHERE type = 'table' AND name IN ('apps', 'apps_fts', 'meta')`,
@@ -277,7 +315,14 @@ export async function inspectLiveStore(
     return { ok: false, reason: "the apps indexes differ from this code's" };
   }
 
-  if ((await metaValue(db, FTS_ROWIDS_ALIGNED_KEY)) === undefined) {
+  const liveFts = await db.execute(
+    `SELECT sql FROM sqlite_master WHERE type = 'table' AND name = 'apps_fts'`,
+  );
+  const rebuildSearch =
+    virtualTableDefinition(String(liveFts.rows[0]?.sql ?? "")) !== virtualTableDefinition(ftsSql);
+
+  // A rebuilt index takes `apps`' rowids: nothing to check.
+  if (!rebuildSearch && (await metaValue(db, FTS_ROWIDS_ALIGNED_KEY)) === undefined) {
     // A store published before this module: its search index was filled
     // from `apps_next` in rowid order, so its rowids should already match.
     // Checked once, then recorded by `endPublish`.
@@ -304,6 +349,7 @@ export async function inspectLiveStore(
     generation: typeof generation === "string" ? generation : undefined,
     trustHashes: inProgress === undefined,
     addColumns,
+    rebuildSearch,
   };
 }
 
@@ -335,8 +381,13 @@ export async function publishIncremental(
   live: Extract<LiveStore, { ok: true }>,
 ): Promise<PublishReport> {
   const { columns, rows } = input;
-  const nameIndex = columns.indexOf("name");
-  const descriptionIndex = columns.indexOf("short_description");
+  // The `apps` columns copied into the search index, in FTS_COLUMNS' order after `id`.
+  const searchColumns = FTS_COLUMNS_FROM_APPS.split(", ").slice(1);
+  const searchIndexes = searchColumns.map((column) => columns.indexOf(column));
+  const searchAssignments = FTS_COLUMNS.split(", ")
+    .slice(1)
+    .map((column) => `${column} = ?`)
+    .join(", ");
   const report: PublishReport = {
     mode: "incremental",
     inserted: 0,
@@ -393,11 +444,12 @@ export async function publishIncremental(
       sql: `UPDATE apps SET ${changed.map(([column]) => `${column} = ?`).join(", ")} WHERE id = ?`,
       args: [...changed.map(([, value]) => value), id] as never[],
     });
-    if (changed.some(([column]) => column === "name" || column === "short_description")) {
+    // A search index about to be rebuilt from `apps` takes no write of its own.
+    if (!live.rebuildSearch && changed.some(([column]) => searchColumns.includes(column))) {
       report.searchRowsWritten += 1;
       statements.push({
-        sql: `UPDATE apps_fts SET name = ?, short_description = ? WHERE rowid = ?`,
-        args: [wanted[nameIndex], wanted[descriptionIndex], liveRow.row_id] as never[],
+        sql: `UPDATE apps_fts SET ${searchAssignments} WHERE rowid = ?`,
+        args: [...searchIndexes.map((index) => wanted[index]), liveRow.row_id] as never[],
       });
     }
   };
@@ -451,38 +503,46 @@ export async function publishIncremental(
 
   for (const id of vanishedIds) {
     report.deleted += 1;
-    report.searchRowsWritten += 1;
     touchedBuckets.add(bucketOf(id));
-    statements.push(
-      {
+    if (!live.rebuildSearch) {
+      report.searchRowsWritten += 1;
+      statements.push({
         sql: `DELETE FROM apps_fts WHERE rowid = (SELECT rowid FROM apps WHERE id = ?)`,
         args: [id],
-      },
-      { sql: `DELETE FROM apps WHERE id = ?`, args: [id] },
-    );
+      });
+    }
+    statements.push({ sql: `DELETE FROM apps WHERE id = ?`, args: [id] });
   }
 
   for (const [id, row] of rows) {
     if (liveIds.has(id)) continue;
     report.inserted += 1;
-    report.searchRowsWritten += 1;
     touchedBuckets.add(bucketOf(id));
-    statements.push(
-      {
-        sql: `INSERT INTO apps (${columns.join(", ")}) VALUES (${columns.map(() => "?").join(", ")})`,
-        args: row as never[],
-      },
-      {
-        sql: `INSERT INTO apps_fts (rowid, id, name, short_description)
-              SELECT rowid, id, name, short_description FROM apps WHERE id = ?`,
+    statements.push({
+      sql: `INSERT INTO apps (${columns.join(", ")}) VALUES (${columns.map(() => "?").join(", ")})`,
+      args: row as never[],
+    });
+    if (!live.rebuildSearch) {
+      report.searchRowsWritten += 1;
+      statements.push({
+        sql: `INSERT INTO apps_fts (rowid, ${FTS_COLUMNS})
+              SELECT rowid, ${FTS_COLUMNS_FROM_APPS} FROM apps WHERE id = ?`,
         args: [id],
-      },
-    );
+      });
+    }
   }
 
   for (const part of chunk(statements, WRITE_BATCH_SIZE)) {
     // eslint-disable-next-line no-await-in-loop
     await db.batch(part, "write");
+  }
+
+  // After the rows it is built from, before the `meta` row telling `app`
+  // which layout the index has.
+  if (live.rebuildSearch) {
+    await rebuildSearchIndex(db);
+    report.searchRowsWritten = rows.size;
+    report.searchIndexRebuilt = true;
   }
 
   // `meta`: rewrite what changed, delete what the new dataset no longer

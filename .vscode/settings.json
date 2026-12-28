@@ -57,6 +57,10 @@
       "url": "./src/pipeline/home-must-have.schema.json"
     },
     {
+      "fileMatch": ["/config/search-keywords.json"],
+      "url": "./src/pipeline/search-keywords.schema.json"
+    },
+    {
       "fileMatch": ["/config/enrich-compat-warnings.json"],
       "url": "./src/curator/enrich/enrich-compat-warnings.schema.json"
     },

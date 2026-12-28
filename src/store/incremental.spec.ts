@@ -51,7 +51,9 @@ async function snapshot(db: Client) {
     Object.fromEntries(Object.entries(row)),
   );
   const search = (
-    await db.execute(`SELECT id, name, short_description FROM apps_fts ORDER BY id`)
+    await db.execute(
+      `SELECT id, name, short_description, keywords, prominence FROM apps_fts ORDER BY id`,
+    )
   ).rows.map((row) => Object.fromEntries(Object.entries(row)));
   const generation = JSON.parse(
     String((await db.execute(`SELECT value FROM meta WHERE key = 'browseKeys'`)).rows[0]?.value),
@@ -112,8 +114,8 @@ describe("incremental publish", () => {
       updated: 2,
       deleted: 1,
       unchanged: 0,
-      // a renamed, b gone, d new; c's popularity isn't searchable
-      searchRowsWritten: 3,
+      // a renamed, b gone, d new, and c's popularity moves its prominence
+      searchRowsWritten: 4,
     });
     expect(await snapshot(db)).toEqual(await fullPublishOf(AFTER));
     expect(await searchRowidsAligned(db)).toBe(true);
@@ -273,6 +275,63 @@ describe("incremental publish", () => {
 
     expect(report.mode).toBe("incremental");
     expect(await snapshot(db)).toEqual(await fullPublishOf(AFTER));
+  });
+
+  it("brings a store of search index version 1 up to date in place: two columns added, the index rebuilt from apps", async () => {
+    const db = memoryDb();
+    const client = createTursoClient({ url: "file::memory:" }, db);
+    await client.publish(BEFORE);
+    // The store as the code before the ranked search left it.
+    await db.execute(`ALTER TABLE apps DROP COLUMN search_keywords`);
+    await db.execute(`ALTER TABLE apps DROP COLUMN search_prominence`);
+    await db.execute(`DROP TABLE apps_fts`);
+    await db.execute(
+      `CREATE VIRTUAL TABLE apps_fts USING fts5(id, name, short_description, tokenize='trigram', detail='full')`,
+    );
+    await db.execute(
+      `INSERT INTO apps_fts (rowid, id, name, short_description) SELECT rowid, id, name, short_description FROM apps`,
+    );
+    await db.execute(`DELETE FROM meta WHERE key = 'searchIndex'`);
+
+    const report = await client.publish(AFTER);
+
+    expect(report).toMatchObject({
+      mode: "incremental",
+      addedColumns: ["search_keywords", "search_prominence"],
+      searchIndexRebuilt: true,
+      searchRowsWritten: AFTER.apps.length,
+      inserted: 1,
+      deleted: 1,
+    });
+    expect(await snapshot(db)).toEqual(await fullPublishOf(AFTER));
+    expect(await searchRowidsAligned(db)).toBe(true);
+    // The index's new layout is announced to `app` once it is there.
+    const version = await db.execute(`SELECT value FROM meta WHERE key = 'searchIndex'`);
+    expect(JSON.parse(String(version.rows[0]?.value))).toEqual({ version: 2 });
+  });
+
+  it("rebuilds only the search index when its layout alone differs", async () => {
+    const db = memoryDb();
+    const client = createTursoClient({ url: "file::memory:" }, db);
+    await client.publish(BEFORE);
+    await db.execute(`DROP TABLE apps_fts`);
+    await db.execute(
+      `CREATE VIRTUAL TABLE apps_fts USING fts5(id, name, short_description, keywords, prominence UNINDEXED, tokenize='trigram', detail='full')`,
+    );
+
+    const report = await client.publish(BEFORE);
+
+    expect(report).toMatchObject({
+      mode: "incremental",
+      searchIndexRebuilt: true,
+      updated: 0,
+      unchanged: BEFORE.apps.length,
+    });
+    expect(await snapshot(db)).toEqual(await fullPublishOf(BEFORE));
+    // Diacritics are ignored again: the tokenizer is this code's.
+    await db.execute(`UPDATE apps_fts SET name = 'Éditeur' WHERE id = 'a'`);
+    const found = await db.execute(`SELECT id FROM apps_fts WHERE apps_fts MATCH '"editeur"'`);
+    expect(found.rows.map((row) => row.id)).toEqual(["a"]);
   });
 
   it("falls back to a full publish when the live schema isn't this code's", async () => {

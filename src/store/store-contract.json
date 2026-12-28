@@ -58,6 +58,6 @@
     "metaKey": "searchSuggest",
     "size": 4000,
     "iconsFor": 2000,
-    "fields": ["id", "name", "label", "icon"]
+    "fields": ["id", "name", "label", "icon", "terms"]
   }
 }

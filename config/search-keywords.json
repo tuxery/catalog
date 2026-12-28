@@ -23,7 +23,7 @@
     "note": "Chromium is what Chrome is built on: neither its name nor its description says \"chrome\"."
   },
   {
-    "terms": ["internet explorer", "safari", "edge"],
+    "terms": ["internet explorer", "safari"],
     "apps": ["firefox", "chromium", "com.google.Chrome", "brave", "com.microsoft.Edge"]
   },
   {

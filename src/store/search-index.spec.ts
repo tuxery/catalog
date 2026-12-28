@@ -144,7 +144,7 @@ describe("computeSearchSuggest", () => {
       ["c", 50],
     ]);
     expect(computeSearchSuggest(apps, prominence).map(([id]) => id)).toEqual(["firefox", "c", "a"]);
-    expect(computeSearchSuggest(apps, prominence, 2)).toHaveLength(2);
+    expect(computeSearchSuggest(apps, prominence, { size: 2 })).toHaveLength(2);
   });
 
   it("gives each app the label of where it sits, and the first ones their icon", () => {
@@ -165,12 +165,35 @@ describe("computeSearchSuggest", () => {
       ["xz", 40],
       ["gimp", 30],
     ]);
-    expect(computeSearchSuggest(apps, prominence, 10, 3)).toEqual([
+    expect(computeSearchSuggest(apps, prominence, { size: 10, icons: 3 })).toEqual([
       ["firefox", "Firefox", "Web Browsers", "https://x/f.png"],
       ["vlc", "VLC", "Video Players & Media Centers", "https://x/v.png"],
       ["xz", "xz", ""],
       // Past the first three: no icon, whatever the app has.
       ["gimp", "GIMP", "Graphics & Design"],
+    ]);
+  });
+
+  it("gives an app the terms picked for it, after its icon or an empty one", () => {
+    const apps = [
+      app("firefox", { name: "Firefox", category: "Web Browsers", iconUrl: "https://x/f.png" }),
+      app("gimp", { name: "GIMP", category: "Graphics & Design" }),
+      app("vlc", { name: "VLC", iconUrl: "https://x/v.png" }),
+    ];
+    const prominence = new Map([
+      ["firefox", 99],
+      ["gimp", 90],
+      ["vlc", 80],
+    ]);
+    const pickedTerms = {
+      firefox: ["browser", "navigateur", "browser"],
+      gimp: ["photoshop"],
+      missing: ["never listed"],
+    };
+    expect(computeSearchSuggest(apps, prominence, { pickedTerms })).toEqual([
+      ["firefox", "Firefox", "Web Browsers", "https://x/f.png", ["browser", "navigateur"]],
+      ["gimp", "GIMP", "Graphics & Design", "", ["photoshop"]],
+      ["vlc", "VLC", "", "https://x/v.png"],
     ]);
   });
 });

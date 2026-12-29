@@ -9,6 +9,7 @@ import type { ProjectLinks } from "../types";
  */
 export interface AppImageCacheEntry {
   name: string;
+  /** Plain text (the repo's own line), or the `<p>`/`<ul>` markup of the app's AppStream file: `normalize.ts` flattens it. */
   description: string;
   /** GitHub "owner/repo" that publishes the AppImage on its Releases page. */
   repo: string;
@@ -17,7 +18,7 @@ export interface AppImageCacheEntry {
   iconFilename?: string;
   /** The first feed icon as a fetchable URL on `appimage.github.io/database`. */
   iconUrl?: string;
-  /** Feed screenshots as fetchable URLs on `appimage.github.io/database`, in feed order. */
+  /** Feed screenshots as fetchable URLs, on `appimage.github.io/database` or where the app's AppStream file links to, in feed order. */
   screenshots?: string[];
   /** The feed's `license`, as the repo's SPDX id or `NOASSERTION`. */
   license?: string;

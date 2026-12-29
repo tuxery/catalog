@@ -36,6 +36,17 @@ describe("mapItems", () => {
     ]);
   });
 
+  it("keeps a screenshot that is already a full URL", () => {
+    const [mapped] = mapItems([
+      {
+        name: "Glint",
+        links: [{ type: "GitHub", url: "orphytype/glint" }],
+        screenshots: ["https://example.org/glint.png"],
+      },
+    ]);
+    expect(mapped?.screenshots).toEqual(["https://example.org/glint.png"]);
+  });
+
   it("drops items with no GitHub link", () => {
     const items = [
       {

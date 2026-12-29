@@ -6446,5 +6446,24 @@
       }
     ],
     "reason": "The snap is Amanbig's Docker and Podman manager; geek-fun's DocKit is a client for Elasticsearch and OpenSearch. Found reviewing the wider GitHub search's merges (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "dol-git"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "dol"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "dol-bin"
+      }
+    ],
+    "reason": "The AUR's dol-git is the adult game Degrees of Lewdity; dol and dol-bin are netmute/dol, a command that detects dark mode. 2026-12-29."
   }
 ]

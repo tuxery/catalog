@@ -7256,5 +7256,18 @@
       }
     ],
     "reason": "The same app under the same name and description; AppImageHub gives no repository, so the automatic tier (group.ts, 2g) can't tell. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "degrees-of-lewdity"
+    },
+    "sources": [
+      {
+        "source": "pacman-aur",
+        "appId": "dol-git"
+      }
+    ],
+    "reason": "The AUR's dol-git is Degrees of Lewdity (vrelnir.blogspot.com), under its initials. 2026-12-29."
   }
 ]

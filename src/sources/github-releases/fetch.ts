@@ -1,254 +1,235 @@
-import { parallel } from "helpers4/promise";
-import { fetchOrThrow, withUserAgent } from "../_shared/http";
-import { writeMetadata } from "../_shared/metadata";
-import { writeNdjson } from "../_shared/ndjson";
+import { writeMetadata, readMetadata } from "../_shared/metadata";
+import { readNdjson, writeNdjson } from "../_shared/ndjson";
+import { postQuery, queryBatch, RateLimitedError, type PostQuery } from "../github-stars/fetch";
+import { isAppImageRepack, linuxFiles } from "./linux-files";
+import {
+  EARLIEST_REPO_DATE,
+  nextDate,
+  REPO_SELECTION,
+  searchPages,
+  searchRanges,
+  type FetchPage,
+  type RepoNode,
+} from "./search";
 import type { GithubReleasesCacheEntry, GithubReleasesFetchMetadata } from "./types";
 
-// Scoped (2026-08-24) via the "GitHub Releases connector" card on the
-// Tuxery GitHub Project: no catalog of "Linux desktop apps on GitHub"
-// exists, so this discovers candidates via GitHub's own topic search
-// rather than attempting exhaustive crawling — 1,240 repos tagged
-// `linux-app` at scoping time (GitHub's search API caps actual
-// pagination at 1,000), spot-checked as mostly real desktop apps. A real
-// tagged Release is the quality gate on top: necessary (nothing to
-// install otherwise) but not sufficient on its own — some repos with the
-// topic and a Release are packaging tooling, not apps a user would
-// launch (AppImageKit itself, found during scoping). Left to the same
-// filter/filter-exclude.json pipeline every other source already goes
-// through, not a bespoke precision filter here — same "ingest broadly,
-// let the shared curator pipeline sort it out" pattern as every other
-// connector.
-const SEARCH_URL = "https://api.github.com/search/repositories";
-const PER_PAGE = 100;
-// GitHub's search API hard-caps actual results at 1,000 regardless of
-// `total_count` — stop paginating once reached rather than requesting a
-// page guaranteed to 422.
-const MAX_RESULTS = 1000;
-
-// GITHUB_TOKEN is what CI injects; GH_TOKEN (the devcontainer's gh CLI
-// token) is the local fallback — unauthenticated search hits its rate
-// limit before finishing (a local refresh failed that way, 2026-09-25).
-const GITHUB_TOKEN = process.env.GITHUB_TOKEN ?? process.env.GH_TOKEN;
-
-// GitHub's search endpoint has its own, much stricter rate limit (30
-// req/min authenticated) than the core API (5,000/hr) — 10 pages for
-// 1,000 results stays comfortably under it either way.
-const LOOKUP_CONCURRENCY = 20;
-
-// The `topic:linux-app` search alone was silently truncating real results:
-// verified live 2026-09-04, `total_count` is 1,278 against the connector's
-// then-hard 1,000-result cap — 278 real repos permanently unreachable.
-// GitHub has no offset-based pagination past 1,000 for any single query,
-// but a query scoped with `created:<from>..<to>` reports its own
-// `total_count`, so a range that itself exceeds 1,000 can be bisected on
-// creation date into two ranges, each independently re-queried, which is
-// "adaptive deepening to route around a hard result cap" on a date range.
-// `MAX_BISECTION_DEPTH` is a circuit breaker (2^6
-// = 64 leaf ranges), not an expected ceiling — real growth from 1,278
-// repos needs at most one or two splits for a long while yet.
-const MAX_BISECTION_DEPTH = 6;
-// GitHub itself launched 2008-04-10; any date safely before that works as
-// a lower bound. `created:` is inclusive on both ends, so bisected ranges
-// must be adjacent, non-overlapping days (see `nextDate` below).
-const EARLIEST_POSSIBLE_REPO_DATE = "2007-01-01";
-
-function authHeaders(): Record<string, string> {
-  const headers: Record<string, string> = { Accept: "application/vnd.github+json" };
-  if (GITHUB_TOKEN) headers.Authorization = `Bearer ${GITHUB_TOKEN}`;
-  return headers;
-}
-
-interface RawRepo {
-  name?: string;
-  full_name?: string;
-  description?: string | null;
-  html_url?: string;
-  stargazers_count?: number;
-  archived?: boolean;
-  license?: { spdx_id?: string | null } | null;
-  topics?: string[];
-  pushed_at?: string;
-}
-
-interface RawSearchResponse {
-  items?: RawRepo[];
-  total_count?: number;
-}
-
-export interface RawRelease {
-  tag_name?: string;
-  published_at?: string;
-  html_url?: string;
-}
-
-export interface SearchPage {
-  items: RawRepo[];
-  totalCount: number;
-}
-
-async function fetchSearchPage(from: string, to: string, page: number): Promise<SearchPage> {
-  const q = `topic:linux-app archived:false created:${from}..${to}`;
-  const url = `${SEARCH_URL}?q=${encodeURIComponent(q)}&sort=stars&order=desc&per_page=${PER_PAGE}&page=${page}`;
-  const response = await fetchOrThrow(url, "GitHub topic search", { headers: authHeaders() });
-  const body = (await response.json()) as RawSearchResponse;
-  return { items: body.items ?? [], totalCount: body.total_count ?? 0 };
-}
-
-/** The day exactly halfway between `from` and `to` (both `YYYY-MM-DD`), rounding down. Pure. */
-export function midDate(from: string, to: string): string {
-  const fromMs = Date.parse(from);
-  const toMs = Date.parse(to);
-  return new Date(fromMs + Math.floor((toMs - fromMs) / 2)).toISOString().slice(0, 10);
-}
-
-/** The day immediately after `date` (`YYYY-MM-DD`) — keeps bisected ranges adjacent and non-overlapping, since `created:` is inclusive on both ends. Pure. */
-export function nextDate(date: string): string {
-  return new Date(Date.parse(date) + 24 * 60 * 60 * 1000).toISOString().slice(0, 10);
-}
-
-/**
- * Pages through one `created:<from>..<to>` range, `PER_PAGE` at a time,
- * up to `MAX_RESULTS` — GitHub's search API rejects a page beyond what
- * its 1,000-result cap allows with a 422, so this stops requesting once
- * that cap is reached rather than looping until an empty page. Assumes
- * the range's own `total_count` already fits under `MAX_RESULTS` —
- * `searchDateRange` below is what decides that.
- */
-async function paginateRange(
-  from: string,
-  to: string,
-  firstPage: SearchPage,
-  fetchPage: (from: string, to: string, page: number) => Promise<SearchPage>,
-): Promise<RawRepo[]> {
-  const repos = [...firstPage.items];
-
-  for (let page = 2; repos.length < firstPage.totalCount && repos.length < MAX_RESULTS; page++) {
-    // eslint-disable-next-line no-await-in-loop
-    const next = await fetchPage(from, to, page);
-    if (next.items.length === 0) break;
-    repos.push(...next.items);
-    if (next.items.length < PER_PAGE) break;
-  }
-
-  return repos.slice(0, MAX_RESULTS);
-}
-
-/**
- * Searches one `created:<from>..<to>` date range for the `linux-app`
- * topic, recursively bisecting it on creation date whenever its own
- * `total_count` exceeds `MAX_RESULTS` — see this file's header comment
- * on why a single unbounded query silently truncates. `depth` bounds the
- * recursion (`MAX_BISECTION_DEPTH`, a circuit breaker) rather than
- * splitting forever against a pathological response. Sequential, not
- * parallel, across the two bisected halves — deliberately conservative
- * against the search endpoint's own stricter (30 req/min) rate limit,
- * since real-world depth is shallow (one or two splits) and this isn't
- * the connector's time-critical half anyway (per-repo Release lookups
- * dominate runtime). Pure aside from the injected `fetchPage` call, so
- * the bisection logic itself is testable without a real network
- * dependency.
- */
-export async function searchDateRange(
-  from: string,
-  to: string,
-  fetchPage: (from: string, to: string, page: number) => Promise<SearchPage>,
-  depth = 0,
-): Promise<RawRepo[]> {
-  const firstPage = await fetchPage(from, to, 1);
-
-  if (firstPage.totalCount <= MAX_RESULTS || depth >= MAX_BISECTION_DEPTH || from === to) {
-    return paginateRange(from, to, firstPage, fetchPage);
-  }
-
-  const mid = midDate(from, to);
-  const left = await searchDateRange(from, mid, fetchPage, depth + 1);
-  const right = await searchDateRange(nextDate(mid), to, fetchPage, depth + 1);
-  return [...left, ...right];
-}
-
-async function searchRepos(): Promise<RawRepo[]> {
-  const today = new Date().toISOString().slice(0, 10);
-  return searchDateRange(EARLIEST_POSSIBLE_REPO_DATE, today, fetchSearchPage);
-}
-
-/**
- * One repo's latest Release, when it has one — `undefined` for a repo
- * with no Release at all (continuous-build-only, or a shell-installer
- * project like winapps — see this connector's scoping notes) or on any
- * non-2xx response, not just a 404: an ambiguous failure should drop
- * this one repo, not crash the whole fetch.
- */
-async function lookupLatestRelease(repo: string): Promise<RawRelease | undefined> {
-  const response = await fetch(
-    `https://api.github.com/repos/${repo}/releases/latest`,
-    withUserAgent({
-      headers: authHeaders(),
-    }),
-  );
-  if (!response.ok) return undefined;
-  return (await response.json()) as RawRelease;
-}
+// No catalog of "Linux apps on GitHub" exists, so this finds candidates
+// with four searches and keeps the ones with a real Release. Measured
+// 2026-12-29, see docs/sources.md for the figures behind each threshold.
+const GRAPHQL_URL = "https://api.github.com/graphql";
+const LINUX_APP_TOPIC = "linux-app";
+const SEARCHES = [
+  `topic:${LINUX_APP_TOPIC}`,
+  "appimage in:readme stars:>=200",
+  "topic:appimage stars:>=20",
+];
+// Popular repos that ship a Linux file without saying so in their README
+// or topics. Too many for one weekly run (22,199 on 2026-12-29): each run
+// reads some, by creation date, from where the previous one stopped.
+const SWEEP_MIN_STARS = 2000;
+const SWEEP_MAX_PAGES = 110;
+const YEAR_MS = 365 * 24 * 60 * 60 * 1000;
+const LOOKUP_BATCH_SIZE = 25;
 
 /** GitHub's detected SPDX id; `NOASSERTION` ("Other") says nothing. Pure. */
-export function repoLicense(license: RawRepo["license"]): string | undefined {
-  const id = license?.spdx_id?.trim();
+export function repoLicense(license: RepoNode["licenseInfo"]): string | undefined {
+  const id = license?.spdxId?.trim();
   return id && id !== "NOASSERTION" ? id : undefined;
 }
 
 /**
- * Resolves every repo's latest Release, `concurrency` at a time — same
- * bounded-worker-pool shape as `appimage/fetch.ts`'s `resolveEntries`
- * (a plain `Promise.all` over up to 1,000 repos would fire every request
- * at once). Drops repos with no Release.
+ * The cache row of one repository, or `undefined` when it isn't an app to
+ * list: archived, a fork, no Release, an AppImage repackaging of someone
+ * else's app, or no Linux file in its latest Release. A repo its owner
+ * tagged `linux-app` needs no such file: it may ship a tarball or a bare
+ * binary. Pure.
  */
-export async function resolveEntries(
-  repos: RawRepo[],
-  lookup: (repo: string) => Promise<RawRelease | undefined>,
-  concurrency: number,
-): Promise<GithubReleasesCacheEntry[]> {
-  const results = await parallel(
-    repos.map((repo) => async (): Promise<GithubReleasesCacheEntry | undefined> => {
-      if (!repo.full_name || !repo.name) return undefined;
-      const release = await lookup(repo.full_name);
-      if (!release?.tag_name) return undefined;
-      return {
-        name: repo.name,
-        description: repo.description ?? "",
-        repo: repo.full_name,
-        version: release.tag_name,
-        homepage: repo.html_url ?? `https://github.com/${repo.full_name}`,
-        releaseUrl: release.html_url ?? `https://github.com/${repo.full_name}/releases/latest`,
-        stars: repo.stargazers_count ?? 0,
-        license: repoLicense(repo.license),
-        topics: repo.topics?.length ? repo.topics : undefined,
-        pushedAt: repo.pushed_at,
-        releasedAt: release.published_at,
-      };
-    }),
-    concurrency,
+export function toEntry(node: RepoNode): GithubReleasesCacheEntry | undefined {
+  const release = node.latestRelease;
+  if (!release?.tagName || node.isArchived || node.isFork) return undefined;
+  const description = node.description ?? "";
+  if (isAppImageRepack(node.name, description)) return undefined;
+  const topics = (node.repositoryTopics?.nodes ?? []).flatMap((entry) =>
+    entry?.topic?.name ? [entry.topic.name] : [],
   );
-  return results.filter((entry) => entry !== undefined);
+  const files = linuxFiles(
+    (release.releaseAssets?.nodes ?? []).flatMap((asset) => (asset?.name ? [asset.name] : [])),
+    topics,
+  );
+  if (files.length === 0 && !topics.includes(LINUX_APP_TOPIC)) return undefined;
+  return {
+    name: node.name,
+    description,
+    repo: node.nameWithOwner,
+    version: release.tagName,
+    homepage: node.url,
+    releaseUrl: release.url ?? `${node.url}/releases/latest`,
+    stars: node.stargazerCount,
+    files: files.length > 0 ? files : undefined,
+    license: repoLicense(node.licenseInfo),
+    topics: topics.length > 0 ? topics : undefined,
+    pushedAt: node.pushedAt ?? undefined,
+    releasedAt: release.publishedAt ?? undefined,
+  };
 }
 
 /**
- * Searches GitHub for repos tagged `linux-app`, resolves each one's
- * latest Release, and writes the ones that have one to `cachePath` as
- * NDJSON. See the module header comment and docs/sources.md for the
- * full scoping.
+ * `post`, with a dropped connection answered as a gateway error: over
+ * hundreds of requests one is likely, and both callers retry on those.
  */
-export async function fetchGithubReleases(cachePath: string): Promise<number> {
-  const repos = await searchRepos();
-  // `stars` stays as GitHub reported it; the popularity it feeds is the
-  // `github-stars` source's, over every app with a GitHub repository.
-  const entries = await resolveEntries(repos, lookupLatestRelease, LOOKUP_CONCURRENCY);
+export function withNetworkErrors(post: PostQuery): PostQuery {
+  return async (query) => {
+    try {
+      return await post(query);
+    } catch (error) {
+      if (!(error instanceof TypeError)) throw error;
+      return { status: 503, errorText: error.message };
+    }
+  };
+}
+
+/**
+ * One run of the star sweep: whole creation-date ranges from `from` on,
+ * until `maxPages` pages were read. Returns the day the next run starts
+ * from, `undefined` once today is reached (it then starts over).
+ */
+export async function sweep(
+  from: string,
+  today: string,
+  fetchPage: FetchPage,
+  maxPages: number,
+  onNodes: (nodes: readonly RepoNode[]) => void,
+): Promise<string | undefined> {
+  let pages = 0;
+  const counted: FetchPage = (...args) => {
+    pages++;
+    return fetchPage(...args);
+  };
+  let cursor = from;
+  try {
+    for await (const range of searchRanges(from, today, counted)) {
+      onNodes(range.nodes);
+      if (range.to >= today) return undefined;
+      cursor = nextDate(range.to);
+      if (pages >= maxPages) return cursor;
+    }
+  } catch (error) {
+    // Whatever stopped it, the searches' results stand without the sweep.
+    const reason = error instanceof Error ? error.message : String(error);
+    console.warn(`::warning::github-releases: ${reason}; the star sweep resumes from ${cursor}.`);
+    return cursor;
+  }
+  return undefined;
+}
+
+/**
+ * Asks GitHub about the repositories of the previous cache no search
+ * returned this time (the sweep's earlier finds, mostly): their current
+ * state, `null` for one GitHub doesn't serve any more. One it gave no
+ * answer for is absent.
+ */
+export async function lookupRepos(
+  repos: readonly string[],
+  post: PostQuery,
+  wait?: (ms: number) => Promise<unknown>,
+): Promise<Map<string, RepoNode | null>> {
+  const results = new Map<string, RepoNode | null>();
+  for (let index = 0; index < repos.length; index += LOOKUP_BATCH_SIZE) {
+    const batch = repos.slice(index, index + LOOKUP_BATCH_SIZE);
+    try {
+      // eslint-disable-next-line no-await-in-loop
+      const result = await queryBatch<RepoNode>(batch, post, wait, 0, REPO_SELECTION);
+      for (const [repo, node] of result.found) results.set(repo, node);
+      for (const repo of result.missing) results.set(repo, null);
+    } catch (error) {
+      if (!(error instanceof RateLimitedError)) throw error;
+      console.warn(`github-releases: ${error.message}; keeping the previous rows not reached.`);
+      break;
+    }
+  }
+  return results;
+}
+
+/**
+ * The new cache: a row per repository found, and the `previous` rows
+ * GitHub gave no answer for as they were. A renamed repository keeps one
+ * row, under its new name. Most stars first, then by name. Pure.
+ */
+export function mergeEntries(
+  found: Iterable<RepoNode>,
+  lookups: ReadonlyMap<string, RepoNode | null>,
+  previous: readonly GithubReleasesCacheEntry[],
+): GithubReleasesCacheEntry[] {
+  const byRepo = new Map<string, GithubReleasesCacheEntry>();
+  const seen = new Set<string>();
+  const add = (node: RepoNode) => {
+    seen.add(node.nameWithOwner);
+    const entry = toEntry(node);
+    if (entry) byRepo.set(entry.repo, entry);
+  };
+  for (const node of lookups.values()) if (node) add(node);
+  for (const node of found) add(node);
+  for (const entry of previous) {
+    if (!seen.has(entry.repo) && !lookups.has(entry.repo)) byRepo.set(entry.repo, entry);
+  }
+  return [...byRepo.values()].toSorted(
+    (a, b) => b.stars - a.stars || (a.repo < b.repo ? -1 : a.repo > b.repo ? 1 : 0),
+  );
+}
+
+/**
+ * Runs the searches and one part of the star sweep, looks up what the
+ * previous cache holds beyond them, and writes the repositories worth
+ * listing to `cachePath` as NDJSON. When GitHub keeps refusing for its
+ * rate limits, what wasn't reached keeps its previous row. `sweepPages`
+ * is how much of the sweep to read (`Infinity` for all of it).
+ */
+export async function fetchGithubReleases(
+  cachePath: string,
+  postOnce: PostQuery = postQuery,
+  sweepPages: number = Number(process.env.GITHUB_SWEEP_PAGES ?? SWEEP_MAX_PAGES),
+): Promise<number> {
+  const post = withNetworkErrors(postOnce);
+  const previous = readNdjson<GithubReleasesCacheEntry>(cachePath);
+  const today = new Date().toISOString().slice(0, 10);
+  const found = new Map<string, RepoNode>();
+  const collect = (nodes: readonly RepoNode[]) => {
+    for (const node of nodes) found.set(node.nameWithOwner, node);
+  };
+
+  const from = readMetadata<GithubReleasesFetchMetadata>(cachePath)?.sweepCursor;
+  let sweepCursor = from;
+  try {
+    for (const terms of SEARCHES) {
+      const pages = searchRanges(EARLIEST_REPO_DATE, today, searchPages(terms, post));
+      // eslint-disable-next-line no-await-in-loop
+      for await (const { nodes } of pages) collect(nodes);
+      console.log(`github-releases: ${found.size} repositories after "${terms}"`);
+    }
+    const pushedSince = new Date(Date.now() - YEAR_MS).toISOString().slice(0, 10);
+    const terms = `stars:>=${SWEEP_MIN_STARS} pushed:>=${pushedSince}`;
+    const start = from ?? EARLIEST_REPO_DATE;
+    sweepCursor = await sweep(start, today, searchPages(terms, post), sweepPages, collect);
+    console.log(
+      `github-releases: ${found.size} repositories after the star sweep from ${start} to ${sweepCursor ?? today}`,
+    );
+  } catch (error) {
+    if (!(error instanceof RateLimitedError)) throw error;
+    console.warn(`::warning::github-releases: ${error.message}; keeping the rows not reached.`);
+  }
+
+  const unseen = previous.map((entry) => entry.repo).filter((repo) => !found.has(repo));
+  const entries = mergeEntries(found.values(), await lookupRepos(unseen, post), previous);
 
   writeNdjson(cachePath, entries);
   writeMetadata<GithubReleasesFetchMetadata>(cachePath, {
     source: "github-releases",
     fetchedAt: new Date().toISOString(),
-    url: SEARCH_URL,
+    url: GRAPHQL_URL,
     entryCount: entries.length,
-    totalSearchResults: repos.length,
+    totalSearchResults: found.size,
+    carriedOver: unseen.length,
+    ...(sweepCursor === undefined ? {} : { sweepCursor }),
   });
 
   return entries.length;

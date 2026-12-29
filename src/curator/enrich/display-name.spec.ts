@@ -25,6 +25,44 @@ describe("applyDisplayNames", () => {
     expect(eog.name).toBe("Eye of GNOME");
   });
 
+  it("follows an app whose id moved, by the id one of its packages would give it", () => {
+    const commander = app("invented-commander", "Invented Commander editor");
+    commander.packages = [
+      {
+        source: "pacman-aur",
+        name: "invented-commander-git",
+        appId: "invented-commander-git",
+        description: "",
+        version: "1",
+      },
+    ];
+
+    applyDisplayNames(
+      [commander],
+      [{ appId: "pacman-aur:invented-commander-git", name: "Invented Commander", reason: "test" }],
+    );
+
+    expect(commander.name).toBe("Invented Commander");
+  });
+
+  it("leaves a name the app's publisher stated on their page", () => {
+    const notes = app("sample-notes", "Sample Notes");
+    notes.packages = [
+      {
+        source: "tuxery",
+        name: "Sample Notes",
+        appId: "sample-notes",
+        description: "",
+        version: "unknown",
+        page: { writtenBy: "publisher", named: true },
+      },
+    ];
+
+    applyDisplayNames([notes], [{ appId: "sample-notes", name: "Notes", reason: "test" }]);
+
+    expect(notes.name).toBe("Sample Notes");
+  });
+
   it("skips an id that no longer resolves", () => {
     const gimp = app("gimp", "GNU Image Manipulation Program");
     applyDisplayNames([gimp], [{ appId: "gone", name: "Gone", reason: "test" }]);

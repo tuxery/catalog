@@ -31,6 +31,8 @@ export function filterPackages(
   overrides: FilterOverrides = loadFilterOverrides(),
 ): SourcedPackage[] {
   return packages.filter((pkg) => {
+    // A publisher page was approved one by one: no rule second-guesses it.
+    if (pkg.source === "tuxery") return true;
     const key = overrideKey(pkg);
     if (overrides.keep.has(key)) return true;
     if (overrides.exclude.has(key)) return false;

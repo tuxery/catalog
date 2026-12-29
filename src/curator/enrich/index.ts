@@ -10,12 +10,15 @@ import { looksLikeGamePackage, looksLikeGuiPackage } from "../filter/rules";
 import { isBuildVariant, type MatchedApp } from "../match/group";
 import { packageKey, standaloneAppId } from "../match/keys";
 import { loadMatchOverrides, type MatchOverrides } from "../match/overrides";
+import { isPublisherPage, listedPackages } from "../match/publisher-pages";
 import {
   isAppStoreFrontend,
   loadAppStoreFrontends,
   type AppStoreFrontendEntry,
 } from "./app-store-frontend";
 import {
+  APP_CATEGORY_LABEL_VALUES,
+  GAME_CATEGORY_LABEL_VALUES,
   isGameAdjacentToolCategory,
   pickCategory,
   TO_CLASSIFY,
@@ -961,6 +964,27 @@ function classificationFor(
 }
 
 /** Turns grouped packages into the display-ready `CatalogApp` records the website reads — see `types.ts` for what's populated today vs. tracked as roadmap. */
+/**
+ * The type and category a product's publisher pages state, the publisher's
+ * own page first. Both or neither: a category only means something within
+ * its type's list. Throws on a label that list doesn't have, which a page
+ * must never invent.
+ */
+function statedClassification(
+  pages: SourcedPackage[],
+): { type: ContentType; category: string } | undefined {
+  const page = pages.find((pkg) => pkg.page?.type && pkg.page.category)?.page;
+  if (!page?.type || !page.category) return undefined;
+  const labels: readonly string[] =
+    page.type === "game" ? GAME_CATEGORY_LABEL_VALUES : APP_CATEGORY_LABEL_VALUES;
+  if (!labels.includes(page.category)) {
+    throw new Error(
+      `publisher page: "${page.category}" is not one of Tuxery's ${page.type} categories`,
+    );
+  }
+  return { type: page.type, category: page.category };
+}
+
 export function enrichApps(
   matched: MatchedApp[],
   suiteOverrides: SuiteOverrideEntry[] = loadSuiteOverrides(),
@@ -979,8 +1003,16 @@ export function enrichApps(
   const forceKeys = forceMatchedKeys(matchOverrides);
 
   const apps: CatalogApp[] = matched.map((app) => {
-    const representative = pickByPriority(app.packages);
-    const shortDescription = pickDescription(app.packages);
+    // What a publisher page states comes first; everything it leaves out
+    // is picked as before, among the packages the other sources list.
+    const pages = app.packages.filter(isPublisherPage);
+    const listed = listedPackages(app.packages);
+    const representative = pickByPriority(listed);
+    const name = pages.find((pkg) => pkg.page?.named)?.name ?? representative.name;
+    const shortDescription =
+      pages.find((pkg) => pkg.description)?.description ?? pickDescription(listed);
+    const homepage = pages.find((pkg) => pkg.homepage)?.homepage ?? representative.homepage;
+    const stated = statedClassification(pages);
     const longDescription = pickRichField(
       "longDescription",
       app.packages,
@@ -1032,12 +1064,15 @@ export function enrichApps(
       deterministicCategory,
       pickLabel,
     );
-    const { type, excluded } = classified;
+    // A page that says what it is isn't left to the rules or to the LLM,
+    // and is never hidden as a library.
+    const type = stated?.type ?? classified.type;
+    const excluded = stated ? undefined : classified.excluded;
     const refined = refineCategory(
       type,
       classified.category,
       {
-        name: representative.name,
+        name,
         shortDescription,
         llmReason: verdict?.llm.reason,
         keys: app.packages.flatMap((pkg) => pkg.categories ?? []),
@@ -1045,12 +1080,15 @@ export function enrichApps(
       categoryRefinements,
     );
     const category =
-      type === "app" && gameTool && GENERIC_TOOL_CATEGORIES.has(refined) ? "Gaming Tools" : refined;
+      stated?.category ??
+      (type === "app" && gameTool && GENERIC_TOOL_CATEGORIES.has(refined)
+        ? "Gaming Tools"
+        : refined);
     const subcategory = pickSubcategory(
       {
         type,
         category,
-        name: representative.name,
+        name,
         shortDescription,
         longDescription,
         llmReason: verdict?.llm.reason,
@@ -1062,9 +1100,9 @@ export function enrichApps(
     const ageRating = pickAgeRating(app.packages);
     return {
       id: app.id,
-      name: representative.name,
+      name,
       shortDescription,
-      homepage: representative.homepage,
+      homepage,
       links: pickLinks(app.packages),
       ...pickReleases(app.packages),
       packages: app.packages,
@@ -1096,7 +1134,8 @@ export function enrichApps(
       rating: aggregateRating(app.packages),
       popularity: aggregatePopularity(app.packages),
       storeCollections: aggregateStoreCollections(app.packages),
-      dataConfidence: computeDataConfidence(app.packages, forceKeys),
+      // Sources disagreeing with the publisher is what a page is for, not a doubt on the merge.
+      dataConfidence: computeDataConfidence(listed, forceKeys),
     };
   });
 

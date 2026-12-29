@@ -38,6 +38,14 @@ const DISTRO_LICENSES: PackageSourceId[] = [
   "brew-homebrew",
 ];
 
+/**
+ * The pages publishers write on Tuxery (tuxery/publisher-pages): ahead of
+ * every list below, for any field a page states. It isn't repeated in
+ * each list: a claimed page is its publisher's whole say, not one more
+ * source to rank field by field.
+ */
+const PUBLISHER_PAGES: PackageSourceId = "tuxery";
+
 /** `CatalogApp` fields picked from one member package by `FIELD_PRIORITY`'s order. */
 export type RichField =
   | "iconUrl"
@@ -151,7 +159,7 @@ function rankedCandidates<T>(
   packages: SourcedPackage[],
   getField: (pkg: SourcedPackage) => T | undefined,
 ): SourcedPackage[] {
-  const order = FIELD_PRIORITY[field];
+  const order = [PUBLISHER_PAGES, ...FIELD_PRIORITY[field]];
   const rank = (pkg: SourcedPackage) =>
     (isDefaultBuild(pkg) ? 0 : order.length) + order.indexOf(pkg.source);
   return packages

@@ -1,6 +1,7 @@
 export { levenshteinDistance, levenshteinSimilarity } from "./match/levenshtein";
 export { scoreMatch, MATCH_WEIGHTS } from "./match/score";
 export { groupPackages, type MatchedApp } from "./match/group";
+export { isPublisherPage, orphanPublisherPages } from "./match/publisher-pages";
 export { filterPackages } from "./filter";
 export { enrichApps, hasUpstreamCategory } from "./enrich";
 export { applyGithubStars } from "./enrich/github-stars";

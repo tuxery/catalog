@@ -6,6 +6,7 @@ import { MINIMAL_SUFFIX } from "../../sources/guix/normalize";
 import { isGameStoreBuild } from "../../sources/lutris/normalize";
 import { packageGithubRepos } from "../../sources/github-stars";
 import { isPackagingRepo } from "../enrich/github-stars";
+import { looksLikeGamePackage } from "../filter/rules";
 import { BUILD_SUFFIX } from "../../sources/slackbuilds/normalize";
 import { annotateMembers, dropInTargets, trackNames } from "./families";
 import { homepageKey } from "./homepage";
@@ -955,9 +956,61 @@ function genericNameHomepageKey(
   return homepage ? `${normalized}|${homepage}` : undefined;
 }
 
-function tier2Key(pkg: SourcedPackage, generic: ReadonlySet<string>): string | undefined {
+// What a package's own description says when it is a game: the word, a genre,
+// or the store its files come from. Not "game saves" (Hoard, a backup tool).
+const GAME_WORDS =
+  /\b(video ?games?|games?(?! sav)|fangame|gog|humble|\w*rpg|mmo|fps|rts|rogue-?li[kt]e|role[- ]playing|shooter|platformer|puzzler?|sudoku|arcade|adventure|visual novel|beat [’']em up|minecraft)\b/i;
+
+/**
+ * Whether anything about `pkg` says it is the game called `title`: its store
+ * or repository's section, its description, or that title in it when it has
+ * several words ("Quake 4 Engine", where one word would prove nothing).
+ */
+function looksLikeGame(pkg: SourcedPackage, title: string): boolean {
+  return (
+    pkg.hasGameCategory === true ||
+    typeSide(pkg) === "game" ||
+    looksLikeGamePackage(pkg.source, pkg.section, pkg.name) ||
+    GAME_WORDS.test(pkg.description) ||
+    (/\S\s+\S/.test(title.trim()) && normalizeName(pkg.description).includes(normalizeName(title)))
+  );
+}
+
+/**
+ * The names Lutris gives a game that no other package of that name backs.
+ * A game's title is often an everyday word, and so is a tool's name: joined
+ * on it alone, 34 of the 379 pages Lutris shared with another source on
+ * 2026-12-29 were two products (SOMA, a horror game, a CAD tool and a radio
+ * player; Volt, a game and an API client). A Lutris game keeps its
+ * own page unless one package of that name `looksLikeGame`; its installers
+ * still join each other. The names some other package backs join as before:
+ * when an unrelated one shares them too (NightSky the game, nightsky the
+ * star renderer), it takes a `match-apart.json` entry.
+ */
+export function lutrisOnlyNames(packages: readonly SourcedPackage[]): Set<string> {
+  const games = new Map(
+    packages
+      .filter((pkg) => pkg.source === "lutris" && typeSide(pkg) === "game")
+      .map((pkg) => [normalizeName(pkg.name), pkg.name]),
+  );
+  const backed = new Set<string>();
+  for (const pkg of packages) {
+    if (pkg.source === "lutris") continue;
+    const name = normalizeName(stripVariantSuffix(pkg));
+    const title = games.get(name);
+    if (title !== undefined && !backed.has(name) && looksLikeGame(pkg, title)) backed.add(name);
+  }
+  return new Set([...games.keys()].filter((name) => !backed.has(name)));
+}
+
+function tier2Key(
+  pkg: SourcedPackage,
+  generic: ReadonlySet<string>,
+  lutrisOnly: ReadonlySet<string>,
+): string | undefined {
   const normalized = normalizeName(stripVariantSuffix(pkg));
   if (GENERIC_NAMES.has(normalized)) return undefined;
+  if (pkg.source === "lutris" && lutrisOnly.has(normalized)) return `lutris:${normalized}`;
   // A repository's name alone proves nothing: tier 2g asks for more.
   if (pkg.source === "github-releases") return undefined;
   return TITLED_STORES.has(pkg.source) && generic.has(normalized) ? undefined : normalized;
@@ -1143,11 +1196,14 @@ export function groupPackages(
   // package's every other app (sgt-puzzles' 40 puzzles into GNOME Mines).
   // Not on a name a titled store gives two different apps
   // (`storeGenericNames`) for that store's own packages...
+  // A Lutris game stays out of a name only unrelated software shares
+  // (`lutrisOnlyNames`).
   const generic = storeGenericNames(packages);
+  const lutrisOnly = lutrisOnlyNames(packages);
   unionByExactKey(
     typed,
     packages,
-    (pkg) => (ambiguous.has(packageKey(pkg)) ? undefined : tier2Key(pkg, generic)),
+    (pkg) => (ambiguous.has(packageKey(pkg)) ? undefined : tier2Key(pkg, generic, lutrisOnly)),
     overrides.denyPairs,
   );
   // ...unless the two also point at the same project homepage: Flathub's

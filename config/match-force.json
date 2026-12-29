@@ -7269,5 +7269,126 @@
       }
     ],
     "reason": "The AUR's dol-git is Degrees of Lewdity (vrelnir.blogspot.com), under its initials. 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "alephone-infinity"
+    },
+    "sources": [
+      {
+        "source": "lutris",
+        "appId": "marathon-infinity-alephone-x64"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "alephone-marathon"
+    },
+    "sources": [
+      {
+        "source": "lutris",
+        "appId": "marathon-alephone-x64"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "daikatana-bin"
+    },
+    "sources": [
+      {
+        "source": "lutris",
+        "appId": "daikatana-gog"
+      },
+      {
+        "source": "lutris",
+        "appId": "daikatana-gog-64-bit"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "edopro-bin"
+    },
+    "sources": [
+      {
+        "source": "lutris",
+        "appId": "edopro-4014"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "gog-race-the-sun"
+    },
+    "sources": [
+      {
+        "source": "pacman-aur",
+        "appId": "racethesun"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "spiritfarer-appimage"
+    },
+    "sources": [
+      {
+        "source": "lutris",
+        "appId": "spiritfarer-gog"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "tvtower-bin"
+    },
+    "sources": [
+      {
+        "source": "lutris",
+        "appId": "tvtower-latest-x86"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "uplink-gog"
+    },
+    "sources": [
+      {
+        "source": "pacman-aur",
+        "appId": "uplink"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "biogenesis"
+    },
+    "sources": [
+      {
+        "source": "lutris",
+        "appId": "biogenesis-08"
+      }
+    ],
+    "reason": "Same game on both sides; the package's own description doesn't say it is a game, so the name alone no longer joins them (group.ts, lutrisOnlyNames). Read 2026-12-29."
   }
 ]

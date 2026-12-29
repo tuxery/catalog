@@ -946,6 +946,38 @@ const ANDROID_CROSS_COMPILE_LIB = /^android-(aarch64|armv7a|riscv64|x86-64|x86)-
 // "r-") are kept by name in config/filter-keep.json.
 const AUR_R_PACKAGE = /^r-/;
 
+// Guix's own naming rule (manual, "Package Naming"): a library or module of
+// a language takes the language's name as prefix (`python-dateutil`,
+// `go-github-com-...`), a program "standing for itself" keeps its plain
+// name, whatever it is written in. So these prefixes mean "library" there,
+// where AUR's or Fedora's `python-`/`go-` also carry tools. 17,482 of
+// the 32,708 names on 2026-12-29 (the `perl-`, `ocaml-`, `ghc-`, `lua-` and
+// `texlive-` ones are caught by `NOISE_PATTERNS` already). It also stops
+// `r-hash`, `r-zip` or `r-tree` from meeting rhash, rzip and rtree, once
+// normalized. Same shape, not languages: Emacs and Vim add-ons, Tryton and
+// Prosody modules, Luanti mods, keyboard and board firmware images, sound
+// fonts, Leela Chess networks, test data sets. The programs filed under
+// such a prefix anyway (python-black, emacs-pgtk, go-md2man) were read one
+// by one among those another source also lists, and kept by name in
+// config/filter-keep.json.
+const GUIX_LIBRARY_PREFIX =
+  /^(python|r|go|emacs|sbcl|ecl|cl|clasp|ruby|java|julia|guile[\d.]*|node|tree-sitter|elixir|erlang|maven|js|rust|chicken|clojure|groovy|elm|perl6|zig|chez|lean4|coq|typst|fortran|dune|stb|boost|suitesparse|font|vim|neovim|trytond|prosody|luanti|qmk-firmware|u-boot|fluidplug|lc0|specification)-/;
+
+// Guix's build inputs, listed like any package: compilers bootstrapping
+// themselves, a library pinned for one program (`webrtc-for-telegram-
+// desktop`), cross toolchains, Maven parent POMs.
+const GUIX_BUILD_INPUT = /-bootstrap$|-for-|-stripped(-tarball)?$|^gcc-cross-|-parent-pom$/;
+
+// SlackBuilds.org: fonts wherever the word is in the name, game data and
+// ROM images a game needs but doesn't run, fortune's quote files. All 129,
+// 38 and 11 matches read on 2026-12-29; its two font tools
+// (gnome-font-viewer, font-manager) are kept by name.
+const SLACKBUILDS_NOISE = /(^|[-_])fonts?([-_]|$)|[-_](data|roms)$|^fortune[-_]/i;
+
+// Emulation cores: RetroArch's (`-libretro`) and the Jolly Good
+// frontend's (`jg-`) need their frontend, same as an editor plugin.
+const EMULATION_CORE = /-libretro$|^jg-/;
+
 /**
  * Source-specific noise conventions `looksLikeSupportPackage` can't catch
  * on name alone, since the same shape means something different on other
@@ -968,6 +1000,11 @@ export function looksLikeSourceSpecificNoise(
   }
   if (source === "pacman-aur" && ANDROID_CROSS_COMPILE_LIB.test(name)) return true;
   if (source === "pacman-aur" && AUR_R_PACKAGE.test(name)) return true;
+  if (source === "guix" && (GUIX_LIBRARY_PREFIX.test(name) || GUIX_BUILD_INPUT.test(name))) {
+    return true;
+  }
+  if (source === "slackbuilds" && SLACKBUILDS_NOISE.test(name)) return true;
+  if ((source === "slackbuilds" || source === "guix") && EMULATION_CORE.test(name)) return true;
   return false;
 }
 
@@ -1249,6 +1286,22 @@ const GENTOO_NOISE_CATEGORIES = new Set([
 // lm-sensors) don't carry the value: no list is no evidence.
 const HOMEBREW_NOISE_SECTIONS = new Set([NOTHING_TO_RUN_SECTION]);
 
+// SlackBuilds.org's directories (`slackbuilds/<directory>`). Checked on
+// 2026-12-29 by reading the scripts that join a listed app and those no
+// other source lists (a sample of the `python2-`/`python3-` ones):
+// `libraries` (1,171 scripts), `python` (1,030), `perl` (501),
+// `haskell` (209) and `ruby` (76) are libraries and modules, apart from the
+// programs kept by name in config/filter-keep.json. It also keeps their
+// homonyms apart: the Python module `jellyfish` isn't the k-mer counter,
+// nor the Ruby `pastel` the color tool.
+const SLACKBUILDS_NOISE_DIRECTORIES = new Set([
+  "slackbuilds/libraries",
+  "slackbuilds/python",
+  "slackbuilds/perl",
+  "slackbuilds/haskell",
+  "slackbuilds/ruby",
+]);
+
 // Gentoo `games-*` subcategories that are tools *for* games rather than
 // games themselves — see `looksLikeGamePackage`'s doc comment for the
 // full reasoning (this carve-out is what lets them fall through to
@@ -1256,7 +1309,7 @@ const HOMEBREW_NOISE_SECTIONS = new Set([NOTHING_TO_RUN_SECTION]);
 // genre-less "game").
 const GENTOO_GAME_ADJACENT_SECTIONS = new Set(["games-emulation", "games-util", "games-server"]);
 
-/** Best-effort guess from Debian/Ubuntu's `Section` field, nixpkgs' attribute-path prefix, openSUSE's `<rpm:group>` value, Slackware's package series, Solus's `PartOf` value, Gentoo's category, or Homebrew's nothing-to-run mark, alongside `looksLikeSupportPackage`'s name-based guess — see this file's comments on `NOISE_SECTIONS`/`NIX_NOISE_PREFIX_PATTERNS`/`OPENSUSE_NOISE_GROUPS`/`SLACKWARE_NOISE_SERIES`/`SOLUS_NOISE_PARTOF`/`GENTOO_NOISE_CATEGORIES`/`HOMEBREW_NOISE_SECTIONS` for which values are safe. */
+/** Best-effort guess from Debian/Ubuntu's `Section` field, nixpkgs' attribute-path prefix, openSUSE's `<rpm:group>` value, Slackware's package series, Solus's `PartOf` value, Gentoo's category, Homebrew's nothing-to-run mark, or SlackBuilds.org's directory, alongside `looksLikeSupportPackage`'s name-based guess — see this file's comments on `NOISE_SECTIONS`/`NIX_NOISE_PREFIX_PATTERNS`/`OPENSUSE_NOISE_GROUPS`/`SLACKWARE_NOISE_SERIES`/`SOLUS_NOISE_PARTOF`/`GENTOO_NOISE_CATEGORIES`/`HOMEBREW_NOISE_SECTIONS`/`SLACKBUILDS_NOISE_DIRECTORIES` for which values are safe. */
 export function looksLikeSupportSection(section: string | undefined): boolean {
   if (section === undefined) return false;
   return (
@@ -1266,7 +1319,8 @@ export function looksLikeSupportSection(section: string | undefined): boolean {
     SLACKWARE_NOISE_SERIES.has(section) ||
     GENTOO_NOISE_CATEGORIES.has(section) ||
     SOLUS_NOISE_PARTOF.has(section) ||
-    HOMEBREW_NOISE_SECTIONS.has(section)
+    HOMEBREW_NOISE_SECTIONS.has(section) ||
+    SLACKBUILDS_NOISE_DIRECTORIES.has(section)
   );
 }
 
@@ -1475,5 +1529,10 @@ export function looksLikeGamePackage(
   // series system, so these fall through to the genre fallback chain
   // (Gentoo/Solus sections don't apply, then name/description rules).
   if (source === "slackware") return section === "y";
+  // SlackBuilds.org's `games` directory and Guix's `games` module are left
+  // out: both also hold emulators, level editors, engines and libraries, and
+  // turned 13 apps already listed into games, nearly all wrongly (zmusic,
+  // fuzzylite, irrlicht, paperview; measured 2026-12-29). SlackBuilds' menu
+  // entries (`hasGameCategory`) are the evidence there.
   return false;
 }

@@ -484,6 +484,27 @@ describe("looksLikeSourceSpecificNoise", () => {
     expect(looksLikeSourceSpecificNoise("pacman-aur", "android-apktool")).toBe(false);
   });
 
+  it("flags Guix's language prefixes and build inputs, not the same names elsewhere", () => {
+    expect(looksLikeSourceSpecificNoise("guix", "go-github-com-spf13-cobra")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("guix", "r-hash")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("guix", "webrtc-for-telegram-desktop")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("guix", "cmake-bootstrap")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("guix", "git-minimal")).toBe(false);
+    expect(looksLikeSourceSpecificNoise("guix", "gopls")).toBe(false);
+    expect(looksLikeSourceSpecificNoise("pacman-aur", "go-task")).toBe(false);
+  });
+
+  it("flags SlackBuilds.org's fonts, game data and fortunes, and emulation cores", () => {
+    expect(looksLikeSourceSpecificNoise("slackbuilds", "fonts-lao-extra")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("slackbuilds", "Microsoft-Fonts")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("slackbuilds", "quake_shareware_data")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("slackbuilds", "fortune-dune")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("slackbuilds", "vice-libretro")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("guix", "jg-nestopia")).toBe(true);
+    expect(looksLikeSourceSpecificNoise("slackbuilds", "fontforge")).toBe(false);
+    expect(looksLikeSourceSpecificNoise("slackbuilds", "datamash")).toBe(false);
+  });
+
   it("flags Debian-family task- tasksel metapackages, not AUR/Nixpkgs' real task- apps", () => {
     expect(looksLikeSourceSpecificNoise("deb-debian", "task-arabic")).toBe(true);
     expect(looksLikeSourceSpecificNoise("deb-debian", "task-french-kde-desktop")).toBe(true);
@@ -620,6 +641,13 @@ describe("looksLikeSupportSection", () => {
     expect(looksLikeSupportSection("programming")).toBe(false);
     expect(looksLikeSupportSection("system.base")).toBe(false);
     expect(looksLikeSupportSection("desktop.kde")).toBe(false);
+  });
+
+  it("flags SlackBuilds.org's library directories, not Debian's sections of the same name", () => {
+    expect(looksLikeSupportSection("slackbuilds/libraries")).toBe(true);
+    expect(looksLikeSupportSection("slackbuilds/python")).toBe(true);
+    expect(looksLikeSupportSection("slackbuilds/system")).toBe(false);
+    expect(looksLikeSupportSection("python")).toBe(false);
   });
 
   it("flags Homebrew's nothing-to-run mark, and no other value from Homebrew", () => {

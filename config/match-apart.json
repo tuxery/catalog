@@ -6465,5 +6465,659 @@
       }
     ],
     "reason": "The AUR's dol-git is the adult game Degrees of Lewdity; dol and dol-bin are netmute/dol, a command that detects dark mode. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "lutris",
+        "appId": "hoard-humble"
+      }
+    ],
+    "b": [
+      {
+        "source": "appimage",
+        "appId": "rleeon/hoard"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "hoard"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "hoard-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "hoard-cli"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "hoard-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "hoard"
+      },
+      {
+        "source": "github-releases",
+        "appId": "rleeon/hoard"
+      }
+    ],
+    "reason": "HOARD, the dragon game on Lutris (a), versus the tools named hoard (b): rleeon's save backup and Hyde46's command organizer. Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "celeste"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "celeste-client-bin"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "celeste"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "celeste-bin"
+      },
+      {
+        "source": "lutris",
+        "appId": "celeste-olympus-mod-loader-f"
+      },
+      {
+        "source": "lutris",
+        "appId": "celeste-olympus-mod-loader"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "games-rpg/celeste"
+      },
+      {
+        "source": "lutris",
+        "appId": "celeste-latest-itch-io"
+      }
+    ],
+    "reason": "Celeste, hwittenborn's cloud file sync client (a), versus Celeste, the platform game (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "eliza"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "eliza-bin"
+      },
+      {
+        "source": "lutris",
+        "appId": "eliza-gog"
+      }
+    ],
+    "reason": "nixpkgs' eliza is a simulation of the 1966 ELIZA chatbot (a); the others are Eliza, the Zachtronics visual novel (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "deb-debian",
+        "appId": "postal"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "postal"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "postal-git"
+      },
+      {
+        "source": "lutris",
+        "appId": "postal-open-source-no-steam"
+      },
+      {
+        "source": "lutris",
+        "appId": "postal-open-source-steam"
+      }
+    ],
+    "reason": "Debian's and Ubuntu's postal is a mail server benchmark (a); the others are POSTAL, the shooter (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "lutris",
+        "appId": "blast-em-humble"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "com.retrodev.blastem"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "blastem"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "blastem-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "blastem-hg"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "blastem-pre"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "blastem"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "blastem"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "blastem"
+      },
+      {
+        "source": "deb-debian-appstream",
+        "appId": "blastem"
+      },
+      {
+        "source": "deb-ubuntu-appstream",
+        "appId": "blastem"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "blastem"
+      },
+      {
+        "source": "guix",
+        "appId": "blastem"
+      }
+    ],
+    "reason": "Lutris's Blast Em! is a space shooter (a), not BlastEm, the Sega Mega Drive emulator (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "reaction"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "reaction-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "reaction-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "reaction"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "com.rq3.Reaction"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "Reaction"
+      },
+      {
+        "source": "lutris",
+        "appId": "reaction-beta-10-64bit"
+      }
+    ],
+    "reason": "ppom's reaction is a daemon that acts on log lines (a); the others are Reaction, the Quake 3 shooter (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lix"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lixPackageSets.git.lix"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lixPackageSets.latest.lix"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lixPackageSets.lix_2_95.lix"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lixPackageSets.lix_2_96.lix"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lixPackageSets.stable.lix"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lixStatic"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lixPackageSets.lix_2_94.lix"
+      },
+      {
+        "source": "guix",
+        "appId": "lix"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "com.lixgame.Lix"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "lix"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "lix-git"
+      },
+      {
+        "source": "lutris",
+        "appId": "lix-flathub-latest"
+      },
+      {
+        "source": "lutris",
+        "appId": "lix-0925"
+      }
+    ],
+    "reason": "nixpkgs' and Guix's lix is a package manager (a); the others are Lix, the Lemmings-like game (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "lutris",
+        "appId": "trigger-itchio"
+      },
+      {
+        "source": "lutris",
+        "appId": "trigger-demo"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "io.sourceforge.trigger_rally.TriggerRally"
+      },
+      {
+        "source": "snap-snapcraft",
+        "appId": "trigger-rally-ogra"
+      },
+      {
+        "source": "snap-snapcraft",
+        "appId": "trigger-rally-game"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "trigger"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "trigger-rally-svn"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "trigger-rally"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "trigger-rally"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "trigger"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "trigger-rally"
+      },
+      {
+        "source": "rpm-opensuse-appstream",
+        "appId": "trigger-rally"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "games-sports/trigger"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "trigger-rally"
+      },
+      {
+        "source": "guix",
+        "appId": "trigger-rally"
+      }
+    ],
+    "reason": "Lutris's Trigger is a mystery game about a housewife's past (a), not Trigger Rally, the racing game (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "icebreaker"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "org.mattdm.icebreaker"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "icebreaker"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "icebreaker"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "icebreaker"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "icebreaker"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "icebreaker"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "games-puzzle/icebreaker"
+      },
+      {
+        "source": "lutris",
+        "appId": "icebreaker-121"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "icebreaker"
+      }
+    ],
+    "reason": "nixpkgs' icebreaker is a web app for anonymous questions in class (a); the others are IceBreaker, the penguin puzzle game (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "crosscode"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "cross-code-bin"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "games-rpg/crosscode"
+      },
+      {
+        "source": "lutris",
+        "appId": "crosscode-itchio"
+      },
+      {
+        "source": "lutris",
+        "appId": "crosscode-gog"
+      }
+    ],
+    "reason": "The AUR's crosscode is nab138's iOS IDE (a); the others are CrossCode, the action RPG (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "nightsky"
+      }
+    ],
+    "b": [
+      {
+        "source": "ebuild-gentoo",
+        "appId": "games-puzzle/nightsky"
+      },
+      {
+        "source": "lutris",
+        "appId": "nightsky-humble"
+      }
+    ],
+    "reason": "The AUR's nightsky draws the night sky (a); the others are NightSky, the puzzle game (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "l.o.v.e"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "love"
+      },
+      {
+        "source": "appimagehub",
+        "appId": "1238020"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "love-git"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "love"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "love"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "love"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "love"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "love"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "love_0_10"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "love_11"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "love"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "love"
+      },
+      {
+        "source": "lutris",
+        "appId": "love2d-115"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "love"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "love-legacy072"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "love-legacy080"
+      }
+    ],
+    "reason": "The AUR's l.o.v.e is AstraKit's virtual environment tool (a), not LÖVE, the 2D game framework (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "lutris",
+        "appId": "crawl-gog"
+      },
+      {
+        "source": "lutris",
+        "appId": "crawl-humble-bundle"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "gog-crawl"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "org.develz.Crawl"
+      },
+      {
+        "source": "snap-snapcraft",
+        "appId": "dungeon-crawl"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "crawl"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "crawl"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "crawl"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "crawl"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "crawl"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "crawl"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "crawl"
+      },
+      {
+        "source": "github-releases",
+        "appId": "crawl/crawl"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "crawl"
+      },
+      {
+        "source": "guix",
+        "appId": "crawl"
+      }
+    ],
+    "reason": "Crawl, Powerhoof's multiplayer dungeon crawler (a), versus Dungeon Crawl Stone Soup, the roguelike (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "crawl-git"
+      }
+    ],
+    "b": [
+      {
+        "source": "lutris",
+        "appId": "crawl-gog"
+      },
+      {
+        "source": "lutris",
+        "appId": "crawl-humble-bundle"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "gog-crawl"
+      },
+      {
+        "source": "flatpak-flathub",
+        "appId": "org.develz.Crawl"
+      },
+      {
+        "source": "snap-snapcraft",
+        "appId": "dungeon-crawl"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "crawl"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "crawl"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "crawl"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "crawl"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "crawl"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "crawl"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "crawl"
+      },
+      {
+        "source": "github-releases",
+        "appId": "crawl/crawl"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "crawl"
+      },
+      {
+        "source": "guix",
+        "appId": "crawl"
+      }
+    ],
+    "reason": "The AUR's crawl-git is a web crawler written in Go (a), neither of the two games named Crawl (b). Found reading the pages Lutris games share with other sources (2026-12-29)."
   }
 ]

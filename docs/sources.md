@@ -66,7 +66,9 @@ tuxery.store shows on each source's page.
 | 5i  | Slackware             | —                    | Native     | 1,887   | ✅          | Implemented | [14]  |
 | 5j  | Solus                 | polaris              | Native     | 11,660  | ✅          | Implemented | [15]  |
 | 5k  | Gentoo                | —                    | Native     | 19,443  | ⚠️          | Implemented | [16]  |
+| 5m  | SlackBuilds.org       | —                    | Native     | 8,767   | ✅          | Implemented | [37]  |
 | 6   | Nixpkgs               | —                    | Native     | 131,101 | ✅          | Implemented | [17]  |
+| 6b  | Guix                  | —                    | Native     | 32,708  | ✅          | Implemented | [38]  |
 | 7a  | elementary AppCenter  | —                    | Flatpak    | 158     | ✅          | Implemented | [18]  |
 | 7b  | Linux Mint            | main                 | Native     | 108     | ✅          | Implemented | [19]  |
 | 7c  | Pop!_OS               | main                 | Native     | 77      | ⚠️          | Implemented | [20]  |
@@ -881,6 +883,53 @@ research writeup.
     (automated LLM review)" with a link to
     `https://vaur.butterfly.so/packages/<name>`.
     `src/sources/vaur/fetch.ts`.
+
+37. **SlackBuilds.org** — build scripts for Slackware, contributed by its
+    users and reviewed by the project's admins: a recipe compiled on the
+    user's machine, as on the AUR. Read from the project's own GitHub
+    mirror, `SlackBuildsOrg/slackbuilds`, **never slackbuilds.org**, whose
+    robots.txt disallows `/slackbuilds/`: one blobless, sparse, shallow clone
+    a week (`_shared/sparse-clone.ts`, ~10 seconds) of each script's `.info`
+    (name, version, homepage), `slack-desc` (one-line description) and
+    `.desktop` files, no API. 8,784 scripts on 2026-12-29, for Slackware
+    15.0; the 17 marked `UNSUPPORTED` on x86_64 are left out. Names are
+    unique, and what the install tools take (`sbopkg -i <name>`,
+    `sboinstall <name>`). Maintainers' names and emails are never cached.
+    - **Filter**: the directory is the `section` (`slackbuilds/<directory>`).
+      `libraries`, `python`, `perl`, `haskell` and `ruby` are dropped, their
+      110 programs kept by name in `config/filter-keep.json`; so are fonts,
+      game data, fortune files and emulation cores.
+    - **Builds**: `-bin`, `-legacy`, `-opt` (installed under /opt) and
+      `-nightly` scripts fold into the plain name (`BUILD_SUFFIX`).
+    - **Categories**: a `.desktop` file is GUI evidence, and `Game` in it
+      game evidence. Its other categories are not used: packagers write them
+      loosely, and as upstream categories they would outrank the LLM's (141
+      apps already listed changed category). The directory gives one only
+      when nothing else does.
+      `src/sources/slackbuilds/fetch.ts`.
+
+38. **Guix** — `guix.gnu.org/packages.json`, every package of GNU Guix in one
+    file (4.5 MB compressed, 33,676 entries on 2026-12-29), one GET a week.
+    One row per name at its newest version, what `guix install <name>`
+    installs: 571 names have several (compilers kept for bootstrapping,
+    pinned libraries), reachable as `<name>@<version>`. No license, no long
+    description and no size in the file. Synopses are Texinfo
+    (`@code{...}`), turned into plain text. GPL-3.0-or-later, like the
+    package definitions the file is generated from.
+    - **Filter**: Guix's naming rule gives a language's libraries its name as
+      prefix (`python-`, `go-`, `r-`, `emacs-`...) and leaves programs their
+      plain name, so the prefixes are dropped (`GUIX_LIBRARY_PREFIX`), with
+      its build inputs (`-bootstrap`, `-for-`, cross toolchains); 104 programs
+      are kept by name.
+    - **Section**: the module a package is defined in (`guix/games`, from
+      `location`), a category of last resort.
+      `src/sources/guix/fetch.ts`.
+
+    Both were added on 2026-12-29 with their matching read by hand (every
+    group joined without a shared homepage whose descriptions had at most
+    one word in common, 472 of them): 141 homonyms are kept apart in
+    `config/match-apart.json`, and 174 products listed under another name
+    joined in `config/match-force.json`.
 
 ## Publisher pages: written on Tuxery, not fetched
 

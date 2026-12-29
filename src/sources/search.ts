@@ -17,6 +17,7 @@ import { searchFlathub } from "./flatpak-flathub";
 import { searchGentoo } from "./ebuild-gentoo";
 import { searchGithubReleases } from "./github-releases";
 import { searchGog } from "./gog";
+import { searchGuix } from "./guix";
 import { searchHomebrew } from "./brew-homebrew";
 import { searchLutris } from "./lutris";
 import { searchMint } from "./deb-mint";
@@ -82,6 +83,7 @@ export async function searchAllSources(query: string): Promise<SourcedPackage[]>
     searchHomebrew(query),
     // Added last (2026-12-29), so a group they join keeps the id it had.
     searchSlackBuilds(query),
+    searchGuix(query),
     // Last: a publisher page joins a group the others formed, it never starts one of theirs.
     searchTuxery(query),
   ]);

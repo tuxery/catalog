@@ -14,6 +14,7 @@ import { fetchFlathub } from "./flatpak-flathub/fetch";
 import { fetchGentoo } from "./ebuild-gentoo/fetch";
 import { fetchGithubReleases } from "./github-releases/fetch";
 import { fetchGithubStars } from "./github-stars/fetch";
+import { fetchGuix } from "./guix/fetch";
 import { fetchHomebrew } from "./brew-homebrew/fetch";
 import { fetchLutris } from "./lutris/fetch";
 import { fetchMint } from "./deb-mint/fetch";
@@ -80,6 +81,7 @@ export const REFRESHERS: Record<string, (cachePath: string) => Promise<number>> 
   "xbps-void": fetchVoid,
   slackware: fetchSlackware,
   slackbuilds: fetchSlackBuilds,
+  guix: fetchGuix,
   "eopkg-solus": fetchSolus,
   "ebuild-gentoo": fetchGentoo,
   "deb-mint": fetchMint,

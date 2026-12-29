@@ -25,7 +25,8 @@ interface RawLink {
 }
 
 // The feed's icon and screenshot paths are relative to the database folder
-// of appimage.github.io (checked 2026-10-12: .../database/<path> serves them).
+// of appimage.github.io (checked 2026-10-12: .../database/<path> serves them),
+// except screenshots an app's AppStream file links to, which are full URLs.
 const MEDIA_BASE = "https://appimage.github.io/database";
 
 interface RawItem {
@@ -43,7 +44,9 @@ interface RawFeed {
 }
 
 function mediaUrl(path: string | undefined): string | undefined {
-  return path ? `${MEDIA_BASE}/${path.replace(/^\//, "")}` : undefined;
+  if (!path) return undefined;
+  if (/^https?:\/\//i.test(path)) return path;
+  return `${MEDIA_BASE}/${path.replace(/^\//, "")}`;
 }
 
 function mediaUrls(paths: string[] | null | undefined): string[] | undefined {

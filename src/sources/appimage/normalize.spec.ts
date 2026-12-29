@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { appImageAxes, normalize } from "./normalize";
+import { appImageAxes, normalize, splitDescription } from "./normalize";
 import type { AppImageCacheEntry } from "./types";
 
 describe("appimage normalize", () => {
@@ -50,5 +50,37 @@ describe("appImageAxes", () => {
     expect(appImageAxes("Firefox_ESR")).toEqual({ track: "esr" });
     expect(appImageAxes("Firefox")).toEqual({});
     expect(appImageAxes("ESR")).toEqual({});
+  });
+});
+
+describe("splitDescription", () => {
+  it("leaves a plain one-line description alone", () => {
+    expect(splitDescription("Compare a < b in CSV files")).toEqual({
+      description: "Compare a < b in CSV files",
+    });
+  });
+
+  it("uses a single paragraph as the summary, on one line, without a long description", () => {
+    expect(splitDescription("<p>An IDE for Rust.\n    It&apos;s local.</p>")).toEqual({
+      description: "An IDE for Rust. It's local.",
+    });
+  });
+
+  it("keeps the whole text as the long description when there is more", () => {
+    expect(
+      splitDescription("<p>An image viewer.</p>\n<p>Features:</p>\n<ul>\n <li>Resize</li>\n</ul>"),
+    ).toEqual({
+      description: "An image viewer.",
+      longDescription: "An image viewer.\n\nFeatures:\n\n- Resize",
+    });
+  });
+
+  it("cuts a long first paragraph to its first sentence", () => {
+    const first = "Version 2.0 of a file manager for everyone.";
+    const paragraph = `${first} ${"It does many things. ".repeat(12)}`.trim();
+    expect(splitDescription(`<p>${paragraph}</p>`)).toEqual({
+      description: first,
+      longDescription: paragraph,
+    });
   });
 });

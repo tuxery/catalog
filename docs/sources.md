@@ -591,6 +591,16 @@ research writeup.
     2,226 with a real description — −874 "To Classify" and ~2,000 previously
     game-flagged-as-apps Lutris games now correctly `contentType: "game"`.
 
+    Names, read 2026-12-29: 34 of the 379 pages Lutris shared with another
+    source held two products (SOMA, Volt, Rush, Minit...), because a game's
+    title is often a tool's name too. A Lutris game now joins the other
+    packages of its name only when one of them looks like a game
+    (`lutrisOnlyNames` in `src/curator/match/group.ts`): 20 of those pages
+    split by the rule, 13 by `config/match-apart.json` (another package of
+    the name is the game), and 9 games whose package never says it is one
+    are joined in `config/match-force.json`. The last one, Cemu, mixes two
+    emulators and has nothing to do with Lutris.
+
 25. **Manual AppImage seed** — a hand-curated, source-controlled list
     (`src/sources/appimage-manual/manual-appimages.ndjson`) for
     software with no GitHub repo (so `appimage`'s feed+Releases-lookup

@@ -1,6 +1,6 @@
 import { describe, expect, it } from "vitest";
 import type { SourcedPackage } from "../../sources";
-import { groupPackages, storeGenericNames } from "./group";
+import { groupPackages, lutrisOnlyNames, storeGenericNames } from "./group";
 import type { MatchOverrides } from "./overrides";
 
 function pkg(overrides: Partial<SourcedPackage>): SourcedPackage {
@@ -835,6 +835,47 @@ describe("groupPackages — product families", () => {
     expect(groupOf("fractal-humble")).not.toBe(groupOf("org.gnome.Fractal"));
     expect(groupOf("fractal")).toBe(groupOf("org.gnome.Fractal"));
     expect(groupOf("games-arcade/digger")).not.toBe(groupOf("io.github.tobagin.digger"));
+  });
+
+  it("keeps a Lutris game apart from software that only shares its name (real cases: Volt, Minit)", () => {
+    const groups = groupPackages(
+      [
+        pkg({ source: "pacman-aur", name: "volt-bin", description: "Binary for API Testing" }),
+        pkg({ source: "nix-nixpkgs", name: "volt", description: "Terminal settings editor" }),
+        pkg({ source: "lutris", name: "Volt", appId: "volt-gog", flavors: ["GOG"] }),
+        pkg({ source: "lutris", name: "Volt", appId: "volt-humble", flavors: ["Humble"] }),
+      ],
+      NO_OVERRIDES,
+    );
+
+    expect(groups.map((group) => group.packages.map((p) => p.source))).toEqual([
+      ["pacman-aur", "nix-nixpkgs"],
+      ["lutris", "lutris"],
+    ]);
+  });
+
+  it("still joins a Lutris game with a package that says it is a game, or names its title", () => {
+    const groups = groupPackages(
+      [
+        pkg({ source: "pacman-aur", name: "osmos", description: "A physics-based ambient game" }),
+        pkg({ source: "lutris", name: "Osmos", appId: "osmos-humble", flavors: ["Humble"] }),
+        pkg({ source: "pacman-aur", name: "quake4", description: "Quake 4 Engine (retail files)" }),
+        pkg({ source: "lutris", name: "Quake 4", appId: "quake-4-gog", flavors: ["GOG"] }),
+        // An entry Lutris gives no genre or store may be an app: joined as before.
+        pkg({ source: "pacman-aur", name: "gfxbench", description: "Graphics benchmark" }),
+        pkg({ source: "lutris", name: "GFXBench", appId: "gfxbench-400" }),
+      ],
+      NO_OVERRIDES,
+    );
+
+    expect(groups.map((group) => group.packages.length)).toEqual([2, 2, 2]);
+  });
+
+  it("doesn't take a tool for game saves for a game (real case: Hoard)", () => {
+    const hoard = pkg({ source: "pacman-aur", name: "hoard", description: "Syncs game saves" });
+    const game = pkg({ source: "lutris", name: "HOARD", appId: "hoard-gog", flavors: ["GOG"] });
+
+    expect([...lutrisOnlyNames([hoard, game])]).toEqual(["hoard"]);
   });
 
   it("still merges a game tool or an educational game across its sources (real cases: AntiMicroX, Speed Dreams)", () => {

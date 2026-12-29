@@ -2,8 +2,8 @@
 // rather than a bare provider name, so sources group by install mechanism
 // (the install-CTA logic cares that a .deb installs the same way regardless
 // of which distro ships it) rather than by distro/provider name alone.
-// Exceptions keep a bare name: slackware (single format+provider, same
-// reasoning), and gog/lutris (neither maps to a system package format at
+// Exceptions keep a bare name: slackware, slackbuilds and guix (single
+// format+provider, same reasoning), and gog/lutris (neither maps to a system package format at
 // all — GOG sells DRM-free installers/Galaxy downloads, Lutris installs
 // via its own community-authored scripts — so there's no `<format>`
 // prefix to give them). `appimage` keeps its historical bare name even
@@ -32,6 +32,7 @@ export type PackageSourceId =
   | "apk-alpine"
   | "xbps-void"
   | "slackware"
+  | "slackbuilds"
   | "eopkg-solus"
   | "ebuild-gentoo"
   | "deb-mint"
@@ -145,7 +146,9 @@ export interface SourcedPackage {
    * Debian's. Solus reuses this slot again for its `PartOf` value — a
    * dotted hierarchical grouping (e.g. `games.strategy`,
    * `programming.library`), richer than Slackware's but not as strictly
-   * hierarchical as openSUSE's RPM Group path.
+   * hierarchical as openSUSE's RPM Group path. SlackBuilds.org's directory
+   * and Guix's module are prefixed (`slackbuilds/games`, `guix/games`), so
+   * they can't be read as another source's value.
    */
   section?: string;
   /**

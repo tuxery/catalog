@@ -28,6 +28,7 @@ import { searchOpenSuseAppstream } from "./rpm-opensuse-appstream";
 import { searchFedoraAppstream } from "./rpm-fedora-appstream";
 import { searchRpmFusion } from "./rpm-rpmfusion";
 import { searchPopOs } from "./deb-popos";
+import { searchSlackBuilds } from "./slackbuilds";
 import { searchSlackware } from "./slackware";
 import { searchSnapcraft } from "./snap-snapcraft";
 import { searchSolus } from "./eopkg-solus";
@@ -79,6 +80,8 @@ export async function searchAllSources(query: string): Promise<SourcedPackage[]>
     // After every Linux-native source: a group without a Snap or Flatpak
     // package takes its id and its display name from its first member.
     searchHomebrew(query),
+    // Added last (2026-12-29), so a group they join keeps the id it had.
+    searchSlackBuilds(query),
     // Last: a publisher page joins a group the others formed, it never starts one of theirs.
     searchTuxery(query),
   ]);

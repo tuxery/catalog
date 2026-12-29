@@ -6,6 +6,7 @@ import { fileURLToPath } from "node:url";
 import { createTursoClient, parseTursoDataset, type PublishReport } from "../src/store";
 import { refreshSources } from "./_refresh-sources";
 import { hasCacheFile, RESTRICTED_SOURCES } from "../src/sources/_shared/cache-path";
+import { hasPublisherPagesDir } from "../src/sources/tuxery";
 import { readSqldStats, startSqld, waitForSqld } from "./_sqld";
 import { readSourceTerms } from "../src/pipeline/source-terms";
 import { readHomeMustHave } from "../src/pipeline/home-must-have";
@@ -68,6 +69,18 @@ if (remote && missingPrivate.length > 0) {
   console.error(
     `Refusing to publish: no private cache file for ${missingPrivate.join(", ")} ` +
       "(tuxery/source-cache next to this repository, or TUXERY_PRIVATE_CACHE_DIR).",
+  );
+  process.exit(1);
+}
+
+// The same for the publisher pages (tuxery/publisher-pages): without them
+// every claimed page would lose its publisher's text, and a page of its
+// own (or an id a page chose) would vanish, then come back at the next
+// publish that has them.
+if (remote && !hasPublisherPagesDir()) {
+  console.error(
+    "Refusing to publish: no publisher pages " +
+      "(tuxery/publisher-pages next to this repository, or TUXERY_PUBLISHER_PAGES_DIR).",
   );
   process.exit(1);
 }

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "appId": {
+        "type": "string",
+        "description": "The app's catalog id, as in its page URL, e.g. \"pacman-aur:tits\"."
+      },
+      "minAge": {
+        "type": "number",
+        "enum": [16, 18],
+        "description": "Minimum age in years: 18 for adult content, 16 for a milder case."
+      },
+      "reason": {
+        "type": "string",
+        "minLength": 1,
+        "description": "What the app or its store page says about itself that sets this age — required so the entry is auditable later. Never quote a restricted source."
+      }
+    },
+    "required": ["appId", "minAge", "reason"],
+    "additionalProperties": false
+  },
+  "title": "Enrich: age ratings",
+  "description": "Minimum ages for apps with adult content that no source rates, or rates too low. Each entry rests on what the app says about itself, never on its category or a keyword alone. It can only raise an age: a source that is stricter wins. See docs/age-ratings.md."
+}

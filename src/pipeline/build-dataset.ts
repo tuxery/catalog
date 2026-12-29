@@ -7,6 +7,7 @@ import {
   orphanPublisherPages,
   type CatalogApp,
 } from "../curator";
+import { applyAgeOverrides, loadAgeOverrides } from "../curator/enrich/age-overrides";
 import { applyDisplayNames, loadDisplayNames } from "../curator/enrich/display-name";
 import { fixHomepages, loadHomepageFixes } from "../curator/enrich/homepage-fixes";
 import {
@@ -97,6 +98,7 @@ export async function buildDataset(options: BuildDatasetOptions = {}): Promise<D
   );
   // Before families: companion and relation signals read the product's name.
   applyDisplayNames(enriched, loadDisplayNames());
+  applyAgeOverrides(enriched, loadAgeOverrides());
   applyScreenshotOverrides(enriched, loadScreenshotOverrides());
   const families = attachFamilies(enriched, [...addons, ...filteredOut]);
   const visible = families.filter((app) => !app.excluded && !app.companionOf);

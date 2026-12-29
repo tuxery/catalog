@@ -1,0 +1,392 @@
+[
+  {
+    "appId": "pacman-aur:coc",
+    "minAge": 18,
+    "reason": "Its package describes it as an \"NSFW (18+) erotica game\" (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:tits",
+    "minAge": 18,
+    "reason": "Its package describes it as an \"NSFW (18+) erotica game\" (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:degrees-of-lewdity",
+    "minAge": 18,
+    "reason": "Its package describes it as an \"NSFW(18+) game\" (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:my-dystopian-robot-girlfriend-bin",
+    "minAge": 18,
+    "reason": "Its package describes it as an \"18+ game\" (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:adastra-bin",
+    "minAge": 18,
+    "reason": "Its package describes it as an \"18+ romance visual novel\" (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:mousegun-bin",
+    "minAge": 18,
+    "reason": "Its package describes it as an \"18+ retro FPS\" (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:katawa-shoujo",
+    "minAge": 18,
+    "reason": "Its package says it \"contains adult material\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:accidental-woman-1281",
+    "minAge": 18,
+    "reason": "Its Lutris page describes \"lots of sex and sexy encounters\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:masters-of-raana-0839",
+    "minAge": 18,
+    "reason": "Its Lutris page says it is an RPG \"with adult themes\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:price-for-freedom-avarice-latest",
+    "minAge": 18,
+    "reason": "Its Lutris page says it includes adult animated scenes (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:fear-hunger-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page says it is \"meant only for mature audiences\", with extreme violence and sexual violence (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:ladykiller-in-a-bind-universal",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it \"an erotic visual novel\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:bonfire-latest",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it an \"interactive erotic adventure\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:seeds-of-chaos-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page announces \"over 100 unlockable sex scenes\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:a-kiss-for-the-petals-new-gen-mangagamer",
+    "minAge": 18,
+    "reason": "Its Lutris page says it \"features several adult scenes\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:quickie-a-love-hotel-story-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it an adult dating simulation (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:dungeon-tail-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page announces \"detailed lewd scenes\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:hardcoded-itchio-demo",
+    "minAge": 18,
+    "reason": "Its Lutris page says \"18+ only\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:sakura-apprentice-nutaku",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it a \"lewd\" story; Nutaku sells adult games (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:knife-sisters-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page says it contains consensual sex and BDSM (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:alices-day-off-itchio-demo",
+    "minAge": 18,
+    "reason": "Its Lutris page is about sex with the customers of a sex shop (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:willy-bear-beach-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page says it \"contains explicit scenes and is for adults only\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:2-guys-1-laptop-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page describes characters watching porn together (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:ghost-love-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it an \"adult kinetic novel\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:sakura-valentines-day-free",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it an \"eroge\" (erotic game) (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:love-witches-save-patch",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it a \"sexual story\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:hard-work-demo",
+    "minAge": 18,
+    "reason": "Its Lutris page is about a \"sexual counselor\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:cross-love-episode-1-nutaku",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it a \"lewd\" visual novel; Nutaku sells adult games (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:wild-romance-mofu-mofu-editio-nutaku",
+    "minAge": 18,
+    "reason": "Its Lutris page announces \"a variety of sexual experiences\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:forgotten-paradise-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it an \"adult visual novel\" with \"lots of sex\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:pandoras-box-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page says it is about sex, \"corruption\" and \"submission\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:paizuri-university-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it a \"comedic hentai story\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:sakura-dungeon-universal",
+    "minAge": 18,
+    "reason": "Its Lutris page lists an installer with the \"adult patch\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:sakura-space-universal",
+    "minAge": 18,
+    "reason": "Its Lutris page lists an installer with the \"adult patch\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:sakura-fantasy-chapter-1-universal",
+    "minAge": 18,
+    "reason": "Its Lutris page lists an installer with the \"adult patch\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:highway-blossoms-gog",
+    "minAge": 18,
+    "reason": "Its Lutris page lists an installer with the \"adult patch\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:densha-girl-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page says it has \"18+ content\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:my-strange-sis-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page announces \"interactive erotic scenes\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:tales-of-androgyny-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it a \"lewd game\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:monster-girl-island-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page calls it a \"lewd game\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:cute-demon-crashers-itchio",
+    "minAge": 18,
+    "reason": "Its Lutris page presents it as an 18+ visual novel (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:deeper-club-any",
+    "minAge": 18,
+    "reason": "Its Lutris page says it is \"based around sex and vore\" (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:steps-of-debauchery-linux",
+    "minAge": 18,
+    "reason": "Its Lutris page describes a story of sexual exploration (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:yu-no-a-girl-who-chants-love-pc-english-translati",
+    "minAge": 18,
+    "reason": "Its Lutris page says the PC version has explicit sex scenes (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:negligee-nutaku",
+    "minAge": 18,
+    "reason": "Lutris installs it from Nutaku, a store of adult games (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:alexas-wild-night-nutaku",
+    "minAge": 18,
+    "reason": "Lutris installs it from Nutaku, a store of adult games (read 2026-12-29)."
+  },
+  {
+    "appId": "lutris:quest-failed-chapter-one-nutaku",
+    "minAge": 18,
+    "reason": "Lutris installs it from Nutaku, a store of adult games (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:ehentai-qt-bin",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:jhentai-bin",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:minq-nhentai-git",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:minq-xvideos-git",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:nhentai-git",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:doujinshi-dl",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:phub-cli",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:hub-rand",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:por-cli",
+    "minAge": 18,
+    "reason": "A client for a pornographic site, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:hath-rust",
+    "minAge": 18,
+    "reason": "Takes part in Hentai@Home, which distributes a pornographic gallery (read 2026-12-29)."
+  },
+  {
+    "appId": "nix-nixpkgs:hentai-at-home",
+    "minAge": 18,
+    "reason": "Takes part in Hentai@Home, which distributes a pornographic gallery (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:recordurbate",
+    "minAge": 18,
+    "reason": "Records live streams from Chaturbate, a sex cam site (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:goonfetch",
+    "minAge": 18,
+    "reason": "Fetches rule 34 (pornographic) images, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:goonget",
+    "minAge": 18,
+    "reason": "Fetches rule 34 (pornographic) images, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:gnaughty",
+    "minAge": 18,
+    "reason": "Downloads adult content, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "github-releases:twobirdsfly:Hentai-Park",
+    "minAge": 18,
+    "reason": "An \"adult content client\", by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:stash",
+    "minAge": 18,
+    "reason": "Organizes adult videos, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:javinizer",
+    "minAge": 18,
+    "reason": "Organizes adult videos, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:whisparr-eros-develop",
+    "minAge": 18,
+    "reason": "Organizes adult videos, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "nix-nixpkgs:porn-vault",
+    "minAge": 18,
+    "reason": "Organizes adult videos, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "appimage:kirin-3:wLib",
+    "minAge": 18,
+    "reason": "Manages adult games from F95Zone, by its own description (read 2026-12-29)."
+  },
+  {
+    "appId": "io.github.ladaapp.lada",
+    "minAge": 18,
+    "reason": "Made for adult videos (read 2026-12-29)."
+  },
+  {
+    "appId": "e621downloader",
+    "minAge": 18,
+    "reason": "A client for e621, an image board with explicit content (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:e1547-bin",
+    "minAge": 18,
+    "reason": "A client for e621, an image board with explicit content (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:e6-web-client",
+    "minAge": 18,
+    "reason": "A client for e621, an image board with explicit content (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:sixgrid-bin",
+    "minAge": 18,
+    "reason": "A client for e621, an image board with explicit content (read 2026-12-29)."
+  },
+  {
+    "appId": "com.nonpolynomial.intiface_central",
+    "minAge": 18,
+    "reason": "Controls sex toys (read 2026-12-29)."
+  },
+  {
+    "appId": "net.krafting.Lovaflow",
+    "minAge": 18,
+    "reason": "Controls sex toys (read 2026-12-29)."
+  },
+  {
+    "appId": "appimage:intiface:intiface-desktop",
+    "minAge": 18,
+    "reason": "Controls sex toys (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:intiface-desktop",
+    "minAge": 18,
+    "reason": "Controls sex toys (read 2026-12-29)."
+  },
+  {
+    "appId": "pacman-aur:sex",
+    "minAge": 18,
+    "reason": "Prints \"porn-like text\", by its own description (read 2026-12-29)."
+  }
+]

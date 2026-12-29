@@ -5973,21 +5973,6 @@
   {
     "a": [
       {
-        "source": "slackbuilds",
-        "appId": "pCloudDrive"
-      }
-    ],
-    "b": [
-      {
-        "source": "pacman-aur",
-        "appId": "pcloud-drive"
-      }
-    ],
-    "reason": "Homonyms: SlackBuilds.org's \"pCloudDrive\" is \"pCloud client and drive mounter\" (www.pcloud.com), the others are \"pCloud drive. Electron edition.\". Found reading the groups the new source joined, 2026-12-29."
-  },
-  {
-    "a": [
-      {
         "source": "guix",
         "appId": "sterm"
       },
@@ -6309,5 +6294,24 @@
       }
     ],
     "reason": "SlackBuilds.org's \"flare\" is the role-playing game (flarerpg.org); AUR's and Alpine's \"flare\" are the Signal client. It pulled the client into the game. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "go-wrap"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "wrap"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "wrap-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"go-wrap\" and Nixpkgs' \"wrap\" are eprovst/wrap, which formats Fountain screenplays; the AUR's \"wrap-git\" is paul-j-lucas/wrap, a filter that rewraps text. 2026-12-29."
   }
 ]

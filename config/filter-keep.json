@@ -1317,11 +1317,6 @@
   },
   {
     "sources": ["guix"],
-    "name": "python-minimal",
-    "reason": "Program (\"High-level, dynamically-typed programming language\") under a name filter/rules.ts reads as a library's or build input's on Guix."
-  },
-  {
-    "sources": ["guix"],
     "name": "emacs-lucid",
     "reason": "Program (\"The extensible, customizable, self-documenting text editor (with Lucid toolkit)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
   },

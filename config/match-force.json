@@ -6605,8 +6605,8 @@
   },
   {
     "destination": {
-      "source": "pacman-aur",
-      "appId": "wrap-git"
+      "source": "nix-nixpkgs",
+      "appId": "wrap"
     },
     "sources": [
       {
@@ -6781,9 +6781,13 @@
       {
         "source": "slackbuilds",
         "appId": "pCloudDrive"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "pcloud-drive"
       }
     ],
-    "reason": "Same software under another name: SlackBuilds.org's \"pCloudDrive\" (\"pCloud client and drive mounter\", pcloud.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+    "reason": "pCloud Drive, pCloud's own Linux client (an Electron app): SlackBuilds.org's \"pCloudDrive\" and the AUR's \"pcloud-drive\" both package it (pcloud.com). 2026-12-29."
   },
   {
     "destination": {

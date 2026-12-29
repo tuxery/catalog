@@ -31,7 +31,8 @@ const OUTPUT_PATH =
     : fileURLToPath(new URL("../dist/wikidata-suggestions.md", import.meta.url));
 
 const cachePath = cachePathFor("wikidata");
-const items = readWikidataItems(cachePath);
+// Without the items read only for a Steam link, which name no package.
+const items = readWikidataItems(cachePath).filter((item) => Object.keys(item.packages).length > 0);
 if (items.length === 0) {
   console.error(`No Wikidata items in ${cachePath}: run \`pnpm refresh wikidata\` first.`);
   process.exit(1);

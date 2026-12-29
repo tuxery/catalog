@@ -1,27 +1,31 @@
 {
   "source": "wikidata",
-  "fetchedAt": "2026-12-26T22:00:58.371Z",
+  "fetchedAt": "2026-12-29T20:44:44.473Z",
   "url": "https://query.wikidata.org/sparql",
-  "entryCount": 9923,
+  "entryCount": 19003,
   "queries": {
     "packages": "SELECT ?item ?property ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property ?value .\n}",
     "label": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item rdfs:label ?value . FILTER(LANG(?value) = \"en\")\n}",
     "websites": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item wdt:P856 ?value .\n}",
     "repositories": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item wdt:P1324 ?value .\n}",
-    "logos": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item wdt:P154 ?value .\n}"
+    "logos": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item wdt:P154 ?value .\n}",
+    "steam-ids": "SELECT DISTINCT ?item ?value WHERE {\n  ?item wdt:P400 wd:Q388 ; wdt:P1733 ?value .\n  { ?item p:P1733 ?id . ?id pq:P400 wd:Q388 . }\n  UNION { ?item p:P400 ?linux . ?linux ps:P400 wd:Q388 ; prov:wasDerivedFrom/pr:P248 wd:Q337535 . }\n}",
+    "steam-lutris": "SELECT DISTINCT ?item ?value WHERE { ?item wdt:P400 wd:Q388 ; wdt:P1733 [] ; wdt:P7597 ?value . }",
+    "steam-gog": "SELECT DISTINCT ?item ?value WHERE { ?item wdt:P400 wd:Q388 ; wdt:P1733 [] ; wdt:P2725 ?value . }"
   },
   "statements": {
-    "P4655": 930,
+    "P4655": 931,
     "P4435": 402,
-    "P4162": 7137,
-    "P3454": 4539,
+    "P4162": 7139,
+    "P3454": 4540,
     "P3442": 4458,
-    "P3473": 2760,
-    "P3463": 1567,
+    "P3473": 2761,
+    "P3463": 1568,
     "P7788": 3499,
-    "P3499": 4505,
-    "P9045": 629,
-    "P12433": 386,
+    "P3499": 4506,
+    "P9045": 631,
+    "P12433": 387,
     "P8443": 1885
-  }
+  },
+  "steamGames": 9119
 }

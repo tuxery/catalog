@@ -28,6 +28,7 @@ import { GoldenListSchema } from "../src/pipeline/audit";
 import { TriageSuggestionsListSchema } from "../src/pipeline/triage-prompt";
 import { HomeMustHaveListSchema } from "../src/pipeline/home-must-have";
 import { SearchKeywordsListSchema } from "../src/pipeline/search-keywords";
+import { SteamLinkExcludeListSchema } from "../src/pipeline/steam-links";
 
 /**
  * Regenerates every `config/*.json` file's checked-in `.schema.json`
@@ -67,6 +68,10 @@ const SCHEMAS: { schema: z.ZodType; outFile: string }[] = [
   },
   { schema: HomeMustHaveListSchema, outFile: "../src/pipeline/home-must-have.schema.json" },
   { schema: SearchKeywordsListSchema, outFile: "../src/pipeline/search-keywords.schema.json" },
+  {
+    schema: SteamLinkExcludeListSchema,
+    outFile: "../src/pipeline/steam-link-exclude.schema.json",
+  },
   {
     schema: AppStoreTagsListSchema,
     outFile: "../src/curator/enrich/enrich-app-store-tags.schema.json",

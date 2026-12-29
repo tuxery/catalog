@@ -989,7 +989,7 @@ a group holding packages two items link a candidate `match-apart.json`
 entry. The report (`dist/wikidata-suggestions.md`) is for review only:
 the data is thin and community-edited, nothing is merged automatically.
 
-- **Fetch**: `pnpm refresh wikidata`, five SPARQL queries on
+- **Fetch**: `pnpm refresh wikidata`, eight SPARQL queries on
   query.wikidata.org (package ids, then English label, P856 website,
   P1324 repository and P154 logo of the items that have one), one or two
   seconds each. Selecting the items in a subquery or joining the four
@@ -1014,6 +1014,28 @@ the data is thin and community-edited, nothing is merged automatically.
   "to check"; 6 of 15 sampled apart suggestions (the rest are two
   Wikidata items for one product, or a component). 21 of the right ones
   are in `match-force.json`.
+
+### Steam links
+
+Owner decision, 2026-12-29: no page is created for Steam's games, but a game
+we already list links to its Steam page (`links.steam`) when Wikidata says it
+has a Linux version there. Nothing is asked of Steam or Valve.
+
+- **What counts as "on Linux"**: the item's Steam id is qualified "Linux", or
+  its Linux statement cites Steam. The other statements are about something
+  else: a port sold elsewhere (Sacred), or a game known to run through Proton
+  (Deadlock). Most were imported from Steam by Wikidata's editors: Steam's own
+  platform flag, second-hand. Of 45 games drawn at random that pass this test,
+  33 were confirmed by another source (one isn't out on Steam yet), 1 was
+  wrong (Rocket League), and 11 had no source independent of Steam.
+- **Joined by identifier only** (`src/pipeline/steam-links.ts`): the Lutris
+  slug (P7597), the GOG slug (P2725) or a package id. Never by name (of 50
+  such matches read, 30 were other software) nor by website.
+- **Left out**: products that aren't games (Krita, Godot, RetroArch), pages
+  two Steam games claim, and `config/steam-link-exclude.json`.
+- **Not known**: whether the Linux version still works, or the game is still
+  sold. The site must say the information is Wikidata's.
+- 2026-12-29: 9,119 Steam games kept in the cache, 763 games linked.
 
 ## Cross-cutting notes
 

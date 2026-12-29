@@ -226,7 +226,8 @@ function comparableId(source: string, id: string): string {
   return source === "flatpak-flathub" ? id.replace(/\.desktop$/i, "").toLowerCase() : id;
 }
 
-function lookupKey(source: string, id: string): string {
+/** One package's key when looked up by the id a Wikidata property gives. */
+export function lookupKey(source: string, id: string): string {
   return `${source}\u0000${comparableId(source, id)}`;
 }
 

@@ -1,9 +1,10 @@
 import { describe, expect, it } from "vitest";
-import { collectItems, commonsFileName, type SparqlRow } from "./fetch";
+import { collectItems, collectSteamGames, commonsFileName, type SparqlRow } from "./fetch";
 
 const entity = (id: string) => ({ value: `http://www.wikidata.org/entity/${id}` });
 const direct = (id: string) => ({ value: `http://www.wikidata.org/prop/direct/${id}` });
 const literal = (value: string) => ({ value });
+const row = (id: string, value: string): SparqlRow => ({ item: entity(id), value: literal(value) });
 
 describe("collectItems", () => {
   it("folds package and detail rows into one sorted entry per item", () => {
@@ -36,6 +37,37 @@ describe("collectItems", () => {
         websites: ["https://www.mozilla.org/firefox/"],
         logos: ["Firefox logo, 2019.svg"],
       },
+    ]);
+  });
+});
+
+describe("collectSteamGames", () => {
+  const games = collectSteamGames({
+    ids: [
+      row("Q1", "562860"),
+      row("Q2", "10"),
+      row("Q2", "20"),
+      row("Q3", "30"),
+      row("Q698", "40"),
+    ],
+    lutris: [row("Q1", "ion-fury"), row("Q9", "not-on-steam")],
+    gog: [row("Q1", "game/ion_fury")],
+  });
+
+  it("keeps the items with one Steam id, and their Lutris and GOG slugs", () => {
+    expect([...games]).toEqual([
+      ["Q1", { id: "562860", lutris: ["ion-fury"], gog: ["ion_fury"] }],
+      ["Q3", { id: "30" }],
+      ["Q698", { id: "40" }],
+    ]);
+  });
+
+  it("adds them to the items naming a package, or on their own when Lutris or GOG has them", () => {
+    const packages = [{ ...row("Q698", "firefox"), property: direct("P3454") }];
+
+    expect(collectItems(packages, {}, games)).toEqual([
+      { qid: "Q1", packages: {}, steam: { id: "562860", lutris: ["ion-fury"], gog: ["ion_fury"] } },
+      { qid: "Q698", packages: { P3454: ["firefox"] }, steam: { id: "40" } },
     ]);
   });
 });

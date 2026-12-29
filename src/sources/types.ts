@@ -499,7 +499,15 @@ export const PROJECT_LINK_TYPES = [
 
 export type ProjectLinkType = (typeof PROJECT_LINK_TYPES)[number];
 
-export type ProjectLinks = Partial<Record<ProjectLinkType, string>>;
+/**
+ * Links no source declares, added to the finished product: `steam`, the
+ * game's Steam page (`src/pipeline/steam-links.ts`). Not in
+ * `PROJECT_LINK_TYPES`, which the AppStream parsers and the publisher pages
+ * accept from outside.
+ */
+export type StoreLinkType = "steam";
+
+export type ProjectLinks = Partial<Record<ProjectLinkType | StoreLinkType, string>>;
 
 /** One upstream release, as AppStream's `<release version="..." timestamp="...">` lists it. */
 export interface ReleaseEntry {

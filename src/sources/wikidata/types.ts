@@ -30,8 +30,26 @@ export const WIKIDATA_PACKAGE_PROPERTIES = {
 export type WikidataPackageProperty = keyof typeof WIKIDATA_PACKAGE_PROPERTIES;
 
 /**
+ * A game's Steam application id (P1733), kept only when Wikidata backs its
+ * Linux version with Steam itself: the id is qualified "platform: Linux",
+ * or the item's own Linux statement cites Steam. Other Linux statements
+ * come from elsewhere and say nothing of Steam's copy: a port sold on
+ * another store (Sacred), or a game that runs through Proton (Deadlock,
+ * whose reference is AreWeAntiCheatYet). An item with several Steam ids
+ * has none here.
+ */
+export interface WikidataSteamGame {
+  id: string;
+  /** The same game's Lutris slugs (P7597), as in `lutris.net/games/<slug>`. */
+  lutris?: string[];
+  /** Its GOG slugs (P2725), as in `gog.com/game/<slug>`. */
+  gog?: string[];
+}
+
+/**
  * One Wikidata item carrying at least one `WIKIDATA_PACKAGE_PROPERTIES`
- * statement: the software it describes, as Wikidata's editors linked it.
+ * statement, or a Steam game Lutris or GOG has too (`steam`, `packages`
+ * empty): the software it describes, as Wikidata's editors linked it.
  * Truthy statements only (best rank, so a deprecated package name is
  * gone); every list is sorted and deduplicated, and absent when empty.
  */
@@ -42,6 +60,8 @@ export interface WikidataCacheEntry {
   label?: string;
   /** Package ids by property, `{ P4655: ["org.mozilla.firefox"], P3454: ["firefox"] }`. */
   packages: Partial<Record<WikidataPackageProperty, string[]>>;
+  /** Its Steam page, for a game with a Linux version there. */
+  steam?: WikidataSteamGame;
   /** Official website (P856). */
   websites?: string[];
   /** Source code repository (P1324). */
@@ -55,4 +75,6 @@ export interface WikidataFetchMetadata extends FetchMetadata {
   queries: Record<string, string>;
   /** Statements read per package property. */
   statements: Partial<Record<WikidataPackageProperty, number>>;
+  /** Items with a `steam` field. */
+  steamGames: number;
 }

@@ -24,6 +24,17 @@ describe("nixTrackName", () => {
   });
 });
 
+describe("annotateMembers and SlackBuilds.org's or Guix's shorter names", () => {
+  it("doesn't read another source's name against theirs", () => {
+    const members: SourcedPackage[] = [
+      { source: "pacman-aur", name: "kiro-ide", description: "", version: "1" },
+      { source: "slackbuilds", name: "Kiro", description: "", version: "1" },
+    ];
+    const [aur] = annotateMembers(members, (pkg) => pkg.name, new Map());
+    expect(aur?.flavors).toBeUndefined();
+  });
+});
+
 describe("annotateMembers for nixpkgs", () => {
   it("labels the ESR attributes of pname firefox with the esr track, not the stable ones", () => {
     const tracks = trackNames([

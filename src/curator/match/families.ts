@@ -9,6 +9,12 @@ import { axesFromRest, isVariantRest, onlyTrackOrRisk, restAfter, storeIdRest } 
 // read this way.
 const VARIANT_NAMING_SOURCES = new Set(["pacman-aur", "pacman-arch"]);
 
+// Sources whose own names never serve as the base another member's name is
+// read against. Many of theirs join by hand under a shorter name than
+// everyone else's (config/match-force.json): `Kiro` would turn AUR's
+// `kiro-ide` into an "ide" flavor of it, and move the app's id.
+const NOT_A_BASE_SOURCES = new Set(["slackbuilds", "guix"]);
+
 // Stores whose ids are unique and chosen by the publisher: a second listing
 // of the same product there is a separate release line, named after the
 // first one (`discord-canary`, `com.discordapp.DiscordCanary`).
@@ -76,7 +82,11 @@ export function annotateMembers(
   strippedName: (pkg: SourcedPackage) => string,
   tracks: ReadonlyMap<string, string>,
 ): SourcedPackage[] {
-  const bases = new Set(members.map((pkg) => strippedName(pkg).toLowerCase()));
+  const bases = new Set(
+    members
+      .filter((pkg) => !NOT_A_BASE_SOURCES.has(pkg.source))
+      .map((pkg) => strippedName(pkg).toLowerCase()),
+  );
   for (const name of tracks.keys()) bases.add(name);
 
   return members.map((pkg) => {

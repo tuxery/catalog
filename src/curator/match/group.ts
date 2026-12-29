@@ -2,7 +2,9 @@ import { unique } from "helpers4/array";
 import { unorderedPairKey } from "helpers4/string";
 import { createUnionFind, type UnionFind } from "helpers4/structure";
 import type { SourcedPackage } from "../../sources";
+import { MINIMAL_SUFFIX } from "../../sources/guix/normalize";
 import { isGameStoreBuild } from "../../sources/lutris/normalize";
+import { BUILD_SUFFIX } from "../../sources/slackbuilds/normalize";
 import { annotateMembers, dropInTargets, trackNames } from "./families";
 import { homepageKey } from "./homepage";
 import { packageKey, refKey, standaloneAppId } from "./keys";
@@ -326,6 +328,8 @@ export function stripVariantSuffix(pkg: Pick<SourcedPackage, "source" | "name">)
   if (pkg.source === "nix-nixpkgs") return pkg.name.replace(NIX_UNWRAPPED_SUFFIX, "");
   if (pkg.source === "xbps-void") return pkg.name.replace(VOID_32BIT_SUFFIX, "");
   if (pkg.source === "brew-homebrew") return pkg.name.replace(HOMEBREW_VERSION_SUFFIX, "");
+  if (pkg.source === "slackbuilds") return pkg.name.replace(BUILD_SUFFIX, "");
+  if (pkg.source === "guix") return pkg.name.replace(MINIMAL_SUFFIX, "");
   if (!SOURCES_WITH_VARIANT_SUFFIXES.has(pkg.source)) return pkg.name;
   const name = pkg.source === "pacman-aur" ? pkg.name.replace(AUR_APPIMAGE_SUFFIX, "") : pkg.name;
   return name.replace(CHANNEL_WORD_SUFFIX, "").replace(VARIANT_SUFFIX, "");
@@ -715,6 +719,8 @@ function typeSide(pkg: SourcedPackage): TypeSide | undefined {
     const section = pkg.section ?? "";
     return section.startsWith("games-") && !GENTOO_NOT_A_GAME.has(section) ? "game" : undefined;
   }
+  // A menu entry under `Game`, tools for games left out (see its normalize.ts).
+  if (pkg.source === "slackbuilds") return pkg.hasGameCategory ? "game" : undefined;
   if (pkg.source === "snap-snapcraft") {
     // Snapcraft has no game genres (games only carry `hasGameCategory`), so
     // its categories only ever say "app".

@@ -28,6 +28,31 @@ describe("groupPackages", () => {
     expect(groups[0]?.packages).toHaveLength(2);
   });
 
+  it("folds SlackBuilds.org's -bin/-legacy/-opt builds and Guix's -minimal into the plain name", () => {
+    const packages = [
+      pkg({ source: "deb-debian", name: "fzf", appId: "fzf" }),
+      pkg({ source: "slackbuilds", name: "fzf-bin", appId: "fzf-bin" }),
+      pkg({ source: "pacman-arch", name: "love", appId: "love" }),
+      pkg({ source: "slackbuilds", name: "love-legacy072", appId: "love-legacy072" }),
+      pkg({ source: "pacman-arch", name: "cmake", appId: "cmake" }),
+      pkg({ source: "slackbuilds", name: "cmake-opt", appId: "cmake-opt" }),
+      pkg({ source: "guix", name: "cmake-minimal", appId: "cmake-minimal" }),
+    ];
+
+    const groups = groupPackages(packages, NO_OVERRIDES);
+
+    expect(groups.map((group) => group.packages.length)).toEqual([2, 2, 3]);
+  });
+
+  it("keeps a SlackBuilds.org game apart from an app of the same name", () => {
+    const packages = [
+      pkg({ name: "Zoom", appId: "us.zoom.Zoom", categories: ["Network", "VideoConference"] }),
+      pkg({ source: "slackbuilds", name: "zoom", appId: "zoom", hasGameCategory: true }),
+    ];
+
+    expect(groupPackages(packages, NO_OVERRIDES)).toHaveLength(2);
+  });
+
   it("merges an AUR gog-* wrapper (variant suffix included) with the GOG.com listing of the same title", () => {
     const packages = [
       pkg({ source: "gog", name: "Invented Valley" }),

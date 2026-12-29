@@ -3246,5 +3246,3068 @@
       }
     ],
     "reason": "diff-pdf is vslavik's tool, DiffPDF is Qtrac's Qt application: two programs whose names normalize to the same one. Found by the 2026-12-24 screenshot search."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "bless"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "com.github.afrantzis.Bless"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "bless"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "bless-git"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "bless"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "bless"
+      },
+      {
+        "source": "rpm-fedora-appstream",
+        "appId": "bless"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"bless\" is \"Bloom-filter-based error correction tool for NGS reads\" (sourceforge.net/p/bless-ec/wiki/Home/), the others are \"Gtk# Hex Editor\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "focal"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "com.vargary.focal"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "focal-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"focal\" is \"FOCAL language interpreter\" (www.catb.org/retro/), the others are \"Organize tasks & notes in a tree.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "butterfly"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "dev.linwood.butterfly"
+      },
+      {
+        "source": "snap-snapcraft",
+        "appId": "butterfly"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "linwood-butterfly-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "linwood-butterfly-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "butterfly"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"butterfly\" is \"A web terminal based\" (github.com/paradoxxxzero/butterfly), the others are \"Infinite-canvas notes and sketches\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "antares"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "it.fabiodistasio.AntaresSQL"
+      },
+      {
+        "source": "snap-snapcraft",
+        "appId": "antares"
+      },
+      {
+        "source": "appimage",
+        "appId": "Fabio286/antares"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "antares-sql"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "antares-sql-beta-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "antares-sql-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "antares-sql-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "antares"
+      },
+      {
+        "source": "github-releases",
+        "appId": "antares-sql/antares"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"antares\" is \"A tactical space combat game\" (arescentral.org/antares), the others are \"Modern, open source SQL client\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "vinyl"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "page.codeberg.M23Snezhok.Vinyl"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vinyl"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vinyl-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"vinyl\" is \"a state of the art web application accelerator\" (vinyl-cache.org), the others are \"Elegant music player\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "newt"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "newt"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "newt-bin"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "fosrl-newt"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"newt\" is \"Not Erik's Windowing Toolkit - text mode windowing with slang\" (pagure.io/newt), the others are \"Dive deeper into wonderful stories\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "coda"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "coda"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "coda"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"coda\" is \"Common interface to various earth observation data formats\" (stcorp.nl/coda), the others are \"EdgeIQ Agent for Device Management and Workflow Orchestration\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "flashcards"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "flash-cards"
+      },
+      {
+        "source": "snap-snapcraft",
+        "appId": "flashcards"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "lomiri-flashcards-app"
+      },
+      {
+        "source": "deb-ubuntu-appstream",
+        "appId": "lomiri-flashcards-app"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"flashcards\" is \"A simple command line flashcards utility\" (launchpad.net/pyflashcards), the others are \"Flash Cards\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "omega"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "omega-linux"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "omega"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"omega\" is \"Search engine built on Xapian\" (xapian.org/), the others are \"The RPG game Omega\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "ao"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "ao"
+      },
+      {
+        "source": "appimage",
+        "appId": "klauscfhq/ao"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "ao-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"ao\" is \"Cross platform audio library\" (www.xiph.org/ao/), the others are \"Elegant Microsoft To-Do desktop app\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "colibri"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "colibri"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "colibri-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "colibri-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"colibri\" is \"Vendor independent VHDL common library\" (gitlab.com/colibri-cern/colibri), the others are \"Browse without tabs\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "anubis"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "anubis-anti-scraper"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "anubis-git"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "anubis"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "anubis"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "anubis"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "anubis"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "anubis"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "anubis"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "anubis"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"anubis\" is \"SMTP message submission daemon\" (www.gnu.org/software/anubis/manual/), the others are \"Anubis is an anti-scraper tool that protects resources from scraper bots\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "surl"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "surl"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"surl\" is \"URL shortener\" (launchpad.net/surl), the others are \"Ubuntu Store API thin wrapper.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "q"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "q"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "q"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "q-bin"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "q"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "q"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "q"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"q\" is \"line-orientated WYSIWYG editor with a powerful macro facility\" (github.com/duncan-roe/q/), the others are \"run SQL directly on CSV or TSV files\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "nexus"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "nexus"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "nexus-bin"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "nexus"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"nexus\" is \"Maven repository manager\" (www.sonatype.com/nexus-repository-oss), the others are \"Full-feature WAMP v2 router and client written in Go\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "swell"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "swell"
+      },
+      {
+        "source": "appimagehub",
+        "appId": "1319016"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "swell"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"swell\" is \"Windows emulation layer\" (www.cockos.com/wdl/), the others are \"Swell\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "hubbub"
+      }
+    ],
+    "b": [
+      {
+        "source": "appimage",
+        "appId": "tobberydberg/hubbub"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"hubbub\" is \"HTML5 compliant parsing library\" (www.netsurf-browser.org/projects/hubbub/), the others are \"A Mattermost-style desktop app for Nextcloud: chat, calls, mail, calendar, tasks, notes an\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "onyx"
+      }
+    ],
+    "b": [
+      {
+        "source": "appimage",
+        "appId": "MainframeHQ/onyx"
+      },
+      {
+        "source": "appimagehub",
+        "appId": "1237205"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "onyx"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "onyx"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"onyx\" is \"Gopher protocol engine\" (github.com/classilla/overbitenx), the others are \"Decentralized messaging application based on PSS\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "paranoia"
+      }
+    ],
+    "b": [
+      {
+        "source": "appimage",
+        "appId": "Altumptic/paranoia"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "paranoia-bin"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "paranoia"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"paranoia\" is \"text adventure game\" (slackware.uk/slackware/slackware-3.4/source/y/bsdgames/), the others are \"Paranoia — open-source reverse engineering platform\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "spindle"
+      }
+    ],
+    "b": [
+      {
+        "source": "appimage",
+        "appId": "fukuyori/Spindle"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"spindle\" is \"Scalable library loading in HPC environments\" (github.com/hpc/Spindle), the others are \"Native EPUB reader with highlights, search and local AI translation\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "repeat"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "repeat"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"repeat\" is \"Repeat command N times every S seconds\" (github.com/lqez/repeat), the others are \"Utility to run and repeat commands and capture its output.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "alps"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "alps"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "alps"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"alps\" is \"Algorithms and Libraries for Physics Simulations\" (alps.comp-phys.org/), the others are \"A simple and extensible webmail\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "badass"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "badass"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"badass\" is \"Hacking contribution graphs in git\" (github.com/umayr/badass), the others are \"Advanced 6502 assembler with embedded lua.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "battery-notify"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "battery-notify"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "battery-notify-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"battery-notify\" is \"Battery status app\" (gitlab.com/dslackw/battery-notify), the others are \"A simple battery notifier for Linux.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "bkt"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "bkt"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "bkt"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "bkt"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "bkt"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"bkt\" is \"count repeats in input\" (slackware.uk/~urchlay/repos/misc-scripts/), the others are \"A subprocess caching utility\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "blit"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "blit"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "blit-bin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"blit\" is \"m68k blit emulator\" (github.com/timnewsham/blit), the others are \"High-performance file transfer CLI and daemon\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "colin"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "colin"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "colin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"colin\" is \"a structural analysis application\" (sourceforge.net/projects/colin2), the others are \"Tool to check generic rules/best-practices for containers/images/dockerfiles.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "chess"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "chess.app"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "chess.app"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "chess.app"
+      },
+      {
+        "source": "deb-debian-appstream",
+        "appId": "chess.app"
+      },
+      {
+        "source": "deb-ubuntu-appstream",
+        "appId": "chess.app"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"chess\" is \"Full chess implementation\" (www.gnu.org/software/chess/), the others are \"Chess for GNUstep ported from OPENSTEP\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "cobra"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "cobra-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"cobra\" is \"Coefficient-based reconstruction of arithmetic\" (github.com/trailofbits/CoBRA), the others are \"An interactive (fast) static source code analyzer\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "conquest"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "conquest-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"conquest\" is \"RTS game\" (github.com/jtrulson/conquest/), the others are \"Conquest is a feature-rich and malleable command & control/post-exploitation framework dev\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "countdown"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "countdown"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "countdown-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"countdown\" is \"Counts to zero with a text user interface\" (github.com/antonmedv/countdown), the others are \"Track events until they happen or since they happened\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "cpass"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "cpass"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"cpass\" is \"Textual interface for pass\" (github.com/OliverLew/cpass), the others are \"A terminal password manager written in Rust.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "cpat"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "cpat"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "cpat"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "cpat"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "cpat"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"cpat\" is \"Alignment-free distinction between coding and noncoding RNA\" (wlcb.oit.uci.edu/cpat/), the others are \"A curses based solitaire/patience collection of 9 games\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "cuttlefish"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "cuttlefish-bin"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "cuttlefish"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"cuttlefish\" is \"GTK client for PeerTube\" (cuttlefish.ch), the others are \"Build compacted de Bruijn graphs from references or reads\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "dionysus"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "dionysus-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"dionysus\" is \"Local search for universal constants and scientific values\" (www.gnu.org/software/dionysus/), the others are \"Simple GTK4 application launcher for Wayland\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "elm"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "elm"
+      },
+      {
+        "source": "slackware",
+        "appId": "elm"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"elm\" is \"Programming language for Web applications\" (elm-lang.org), the others are \"The Elm Mail System\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "express"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "express"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"express\" is \"Streaming quantification for high-throughput genomic sequencing\" (bio.math.berkeley.edu/eXpress), the others are \"Official Express App for Linux\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "findpkg"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "findpkg"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "findpkg-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"findpkg\" is \"find Slackware packages\" (sourceforge.net/projects/findpkg), the others are \"A fast command not found hook\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "fusion"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "fusion"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"fusion\" is \"The Fusion programming language transpiler (fut)\" (fusion-lang.org), the others are \"Simple wlan management tool with gnu-like syntax\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "gem"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "gem"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "gem"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "gem"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "gem"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "Gem"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"gem\" is \"a simple gemini server\" (github.com/wrclark/gem), the others are \"Command-line tool written in bash to backup and manage Gnome extensions and their configs\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "goal"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "goal-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"goal\" is \"Embeddable scripting array language\" (anaseto.codeberg.page/goal-docs/), the others are \"Hierarchical goal tracker CLI\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "go-wrap"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "gowrap-bin"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "gowrap"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"go-wrap\" is \"Format Fountain screenplays\" (github.com/eprovst/wrap), the others are \"Generate decorators for Go interfaces\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "grub-qemu"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "grub-qemu"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"grub-qemu\" is \"GRand Unified Boot loader (qemu version)\" (www.gnu.org/software/grub/), the others are \"a lightweight App for Preview full GRUB\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "i3-autotiling"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "i3-auto-tiling"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"i3-autotiling\" is \"Automatically tile windows in i3 and Sway\" (github.com/nwg-piotr/autotiling), the others are \"Automatic, optimal tiling for i3wm\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "icbm"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "icbm"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"icbm\" is \"extensible threaded ICB client in Perl\" (co.ordinate.org/icbm/), the others are \"It's a ClipBoard Manager! For wlroots-based wayland WMs. Written in Rust (🚀🚀🚀)\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "imp"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "imp"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "imp-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"imp\" is \"Integrative modeling platform\" (integrativemodeling.org), the others are \"A simple command-line image manipulation program\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "inferno"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "inferno-git"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "inferno"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "inferno"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "inferno"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"inferno\" is \"Compact operating system for building cross-platform distributed systems\" (www.inferno-os.org), the others are \"A Rust port of FlameGraph\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "ir"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "ir"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "ir-bin"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"ir\" is \"LV2 convolution reverb\" (tomszilagyi.github.io/plugins/ir.lv2), the others are \"Run standalone R scripts from embedded dependency metadata\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "jamm"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "jamm-bin"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"jamm\" is \"Peak finder for NGS datasets\" (github.com/mahmoudibrahim/JAMM), the others are \"Jamm is a lightweight video collaboration app for remote teams\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "karma"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "karma-dashboard"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "karma-dashboard-bin"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "karma"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "karma-runner"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "www-apps/karma-bin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"karma\" is \"ATNF CSIRO Karma signal and image processing\" (www.atnf.csiro.au/computing/software/karma), the others are \"Alert dashboard for Prometheus Alertmanager\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "Kiro"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "kiro"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "kiro-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"Kiro\" is \"The AI IDE for prototype to production\" (kiro.dev/), the others are \"A tiny UTF-8 text editor\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "leo"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "leo"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "leo"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"leo\" is \"Gemini client written in Python\" (github.com/xyzshantaram/leo), the others are \"Outliner, Editor, and Personal Information Manager\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "lexy"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "lexy"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "lexy"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"lexy\" is \"C++ parser combinator library\" (lexy.foonathan.net/), the others are \"A CLI tool to fetch tutorials from Learn X in Y Minutes\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "morpheus"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "morpheus"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "morpheus"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"morpheus\" is \"Multicellular simulation\" (gitlab.com/morpheus.lab/morpheus), the others are \"A mass spectrometry–based proteomics database search algorithm\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "orange"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "orange-bin"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"orange\" is \"Component-based data mining framework\" (orangedatamining.com/), the others are \"Cross-platform local file search engine\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "owl"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "owl"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "owl"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"owl\" is \"Functional Scheme dialect\" (haltp.org/posts/owl.html), the others are \"Parser generator for visibly pushdown languages.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "page"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "page-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "page"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "x11-wm/page"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "page"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"page\" is \"Python Tkinter GUI builder\" (sourceforge.net/projects/page/), the others are \"Pager powered by neovim and inspired by neovim-remote\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "Pivy"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "pivy"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"Pivy\" is \"a Coin binding for Python\" (coin3d.github.io), the others are \"Tools for using PIV smartcards/Yubikeys with ssh-agent and disk encryption\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "pls"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "pls"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "pls-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "pls"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"pls\" is \"Perl language server\" (metacpan.org/release/PLS), the others are \"Prettier `ls` for the pros\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "positron"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "positron-bin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"positron\" is \"Data Science IDE\" (positron.posit.co), the others are \"Desktop application that allows you to manage your movie and show watchlist.(Prebuilt vers\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "pw"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "pw"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "pw-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"pw\" is \"Monitor recent lines of output from pipe\" (www.kylheku.com/cgit/pw/), the others are \"A simple password manager\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "salmon"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "salmon"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "salmon"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "salmon"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "salmon"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "salmon"
+      },
+      {
+        "source": "guix",
+        "appId": "salmon"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"salmon\" is \"afterstep-style load monitor applet\" (slackware.uk/~urchlay/src/salmon-readme.txt), the others are \"Highly-accurate & wicked fast transcript-level quantification from RNA-seq reads using lig\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "savvy"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "savvy"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "savvy-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"savvy\" is \"Interface to various variant calling formats\" (github.com/statgen/savvy/), the others are \"Command line tool for savvy services services\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "scroll"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "scroll"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "scroll-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"scroll\" is \"Roguelike game\" (joeyh.name/code/scroll/), the others are \"Tools for thought. An extensible alternative to Markdown.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "seek"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "seek-bin"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"seek\" is \"Gene co-expression search engine\" (seek.princeton.edu), the others are \"Color-Grep for ANSI/UTF8\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "shh"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "shh"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "shh"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"shh\" is \"Reversible encrypted PNG container\" (github.com/rizitis/shh), the others are \"Automatic systemd service hardening guided by strace profiling\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "silk"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "silk"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "silk"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"silk\" is \"front end to the Slackware package managers\" (github.com/antonioleal/silk), the others are \"The System for Internet Level Knowledge (SiLK) is an efficient network flow collection and\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "Sl"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "sl-git"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "sl"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "sl"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "sl"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "sl"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "sl"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "sl"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "sl"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "sl"
+      },
+      {
+        "source": "eopkg-solus",
+        "appId": "sl"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "app-misc/sl"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "sl"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "sl"
+      },
+      {
+        "source": "guix",
+        "appId": "sl"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"Sl\" is \"ls with enhancements\" (web.archive.org/web/20131228142311/http://practicalthought.com/sl/), the others are \"Steam Locomotive runs across your terminal when you type \"sl\" as you meant to type \"ls\"\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "snap"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "snap-git"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "snap"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "snap"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "snap"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"snap\" is \"Visual, blocks based programming language\" (snap.berkeley.edu), the others are \"Stanford Network Analysis Platform (SNAP) is a general purpose, high performance system fo\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "spettro"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "spettro-bin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"spettro\" is \"music player with logarithmic spectrum display\" (martinwguy.net/spettro/), the others are \"Terminal coding assistant with multi-agent workflows\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "sun"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "sun-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"sun\" is \"Slackware Update Notifier\" (dslackw.gitlab.io/sun), the others are \"Simple library and application that shows sunset and sunrise based on your latitude,longit\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "swift"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "swift-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "swift-bin-6.1"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "swift-bin-development"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "swift"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "swiftPackages.swift"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "swiftPackages.swift-unwrapped"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "swiftPackages.swiftNoSwiftDriver"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "swift"
+      },
+      {
+        "source": "guix",
+        "appId": "swift"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"swift\" is \"a Jabber client from Isode\" (swift.im), the others are \"Binary builds of the Swift programming language\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "thoth"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "thoth"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "thoth-bin"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"thoth\" is \"Question-based notetaking tool\" (git.sr.ht/~sporeball/thoth), the others are \"Terminal scratchpad inspired by the Heynote app\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "tlsclient"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "tlsclient"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "tls-client-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"tlsclient\" is \"Port of tlsclient(1) of Plan 9 for Unix\" (sr.ht/~moody/tlsclient/), the others are \"net/http.Client-like HTTP client with selectable TLS fingerprints\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "tracker"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "tracker"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "tracker-bin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"tracker\" is \"semantic data storage search engine\" (projects.gnome.org/tracker/), the others are \"A terminal-based real-time satellite tracking and orbit prediction application\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "trashy"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "trashy"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "trashy-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "trashy-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "trashy"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"trashy\" is \"freedesktop rubbish bin for the shell\" (slackermedia.info/trashy), the others are \"a cli system trash manager, alternative to rm and trash-cli\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "twitter"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "twitter"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"twitter\" is \"An API and command-line toolset for Twitter\" (mike.verdone.ca/twitter/), the others are \"Unnofficial Twitter desktop application\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "vellum"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "vellum"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vellum-annotate"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vellum-annotate-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vellum-annotate-git"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vellum-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vellum-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "vellum"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"vellum\" is \"Go finite state transducer\" (github.com/blevesearch/vellum), the others are \"Featherweight wallpaper manager for Wayland: a tiny daemon, CLI and TUI\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "vex"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "vex"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vex-git"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "vex"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"vex\" is \"Patched version of VEX to work with PyVEX\" (github.com/angr/vex), the others are \"Executes all permutations of a shell command with a pattern syntax\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "vmd"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "vmd"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vmd-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vmd-bin-alpha"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vmd-molfile-plugins"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "vmd-src"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "sci-chemistry/vmd"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"vmd\" is \"Terminal Markdown Viewer\" (github.com/charlespascoe/), the others are \"Visual Molecular Dynamics (official binary build)\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "wfetch"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "wfetch"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"wfetch\" is \"Command-line tool to display weather info\" (github.com/Gcat101/Wfetch), the others are \"system information fetch tool written with zig\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "xnap"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "xnap"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"xnap\" is \"X11 mouse cursor snapping utility\" (github.com/uint23/xnap), the others are \"OpenNap Client.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "xvi"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "xvi-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"xvi\" is \"tiny but full-featured vi clone\" (codeberg.org/martinwguy/xvi), the others are \"Hex editor with ncurses based user interface\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "translate"
+      }
+    ],
+    "b": [
+      {
+        "source": "deb-debian",
+        "appId": "translate"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "translate"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"translate\" is \"command line translator\" (github.com/terryyin/google-translate-python), the others are \"translates words from English into German or viceversa\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "eye"
+      }
+    ],
+    "b": [
+      {
+        "source": "deb-ubuntu",
+        "appId": "eye"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"eye\" is \"Small image feature detector using machine learning\" (www.astromatic.net/software/eye), the others are \"semantic web reasoning engine\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "patman"
+      }
+    ],
+    "b": [
+      {
+        "source": "deb-debian",
+        "appId": "patman"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "patman"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"patman\" is \"Patch automation tool\" (github.com/nxtboot/patman), the others are \"rapid alignment of short sequences to large databases\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "envision"
+      }
+    ],
+    "b": [
+      {
+        "source": "rpm-fedora",
+        "appId": "envision"
+      },
+      {
+        "source": "rpm-fedora-appstream",
+        "appId": "envision"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"envision\" is \"graphics editing tool for Atari 8-bit systems\" (atari.miribilist.com/envision/index.html), the others are \"UI for building, configuring, and running Monado\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "cloudflare-cli"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "cloudflare-cli"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "cloudflare-cli"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"cloudflare-cli\" is \"CLI to edit Cloudflare DNS records\" (github.com/earlchew/cloudflare-cli), the others are \"CLI for interacting with Cloudflare\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "ecm"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "ecm"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "ecm"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "ecm-32bit"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"ecm\" is \"Error code modeler\" (github.com/alucryd/ecm-tools), the others are \"Elliptic Curve Method for Integer Factorization\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "em"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "em"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"em\" is \"Highlight some PATTERN in terminal's STDOUT\" (em.readthedocs.org/), the others are \"Editor for Mortals\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "config"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "freebsd.config"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"config\" is \"Ubiquitous config.guess and config.sub scripts\" (savannah.gnu.org/projects/config), the others are \"no description\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "homer"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "homer"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"homer\" is \"Motif discovery and next generation sequencing analysis\" (homer.ucsd.edu/homer), the others are \"Very simple static homepage for your server\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "mktoc"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "mktoc"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"mktoc\" is \"create TOC files for audio CDs\" (pythonhosted.org/mktoc/), the others are \"Markdown Table of Content generator\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "adl"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "adl"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"adl\" is \"compiler and runtime for adventure definition language\" (adl.sourceforge.net/), the others are \"Popcorn anime scraper/downloader + trackma wrapper\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "build"
+      }
+    ],
+    "b": [
+      {
+        "source": "rpm-opensuse",
+        "appId": "build"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "dev-python/build"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"build\" is \"Massively-parallel build system implemented on top of GNU make\" (www.codesynthesis.com/projects/build/), the others are \"Build packages in a reproducible way\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "doc++"
+      }
+    ],
+    "b": [
+      {
+        "source": "rpm-rpmfusion",
+        "appId": "doc"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"doc++\" is \"Documentation system for C, C++, IDL, and Java\" (docpp.sourceforge.net), the others are \"Diagnose unhealthy DNS domains\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "otter"
+      }
+    ],
+    "b": [
+      {
+        "source": "ebuild-gentoo",
+        "appId": "sci-mathematics/otter"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"otter\" is \"Web browser\" (otter-browser.org/), the others are \"An Automated Deduction System\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "watch-fs"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "watchfs"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"watch-fs\" is \"monitor files changes\" (github.com/borntyping/watch-fs), the others are \"Filesystem watcher\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "pause"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "pause"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"pause\" is \"don't exit, efficiently\" (gitlab.com/chrisabela/pause), the others are \"Wait for signal\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "selene"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "io.github.alamahant.Selene"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "selene"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "selene"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "selene"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "selene"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"selene\" is \"Lua C++11 bindings\" (github.com/jeremyong/Selene), the others are \"Tor-based p2p chat and file sharing manager\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "inform"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "inform"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "inform-git"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "dev-lang/inform"
+      }
+    ],
+    "b": [
+      {
+        "source": "flatpak-flathub",
+        "appId": "com.inform7.IDE"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"inform\" is \"The Inform 6 compiler\" (jxself.org/git/inform.git), the others are \"Write interactive fiction\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "pebble"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "pebble"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "pebble"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "pebble-bin"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "pebble"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "pebble"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "pebble"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "pebble"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "pebble"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "dev-java/pebble"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "dev-python/pebble"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"pebble\" is \"RocksDB/LevelDB inspired key-value database in Golang\" (github.com/cockroachdb/pebble), the others are \"Pebble - take control of your internal daemons!\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "hal"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "hal"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "hal-flash"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "hal-flash-git"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "hal-info"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"hal\" is \"Hardware analyzer for netlists\" (github.com/emsec/hal), the others are \"Hardware Abstraction Layer\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "colamd"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "sci-libs/colamd"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "colamd-bin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"colamd\" is \"sparse matrix ordering routines\" (faculty.cse.tamu.edu/davis/suitesparse.html), the others are \"A free, elegant Markdown editor anyone can pick up. No toolbars, no clutter, and the file \". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "andromeda"
+      }
+    ],
+    "b": [
+      {
+        "source": "appimage",
+        "appId": "NicoVIII/Andromeda-for-GOG"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"andromeda\" is \"qt file manager\" (bit.ly/andromeda-file-manager), the others are \"Andromeda is a game manager for GOG games with a focus on linux systems (for Windows and m\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "tt"
+      }
+    ],
+    "b": [
+      {
+        "source": "appimage",
+        "appId": "pm98zz-c/tT"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "tt"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "tt-bin"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "tt"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"tt\" is \"Tetris for Terminals\" (www.miketaylor.org.uk/tech/tt/), the others are \"Simple Time Tracker\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "edit"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "edit-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "edit"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"edit\" is \"text editor\" (github.com/microsoft/edit), the others are \"An experimental text editor, a relaxing mix of vi & acme.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "dfm"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "dfm"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"dfm\" is \"Dylan's File Manager\" (github.com/dylanaraps/dfm), the others are \"Utility for managing dotfiles\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "dice"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "dice-emu"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "dice"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "dice"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"dice\" is \"Discrete Integrated Circuit Emulator\" (adamulation.blogspot.com/), the others are \"A simple dice game\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "jrnlc"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "jrnlc"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"jrnlc\" is \"command line based journal\" (github.com/thexhr/jrnlc), the others are \"A fast, minimal, terminal-based journaling tool written in C++ with plain-text storage.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "rex"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "rex-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "rex-git"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "rex-preview-bin"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "rex"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "rex"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "Rex"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "rex"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "rex"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "app-admin/rex"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "rex"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"rex\" is \"Remote execution utility\" (www.gnu.org.ua/software/rex/), the others are \"The multiplexer for all work (Superlogical Rex server and CLI)\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "pkg"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "pkg"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "pkg"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "vercel-pkg"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"pkg\" is \"Simple and fast package manager for the SlackBuilds.org repo\" (gitlab.com/M0M097/pkg), the others are \"Package your Node.js project into an executable\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "siggen"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "siggen"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"siggen\" is \"Signal generation tools\" (github.com/bleskodev/siggen), the others are \"Curses based signal generator\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "himitsu-git"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "himitsu"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "himitsu-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "himitsu"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "himitsu"
+      },
+      {
+        "source": "guix",
+        "appId": "himitsu"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"himitsu-git\" is \"Himitsu git credential helper\" (git.sr.ht/~sircmpwn/himitsu-git), the others are \"Secret storage manager (passwords, credentials, miscellaneous)\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "sgrep"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "sgrep"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "sgrep"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "sgrep"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "app-text/sgrep"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"sgrep\" is \"sorted grep\" (sgrep.sourceforge.net/), the others are \"SGML/XML query tool for structural pattern matching\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "wifi-radar"
+      }
+    ],
+    "b": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "wifi-radar-monkeys"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"wifi-radar\" is \"wireless network tool\" (wifi-radar.tuxfamily.org/), the others are \"Cyberpunk radar dashboard of every device on your Wi-Fi network\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "spqr"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "sci-libs/spqr"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "spqr"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"spqr\" is \"sparse matrix factoring routines\" (faculty.cse.tamu.edu/davis/suitesparse.html), the others are \"Generate a QR code payload for initiating a SEPA transfer\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "vv"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "vv"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"vv\" is \"Image viewer for the terminal\" (wolf.nereid.pl/posts/image-viewer/), the others are \"Universal data/genomic file viewer — CLI + ncurses TUI\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "wterm"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "wterm-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"wterm\" is \"VT102 Terminal Emulator\" (sourceforge.net/projects/wterm), the others are \"xterm for wayland (simple wayland st suckless terminal)\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "xkblayout"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "xkblayout"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"xkblayout\" is \"XKB layout template generator\" (gitlab.freedesktop.org/whot/xkblayout), the others are \"Print the current xkb keyboard layout\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "x-resize"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "x-resize"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"x-resize\" is \"Dynamic display resizing leveraging udev events\" (gitlab.com/Apteryks/x-resize/), the others are \"A manual implementation of auto resizing for non-GNOME environments (like XFCE) running un\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "bacon"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "bacon"
+      }
+    ],
+    "b": [
+      {
+        "source": "deb-debian",
+        "appId": "bacon"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "bacon"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "bacon"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "bacon"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "dev-ruby/bacon"
+      },
+      {
+        "source": "brew-homebrew",
+        "appId": "bacon"
+      },
+      {
+        "source": "guix",
+        "appId": "bacon"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"bacon\" is \"BASIC to C translator\" (chiselapp.com/user/bacon/repository/bacon/home), the others are \"background code checker\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "smc"
+      },
+      {
+        "source": "rpm-rpmfusion",
+        "appId": "smc"
+      }
+    ],
+    "b": [
+      {
+        "source": "nix-nixpkgs",
+        "appId": "smc"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"smc\" is \"Secret Maryo Chronicles\" (www.secretmaryo.org/), the others are \"Generate state machine code from text input (state diagram)\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "tome"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "tome-bin"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "tome"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "games-roguelike/tome"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"tome\" is \"Tales of Maj'Eyal - RPG game\" (te4.org/), the others are \"Git integrated cross-platform markdown editor.(Prebuilt version.Use system-wide electron)\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "zoom"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "zoom"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "zoom"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "zoom-koenrin"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"zoom\" is \"play interactive fiction games\" (www.logicalshift.co.uk/unix/zoom/), the others are \"Video Conferencing and Web Conferencing Service\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "pCloudDrive"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "pcloud-drive"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"pCloudDrive\" is \"pCloud client and drive mounter\" (www.pcloud.com), the others are \"pCloud drive. Electron edition.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "sterm"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "sterm"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "sterm"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "sterm-git"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"sterm\" is \"Simple serial terminal\" (github.com/wentasah/sterm), the others are \"A simple terminal emulator based on the VTE library\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "7plus"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "7plus"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"7plus\" is \"encoder vaguely similar to Unix's UUENCODE\" (web.archive.org/web/20120117043523/http://www.linux-ax25.org/wiki/7Plus), the others are \"Unofficial 7Plus desktop application.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "bitrot"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "bitrot-git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"bitrot\" is \"dectects bit rotten files\" (github.com/ambv/bitrot), the others are \"Bitrot audio plugins (LV2, VST2 and LADSPA)\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "csync"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "csync"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "csync-bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "csync-release"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"csync\" is \"file synchronizer\" (csync.org), the others are \"Share your clipboard between different devices\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "notepad++"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "notepad++"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "notepad"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "notepad--"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "notepad---bin"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "notepad---git"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"notepad++\" is \"A powerful text editor from the Windows universe\" (notepad-plus-plus.org/), the others are \"A simple notepad for GNU/Linux distributions\" and their namesakes. Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "carp"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "carp-git"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "carp"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"carp\" is \"Statically typed Lisp without a garbage collector\" (carp-lang.org/), the others are \"EncFS gui and cli front-end\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "DownTube"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "downtube"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"DownTube\" is \"download videos from youtube\" (github.com/rizitis/DownTube), the others are \"O Downtube é um downloader de vídeos do YouTube, minimalista, simples, rápido.\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "amd"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "sci-libs/amd"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "amd"
+      }
+    ],
+    "reason": "Homonyms: SlackBuilds.org's \"amd\" is \"sparse matrix ordering routines\" (faculty.cse.tamu.edu/davis/suitesparse.html), the others are \"An Automated Motif Discovery Tool Using Stepwise Refinement of Gapped Consensuses\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "usearch"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "usearch"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "usearch"
+      }
+    ],
+    "reason": "Homonyms: Guix's \"usearch\" is \"Similarity search engine\" (unum.cloud/usearch), the others are \"Open-source usearch\". Found reading the groups the new source joined, 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "rofi-pass-wayland"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "rofi-pass-wayland-git"
+      }
+    ],
+    "b": [
+      {
+        "source": "guix",
+        "appId": "rofi-pass"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "rofi-pass"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "rofi-pass"
+      }
+    ],
+    "reason": "rofi-pass-wayland (github.com/Seme4eg/rofi-pass-wayland) is another developer's Wayland fork of rofi-pass (github.com/carnager/rofi-pass). Guix lists both, which joined the two apps. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "guix",
+        "appId": "gnome-backgrounds"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "gnome-backgrounds"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "gnome-backgrounds-macos"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "gnome-backgrounds-macos-git"
+      }
+    ],
+    "reason": "AUR's gnome-backgrounds-macos is a set of macOS wallpapers in GNOME's format, not GNOME's own backgrounds. Guix's and SlackBuilds.org's descriptions joined the two. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "youtube-music"
+      },
+      {
+        "source": "appimage",
+        "appId": "th-ch/youtube-music"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "youtube-music-desktop-v2-git"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "youtube-music-pake"
+      }
+    ],
+    "reason": "YouTube Music Desktop App by pear-devs (formerly th-ch) against two unrelated wrappers (niiithish's ytmdesktop and a Pake build). SlackBuilds.org's description joined them. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "cinelerra"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "cinelerra-gg"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "cinelerra-cv"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "cinelerra-cv-git"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "cinelerra"
+      }
+    ],
+    "reason": "Cinelerra-GG (cinelerra-gg.org) and Cinelerra-CV are two forks with their own teams, already two apps. SlackBuilds.org's bare \"cinelerra\" is the GG one and joined them. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "nodejs24-bin"
+      }
+    ],
+    "b": [
+      {
+        "source": "rpm-fedora",
+        "appId": "nodejs24-bin"
+      }
+    ],
+    "reason": "SlackBuilds.org's nodejs24-bin is Node.js itself (the project's own binaries); Fedora's package of that name only holds unversioned symlinks. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "slackbuilds",
+        "appId": "flare"
+      },
+      {
+        "source": "guix",
+        "appId": "flare-engine"
+      },
+      {
+        "source": "guix",
+        "appId": "flare-game"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "flare"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "flare"
+      },
+      {
+        "source": "flatpak-flathub",
+        "appId": "de.schmidhuberj.Flare"
+      }
+    ],
+    "reason": "SlackBuilds.org's \"flare\" is the role-playing game (flarerpg.org); AUR's and Alpine's \"flare\" are the Signal client. It pulled the client into the game. 2026-12-29."
   }
 ]

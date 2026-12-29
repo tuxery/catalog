@@ -4513,5 +4513,2315 @@
       }
     ],
     "reason": "openSUSE's freeciv package holds Freeciv's server and ruleset editor, and its AppStream lists only those two (the ruleset editor first, \"Ruleset editor for the Freeciv game\"); the game's clients are its freeciv-gtk3/gtk4/qt/sdl packages. Grouped by package name with the Freeciv game, it named the game's card \"Freeciv ruleset editor\" and gave it the editor's all-ages rating: it belongs with the ruleset editor (kept apart from the game in match-apart.json)."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.kde.labplot"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "labplot2"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"labplot2\" (\"interactive graphing and analysis of scientific data\", labplot.kde.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "tilem"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "tilem2"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"tilem2\" (\"TI-calculator emulator for linux\", lpg.ticalc.org/prj_tilem). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "iverilog-git"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "verilog"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"verilog\" (\"Icarus Verilog Complier\", steveicarus.github.io/iverilog). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "ams"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "alsamodularsynth"
+      },
+      {
+        "source": "guix",
+        "appId": "alsa-modular-synth"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"alsamodularsynth\", Guix's \"alsa-modular-synth\" (\"realtime modular synthesizer and effect processor\", alsamodular.sourceforge.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "com.ylsoftware.qmmp.Qmmp"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "qmmp-qt5"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"qmmp-qt5\" (\"QT based multimedia player\", qmmp.ylsoftware.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "emwm-utils"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "mwm-utils"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"mwm-utils\" (\"utilities for emwm\", fastestcode.org/emwm.html). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "autotiling-git"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-autotiling"
+      },
+      {
+        "source": "guix",
+        "appId": "i3-autotiling"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-autotiling\", Guix's \"i3-autotiling\" (\"i3/sway window tiling switches\", github.com/nwg-piotr/autotiling). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "rpm-opensuse",
+      "appId": "rofi-wayland"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "rofi-lbonn-wayland"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"rofi-lbonn-wayland\" (\"wayland window switcher\", github.com/lbonn/rofi). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "qstlink2-git"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "QStlink"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"QStlink\" (\"cross-platform STLinkV2 GUI\", github.com/fpoussin/QStlink2). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "algol68g"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "a68g"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"a68g\" (\"Algol 68 compiler-interpreter\", algol68genie.nl/en/algol-68-genie). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "com.jetbrains.IntelliJ-IDEA-Community"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "idea"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"idea\" (\"Development IDE\", jetbrains.com/idea). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "kawa"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "kawa.bin"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"kawa.bin\" (\"Scheme implementation running on the Java Virtual Machine\", gnu.org/software/kawa/index.html). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "elan-lean"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "lean-elan"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"lean-elan\" (\"toolchain manager for the lean prover\", github.com/leanprover/elan). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.gnome.meld"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "meld3"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"meld3\" (\"a visual diff and merge tool\", meldmerge.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "miller"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "mlr"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"mlr\" (\"structured text processor\", johnkerl.org/miller/doc). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "mongosh"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "mongodb-shell"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"mongodb-shell\" (\"MongoDB Shell\", mongodb.com/try/download/shell). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "ncurses-hexedit"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "nchexedit"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"nchexedit\" (\"ncurses-based hex editor\", rogoyski.com/adam/programs/hexedit). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "original-awk"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "onetrueawk"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"onetrueawk\" (\"port of original UNIX awk\", github.com/onetrueawk/awk). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "python3-hy"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-hylang"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-hylang\" (\"Lisp dialect that's embedded in Python\", hylang.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "reuse"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "reuse-tool"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"reuse-tool\" (\"License Compliance Tool\", reuse.software). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "src"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "src-vcs"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"src-vcs\" (\"Simple Revision Control\", catb.org/~esr/src). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "valentina-studio"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "vstudio"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"vstudio\" (\"Valentina Studio DB Management\", valentina-db.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "ace-of-penguins"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "ace"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"ace\" (\"a set of Unix/X solitaire games\", delorie.com/store/ace). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "arnold-bin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "arnold-cpc"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"arnold-cpc\" (\"Amstrad CPC emulator\", sourceforge.net/projects/arnold.berlios). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "com.github.bvschaik.julius"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "caesar3"
+      },
+      {
+        "source": "slackbuilds",
+        "appId": "julius-game"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"caesar3\", SlackBuilds.org's \"julius-game\" (\"Julius re-implementation of Caesar III engine\", github.com/bvschaik/julius). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "clock-signal"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "clksignal"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"clksignal\" (\"emulator for various classic computing platforms\", github.com/TomHarte/CLK). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.nongnu.enigma"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "enigma-marbles"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"enigma-marbles\" (\"puzzle game using marbles, clone of Oxyd/Rock'n'Roll\", nongnu.org/enigma). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "fallout1-ce-game"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "fallout1-ce"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"fallout1-ce\" (\"Fallout Community Edition\", github.com/alexbatalov/fallout1-ce). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "rpm-fedora",
+      "appId": "haxima"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "haxima-nazghul"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"haxima-nazghul\" (\"role-playing game\", sourceforge.net/projects/nazghul). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "com.mojang.Minecraft"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "minecraft"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"minecraft\" (\"The 3D Sandbox Crafting Game\", mojang.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "unigine-superposition"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "unigine-superposition-benchmark"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"unigine-superposition-benchmark\" (\"benchmarking and stability tool\", benchmark.unigine.com/superposition). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "wdune"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "white_dune"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"white_dune\" (\"X3DV/VRML97 editor/animation tool/simple 3D modeller\", wdune.ourproject.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "boxes"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "boxes"
+      },
+      {
+        "source": "guix",
+        "appId": "boxes"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"boxes\", Guix's \"boxes\" (\"ASCII Box Drawing\", boxes.thomasjensen.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "weather"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "weather"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"weather\" (\"cli utility for quick access to weather stuff\", fungi.yuggoth.org/weather). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "renamemytvseries-gtk-bin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "RenameMyTVSeries"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"RenameMyTVSeries\" (\"Rename My TV Series\", tweaking4all.com/home-theatre/rename-my-tv-series-v2). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "com.github.vkohaupt.vokoscreenNG"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "vokoscreenNG-QT5"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"vokoscreenNG-QT5\" (\"screencast creator for Qt5\", github.com/vkohaupt/vokoscreenNG). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "eduvpn-client"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "eduvpn"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"eduvpn\" (\"eduvpn client application\", eduvpn.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "etherdfs-server"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "ethersrv-linux"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"ethersrv-linux\" (\"server for EtherDFS\", etherdfs.sourceforge.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "gufw"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "gui-ufw"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"gui-ufw\" (\"GUI for Uncomplicated Firewall\", github.com/costales/gufw). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-arch",
+      "appId": "mullvad-vpn"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "mullvadvpn-app"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"mullvadvpn-app\" (\"vpn service desktop client\", mullvad.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "apk-alpine",
+      "appId": "noip2"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "noip-duc"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"noip-duc\" (\"Dynamic DNS Update Client\", noip.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "piavpn-bin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "piavpn-app"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"piavpn-app\" (\"Private Internet Access client\", privateinternetaccess.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "cherrymusic"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-CherryMusic"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-CherryMusic\" (\"music streaming server\", fomori.org/cherrymusic). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "offlineimap"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-offlineimap"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-offlineimap\" (\"IMAP sync tool\", offlineimap.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "openvpn-radiusplugin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "radiusplugin"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"radiusplugin\" (\"Radius authenticator for OpenVPN\", nongnu.org/radiusplugin). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "rclone"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "rclone-src"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"rclone-src\" (\"rsync for cloud storage\", rclone.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "showterm"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "rubygem-showterm"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"rubygem-showterm\" (\"Terminal record tool\", showterm.io). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "us.zoom.Zoom"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "zoom-linux"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"zoom-linux\" (\"Video conferencing client\", zoom.us). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "net.code_industry.MasterPDFEditor"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "MasterPDFEditor4"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"MasterPDFEditor4\" (\"PDF editor\", code-industry.net/free-pdf-editor). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.gottcode.FocusWriter"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "focuswriter-qt6"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"focuswriter-qt6\" (\"distraction-free word processor\", gottcode.org/focuswriter). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "nereusx-notes-git"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "notes"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"notes\" (\"Notes manager, CLI and TUI\", codeberg.org/nereusx/notes). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "openoffice-bin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "openoffice.org"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"openoffice.org\" (\"a full-featured open-source office suite\", openoffice.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "mintotp"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-mintotp"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-mintotp\" (\"minimalist standalone implementation of TOTP\", github.com/susam/mintotp). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "xlsx2csv"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-xlsx2csv"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-xlsx2csv\" (\"xlsx to csv converter\", github.com/dilshod/xlsx2csv). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "xpdf"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "xpdf3"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"xpdf3\" (\"classic motif based xpdf\", xpdfreader.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "python-paver"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "Paver"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"Paver\" (\"Python-based project scripting\", github.com/paver/paver). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "python-pyfiglet-git"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "pyfiglet"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"pyfiglet\" (\"Python port of figlet\", github.com/pwaller/pyfiglet). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "rpm-opensuse",
+      "appId": "python313-TermRecord"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "TermRecord"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"TermRecord\" (\"Terminal session recorder\", github.com/theonewolf/TermRecord). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "activemq"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "apache-activemq"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"apache-activemq\" (\"Apache ActiveMQ\", activemq.apache.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "ksar_bin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "ksar"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"ksar\" (\"Java-based GUI for sar/acct/sysstat\", github.com/vlsi/ksar). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "docker-local-persist-bin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "local-persist"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"local-persist\" (\"Create persistent local volumes for docker\", github.com/MatchbookLab/local-persist). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "basilisk2"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "macemu"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"macemu\" (\"68k Macintosh Emulator\", basilisk.cebix.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "med-memory-editor"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "memory-editor"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"memory-editor\" (\"MED Memory Editor\", github.com/allencch/med). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "aws-mountpoint-s3-bin"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "mount-s3"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"mount-s3\" (\"Amazon S3 bucket\", github.com/awslabs/mountpoint-s3). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "xboxdrv"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "xboxdrv-linux"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"xboxdrv-linux\" (\"Userspace Xbox/Xbox360 USB Gamepad Driver for Linux\", xboxdrv.gitlab.io). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "powerline"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "powerline-status"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"powerline-status\" (\"The ultimate statusline/prompt utility\", github.com/powerline/powerline). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "docker-compose-git"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-docker-compose"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-docker-compose\" (\"multi-container orchestration for docker\", docs.docker.com/compose). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "binance"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "binance-desktop"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"binance-desktop\" (\"Enhance Your Trading Experience\", binance.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "kchmviewer"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "kchmviewer-qt"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"kchmviewer-qt\" (\"a CHM viewer\", ulduzsoft.com/kchmviewer). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "pdfcropmargins"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "python3-pdfCropMargins"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"python3-pdfCropMargins\" (\"crop pdf files\", github.com/abarker/pdfCropMargins). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-arch",
+      "appId": "oils-for-unix"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "oils"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"oils\" (\"Programming language and Bash-compatible Unix shell\", oils.pub). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "google-earth-pro"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "google-earth"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"google-earth\" (\"Google's famous virtual globe\", google.com/earth/index.html). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-arch",
+      "appId": "anubis"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "anubis-ai-firewall"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"anubis-ai-firewall\" (\"Weighs the soul of incoming HTTP requests to stop AI crawlers\", github.com/TecharoHQ/anubis). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "anystyle-cli"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "anystyle"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"anystyle\" (\"Fast and smart citation reference parsing\", anystyle.io). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "thrift-compiler"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "apache-thrift"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"apache-thrift\" (\"Lightweight, language-independent software stack for point-to-point RPC\", thrift.apache.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "yosys-abc"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "abc-yosyshq"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"abc-yosyshq\" (\"Sequential logic synthesis and formal verification\", github.com/YosysHQ/abc). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "apicula-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "apycula"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"apycula\" (\"Gowin FPGA bitstream format\", github.com/YosysHQ/apicula). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "python3-barectf"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "barectf"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"barectf\" (\"CTF tracer generator\", barectf.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "bennugd-core"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "bennu-game-development"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"bennu-game-development\" (\"Programming language to create games\", sourceforge.net/projects/bennugd). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "bde-tools"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "bloomberg-bde-tools"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"bloomberg-bde-tools\" (\"Tools for developing and building libraries modeled on BDE\", github.com/bloomberg/bde-tools). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "python-date2name"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "date2name"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"date2name\" (\"Handling time-stamps and date-stamps in file names\", github.com/novoid/date2name). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "dapl-native"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "dzaima-apl"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"dzaima-apl\" (\"Implementation of the APL programming language in Java\", github.com/dzaima/APL). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "ncbi-entrez-direct"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "edirect"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"edirect\" (\"Tools for accessing the NCBI's set of databases\", ncbi.nlm.nih.gov/books/NBK179288). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.gnu.emacs"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "emacs-motif"
+      },
+      {
+        "source": "guix",
+        "appId": "emacs-next"
+      },
+      {
+        "source": "guix",
+        "appId": "emacs-next-pgtk"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"emacs-motif\", Guix's \"emacs-next\", Guix's \"emacs-next-pgtk\" (\"The extensible, customizable, self-documenting text editor (with Motif toolkit)\", gnu.org/software/emacs). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "fiu-utils"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "fiu"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"fiu\" (\"Fault injector in userspace\", blitiri.com.ar/p/libfiu). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "gavin-bc"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "gavinhoward-bc"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"gavinhoward-bc\" (\"Alternative POSIX-compliant implementation of bc\", github.com/gavinhoward/bc). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "planner-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "gnome-planner"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"gnome-planner\" (\"Project management software for the GNOME desktop\", gitlab.gnome.org/World/planner). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "greaseweazle"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "greaseweazle-host-tools"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"greaseweazle-host-tools\" (\"Tools for accessing a floppy drive at the raw flux level\", github.com/keirf/greaseweazle). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "harmonist"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "harmonist-sdl"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"harmonist-sdl\" (\"Stealth coffee-break roguelike game\", anaseto.codeberg.page/games/harmonist). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "hcloud"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "hetznercloud-cli"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"hetznercloud-cli\" (\"Command-line interface for the Hetzner Cloud service\", github.com/hetznercloud/cli). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "hpnssh"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "hpn-ssh-sans-x"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"hpn-ssh-sans-x\" (\"High performance SSH/SCP client, and server without X11 support\", hpnssh.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "io.github.hydrusnetwork.hydrus"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "hydrus-network"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"hydrus-network\" (\"Organize your media with tags like a dektop booru\", hydrusnetwork.github.io/hydrus). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "guix",
+      "appId": "icedove"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "icedove-wayland"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"icedove-wayland\" (\"Rebranded Mozilla Thunderbird email client\", thunderbird.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "iotop"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "iotop-python"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"iotop-python\" (\"Displays the IO activity of running processes\", guichaz.free.fr/iotop). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "iraf-bin"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "iraf-community"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"iraf-community\" (\"Image Reduction and Analysis Facility\", iraf-community.github.io). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "radiant"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "krona-tools"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"krona-tools\" (\"Hierarchical data exploration with zoomable HTML5 pie charts\", github.com/marbl/Krona/wiki). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "lammps"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "lammps-serial"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"lammps-serial\" (\"Classical molecular dynamics simulator\", lammps.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "lilypond-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "lilypond-next"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"lilypond-next\" (\"Music typesetting\", lilypond.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "io.lmms.LMMS"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "lmms-next"
+      },
+      {
+        "source": "guix",
+        "appId": "lmms-next-with-vst"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"lmms-next\", Guix's \"lmms-next-with-vst\" (\"Music composition tool\", lmms.io). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "loko"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "loko-scheme"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"loko-scheme\" (\"Implementation of the algorithmic language Scheme\", scheme.fail). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "lci"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "lolcode-lci"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"lolcode-lci\" (\"LOLCODE interpreter written in C\", lolcode.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "appimage",
+      "appId": "laamaa/m8c"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "m8c-serial"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"m8c-serial\" (\"Cross-platform M8 tracker headless client - serial backend\", github.com/laamaa/m8c). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-arch",
+      "appId": "python-magic-wormhole-mailbox-server"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "magic-wormhole-mailbox-server"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"magic-wormhole-mailbox-server\" (\"Magic-Wormhole central mailbox server\", github.com/magic-wormhole/magic-wormhole-mailbox-server). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "mpc-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "mpd-mpc"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"mpd-mpc\" (\"Music Player Daemon client\", musicpd.org/clients/mpc). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "nerd-dictation-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "nerd-dictation-sox-wtype"
+      },
+      {
+        "source": "guix",
+        "appId": "nerd-dictation-sox-xdotool"
+      },
+      {
+        "source": "guix",
+        "appId": "nerd-dictation-sox-ydotool"
+      },
+      {
+        "source": "guix",
+        "appId": "nerd-dictation-xdotool"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"nerd-dictation-sox-wtype\", Guix's \"nerd-dictation-sox-xdotool\", Guix's \"nerd-dictation-sox-ydotool\", Guix's \"nerd-dictation-xdotool\" (\"Offline speech-to-text for desktop Linux\", github.com/ideasman42/nerd-dictation). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "nvtop"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "nvtop-amd"
+      },
+      {
+        "source": "guix",
+        "appId": "nvtop-intel"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"nvtop-amd\", Guix's \"nvtop-intel\" (\"GPU & Accelerator process monitoring (AMDGPU only)\", github.com/Syllo/nvtop). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "openroad"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "openroad-cli"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"openroad-cli\" (\"Collection of tools for semiconductor digital design, cli version.\", theopenroadproject.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "opensnitch-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "opensnitch-daemon"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"opensnitch-daemon\" (\"Interactive application firewall daemon\", github.com/evilsocket/opensnitch). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.openttd.OpenTTD"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "openttd-engine"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"openttd-engine\" (\"Transportation economics simulator game\", openttd.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "com.system76.Popsicle"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "popsicle-gtk"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"popsicle-gtk\" (\"Multiple USB file flasher\", github.com/pop-os/popsicle). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "dev.tchx84.Portfolio"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "portfolio"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"portfolio\" (\"Minimalist file manager for Linux mobile devices\", github.com/tchx84/Portfolio). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "python-pproxy"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "pproxy"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"pproxy\" (\"Multi-protocol network proxy\", github.com/qwj/python-proxy). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "prinseq-lite"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "prinseq"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"prinseq\" (\"Preprocess sequence data in FASTA or FASTQ formats\", prinseq.sourceforge.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "screenkey"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "python-screenkey"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"python-screenkey\" (\"Screencast tool to display pressed keys\", thregr.org/~wavexx/software/screenkey). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "vncdotool-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "python-vncdotool"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"python-vncdotool\" (\"Command line VNC client\", github.com/sibson/vncdotool). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "ykman"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "python-yubikey-manager"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"python-yubikey-manager\" (\"Command line tool and library for configuring a YubiKey\", developers.yubico.com/yubikey-manager). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "qucs-rflayout"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "qucsrflayout-cli"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"qucsrflayout-cli\" (\"Produce layouts from Qucs RF schematics\", github.com/thomaslepoix/Qucs-RFlayout). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.racket_lang.Racket"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "racket-vm-bc"
+      },
+      {
+        "source": "guix",
+        "appId": "racket-vm-cs"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"racket-vm-bc\", Guix's \"racket-vm-cs\" (\"Racket BC [3M] implementation\", racket-lang.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "minidlna"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "readymedia"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"readymedia\" (\"DLNA/UPnP-AV media server\", minidlna.sourceforge.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "reduce-csl"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "reduce"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"reduce\" (\"Portable general-purpose computer algebra system\", reduce-algebra.sourceforge.io). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "tj3"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "ruby-taskjuggler"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"ruby-taskjuggler\" (\"Project management command line tool with a domain specific language\", taskjuggler.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "cargo-edit-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "rust-cargo-edit"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"rust-cargo-edit\" (\"Add and remove dependencies from the command line\", github.com/killercup/cargo-edit). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "swc"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "rust-swc"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"rust-swc\" (\"Typescript/javascript compiler\", swc.rs). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "rubocop"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "ruby-rubocop"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"ruby-rubocop\" (\"Ruby code style checking tool\", github.com/rubocop/rubocop). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "z-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "sh-z"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"sh-z\" (\"Jump about directories\", github.com/rupa/z). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "shirah-reader"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "shirah"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"shirah\" (\"Terminal ebook reader with an optional RSVP mode\", github.com/hallicopter/shirah-reader). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "slurm-nm"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "slurm-monitor"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"slurm-monitor\" (\"Network load monitor\", github.com/mattthias/slurm). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "spectacle-analyzer.lv2-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "spectacle-analyzer"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"spectacle-analyzer\" (\"Realtime graphical spectrum analyzer\", github.com/jpcima/spectacle). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "star-cshl"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "starlong"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"starlong\" (\"Universal RNA-seq aligner\", github.com/alexdobin/STAR). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "stumpwm-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "stumpwm-with-slynk"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"stumpwm-with-slynk\" (\"Window manager written in Common Lisp\", github.com/stumpwm/stumpwm). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.sugarlabs.CellGame"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "sugar-cellgame-activity"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"sugar-cellgame-activity\" (\"Cell game for Sugar\", github.com/sugarlabs/cellgame). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.sugarlabs.Maze"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "sugar-maze-activity"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"sugar-maze-activity\" (\"Simple maze game for the Sugar learning environment\", github.com/sugarlabs/maze-activity). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.sugarlabs.TypingTurtle"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "sugar-typing-turtle-activity"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"sugar-typing-turtle-activity\" (\"Learn typing\", help.sugarlabs.org/en/typing_turtle.html). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "python-todo-t"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "t-todo-manager"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"t-todo-manager\" (\"Command-line todo list manager\", github.com/sjl/t). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "gg.tesseract.Tesseract"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "tesseract-engine"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"tesseract-engine\" (\"First-person shooter engine with map editing, instagib, DM and CTF\", tesseract.gg). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "tbe"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "the-butterfly-effect"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"the-butterfly-effect\" (\"Realistic physics puzzle game\", the-butterfly-effect.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "tracy"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "tracy-wayland"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"tracy-wayland\" (\"Frame profiler\", github.com/wolfpld/tracy). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "io.github.ungoogled_software.ungoogled_chromium"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "ungoogled-chromium-wayland"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"ungoogled-chromium-wayland\" (\"Graphical web browser\", ungoogled-software.github.io). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "virtuoso-opensource"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "virtuoso-ose"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"virtuoso-ose\" (\"Multi-model database system\", vos.openlinksw.com/owiki/wiki/VOS). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "waybar-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "waybar-experimental"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"waybar-experimental\" (\"Waybar with experimental features\", github.com/Alexays/Waybar). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "xremap-bin"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "xremap-hyprland"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"xremap-hyprland\" (\"Dynamic key remapper for X and Wayland\", github.com/xremap/xremap). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "zeta86"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "zeta"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"zeta\" (\"ZZT and Super ZZT emulator\", zeta.asie.pl). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "zls-bin"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "zig-zls"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"zig-zls\" (\"Zig language server\", github.com/zigtools/zls). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "uk.org.zint.zint-qt"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "zint-with-qt"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"zint-with-qt\" (\"Barcode encoding library (with graphical user interface)\", zint.org.uk). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "exiftool"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "perl-image-exiftool"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"perl-image-exiftool\" (\"Program and Perl library to manipulate EXIF and other metadata\", metacpan.org/release/Image-ExifTool). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "singularity-ce"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "singularity"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"singularity\" (\"Container platform\", singularity.lbl.gov). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "kiro-ide"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "Kiro"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"Kiro\" (\"The AI IDE for prototype to production\", kiro.dev). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "swift-im"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "swift"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"swift\" (\"a Jabber client from Isode\", swift.im). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "otter-browser"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "otter"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"otter\" (\"Web browser\", otter-browser.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "msedit"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "edit"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"edit\" (\"text editor\", github.com/microsoft/edit). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-ubuntu",
+      "appId": "vinyl-cache"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "vinyl"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"vinyl\" (\"a state of the art web application accelerator\", vinyl-cache.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "xapian-omega"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "omega"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"omega\" (\"Search engine built on Xapian\", xapian.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "gnuchess"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "chess"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"chess\" (\"Full chess implementation\", gnu.org/software/chess). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "brew-homebrew",
+      "appId": "countdown"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "countdown"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"countdown\" (\"Counts to zero with a text user interface\", github.com/antonmedv/countdown). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "cpass-py"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "cpass"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"cpass\" (\"Textual interface for pass\", github.com/OliverLew/cpass). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "elm-compiler"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "elm"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"elm\" (\"Programming language for Web applications\", elm-lang.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "fut-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "fusion"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"fusion\" (\"The Fusion programming language transpiler (fut)\", fusion-lang.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "wrap-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "go-wrap"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"go-wrap\" (\"Format Fountain screenplays\", github.com/eprovst/wrap). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "ir-lv2-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "ir"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"ir\" (\"LV2 convolution reverb\", tomszilagyi.github.io/plugins/ir.lv2). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "python3-orange3"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "orange"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"orange\" (\"Component-based data mining framework\", orangedatamining.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "savvy-util"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "savvy"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"savvy\" (\"Interface to various variant calling formats\", github.com/statgen/savvy). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "rpm-fedora",
+      "appId": "python3-patch-manager"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "patman"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"patman\" (\"Patch automation tool\", github.com/nxtboot/patman). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "ecm-tools"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "ecm"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"ecm\" (\"Error code modeler\", github.com/alucryd/ecm-tools). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "gnu-config"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "config"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"config\" (\"Ubiquitous config.guess and config.sub scripts\", savannah.gnu.org/projects/config). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "hal-emsec-git"
+    },
+    "sources": [
+      {
+        "source": "guix",
+        "appId": "hal"
+      }
+    ],
+    "reason": "Same software under another name: Guix's \"hal\" (\"Hardware analyzer for netlists\", github.com/emsec/hal). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "sorted-grep"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "sgrep"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"sgrep\" (\"sorted grep\", sgrep.sourceforge.net). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "dice-emu"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "dice"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"dice\" (\"Discrete Integrated Circuit Emulator\", adamulation.blogspot.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "deb-debian",
+      "appId": "zoom-player"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "zoom"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"zoom\" (\"play interactive fiction games\", logicalshift.co.uk/unix/zoom). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "tome4"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "tome"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"tome\" (\"Tales of Maj'Eyal - RPG game\", te4.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "cinelerra-gg"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "cinelerra"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"cinelerra\" (\"GNU/Linux Video/Audio Studio\", cinelerra-gg.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "appimage-manual",
+      "appId": "pCloud Drive"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "pCloudDrive"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"pCloudDrive\" (\"pCloud client and drive mounter\", pcloud.com). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "appimage",
+      "appId": "th-ch/youtube-music"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "youtube-music"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"youtube-music\" (\"YouTube Music Desktop App\", github.com/pear-devs/pear-desktop). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "org.flarerpg.Flare"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "flare"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"flare\" (\"Action Role-Playing Game\", flarerpg.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "notepad-plus-plus"
+    },
+    "sources": [
+      {
+        "source": "slackbuilds",
+        "appId": "notepad++"
+      }
+    ],
+    "reason": "Same software under another name: SlackBuilds.org's \"notepad++\" (\"A powerful text editor from the Windows universe\", notepad-plus-plus.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
   }
 ]

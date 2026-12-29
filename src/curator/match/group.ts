@@ -8,6 +8,12 @@ import { homepageKey } from "./homepage";
 import { packageKey, refKey, standaloneAppId } from "./keys";
 import { normalizeName } from "./normalize";
 import { loadMatchOverrides, type MatchOverrides } from "./overrides";
+import {
+  attachPublisherPages,
+  chosenPageId,
+  isPublisherPage,
+  listedPackages,
+} from "./publisher-pages";
 import type { MatchApartEntry } from "./types";
 import { describedAlike, describesTarget, isLocaleRest, isVariantRest } from "./variants";
 
@@ -885,18 +891,29 @@ function pickNaming(candidates: SourcedPackage[], idOf: (pkg: SourcedPackage) =>
  * the group" behavior — the only difference from before is that it's
  * now explicitly the *last* resort instead of always winning.
  */
-function buildAppId(members: SourcedPackage[]): string {
+function buildAppId(members: SourcedPackage[], taken: ReadonlySet<string> = new Set()): string {
   for (const source of ["snap-snapcraft", "flatpak-flathub", "flatpak-appcenter"]) {
     const naming = pickNaming(
       members.filter((pkg) => pkg.source === source && (pkg.appId ?? pkg.name)),
       standaloneAppId,
     );
-    if (naming) return standaloneAppId(naming);
+    if (naming) return freeAppId(naming, taken);
   }
 
   const first = members.find((pkg) => !isBuildVariant(pkg)) ?? members[0];
   if (!first) throw new Error("buildAppId: a group had no member packages");
-  return standaloneAppId(first);
+  return freeAppId(first, taken);
+}
+
+/**
+ * `pkg`'s `standaloneAppId`, unless a publisher page asked for that very
+ * id (`taken`): the page keeps it and this group takes the long
+ * `source:appId` form. Only a snap's bare name can meet one — a chosen id
+ * has no `:` and no `.` (`PAGE_ID_PATTERN`).
+ */
+function freeAppId(pkg: SourcedPackage, taken: ReadonlySet<string>): string {
+  const id = standaloneAppId(pkg);
+  return taken.has(id) ? packageKey(pkg).replaceAll("/", ":") : id;
 }
 
 /**
@@ -931,9 +948,14 @@ function buildAppId(members: SourcedPackage[]): string {
  * here until then.
  */
 export function groupPackages(
-  packages: SourcedPackage[],
+  allPackages: SourcedPackage[],
   overrides: MatchOverrides = loadMatchOverrides(),
 ): MatchedApp[] {
+  // Publisher pages stay out of every tier: they join a group by the
+  // packages they name, once the groups are made (`attachPublisherPages`).
+  const pages = allPackages.filter(isPublisherPage);
+  const packages =
+    pages.length > 0 ? allPackages.filter((pkg) => !isPublisherPage(pkg)) : allPackages;
   const uf = createUnionFind<string>();
   for (const pkg of packages) uf.find(packageKey(pkg));
 
@@ -1021,8 +1043,19 @@ export function groupPackages(
   // Each member's track/risk/flavors relative to the rest of its group —
   // before picking the id, which prefers the default build.
   const tracksByName = trackNames(overrides.tracks ?? []);
-  return [...membersByRoot.values()].map((members) => {
-    const annotated = annotateMembers(members, stripVariantSuffix, tracksByName);
-    return { id: buildAppId(annotated), packages: annotated };
-  });
+  const annotated = [...membersByRoot.values()].map((members) =>
+    annotateMembers(members, stripVariantSuffix, tracksByName),
+  );
+  if (pages.length === 0) {
+    return annotated.map((members) => ({ id: buildAppId(members), packages: members }));
+  }
+
+  // An id a page asks for wins, and no other group may take it.
+  const { groups } = attachPublisherPages(annotated, pages);
+  const chosen = groups.map(chosenPageId);
+  const taken = new Set(chosen.filter((id) => id !== undefined));
+  return groups.map((members, index) => ({
+    id: chosen[index] ?? buildAppId(listedPackages(members), taken),
+    packages: members,
+  }));
 }

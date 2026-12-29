@@ -1,9 +1,7 @@
 import { fileURLToPath } from "node:url";
-import { toMapByKey } from "helpers4/map";
 import { z } from "zod";
 import { readJson } from "../_shared/json";
-import { isBuildVariant } from "../match/group";
-import { standaloneAppId } from "../match/keys";
+import { appFinder } from "./config-ids";
 import type { CatalogApp } from "./types";
 
 const SCREENSHOT_OVERRIDES_PATH = fileURLToPath(
@@ -130,14 +128,7 @@ function hideScreenshots(app: CatalogApp, images: string[] | undefined): void {
  */
 export function applyScreenshotOverrides(apps: CatalogApp[], entries: ScreenshotOverride[]): void {
   if (entries.length === 0) return;
-  const byId = toMapByKey(apps, (app) => app.id);
-  const byMemberId = new Map<string, CatalogApp>();
-  for (const app of apps) {
-    for (const pkg of app.packages) {
-      if (!isBuildVariant(pkg)) byMemberId.set(standaloneAppId(pkg), app);
-    }
-  }
-  const find = (id: string) => byId.get(id) ?? byMemberId.get(id);
+  const find = appFinder(apps);
 
   for (const entry of entries) {
     if (entry.action !== "hide") continue;

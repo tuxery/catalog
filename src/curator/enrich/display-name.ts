@@ -1,7 +1,7 @@
 import { fileURLToPath } from "node:url";
-import { toMapByKey } from "helpers4/map";
 import { z } from "zod";
 import { readJson } from "../_shared/json";
+import { appFinder } from "./config-ids";
 import type { CatalogApp } from "./types";
 
 const DISPLAY_NAMES_PATH = fileURLToPath(
@@ -32,13 +32,15 @@ export function loadDisplayNames(): DisplayNameEntry[] {
 }
 
 /**
- * Gives each app listed in `entries` its curated name. An id that no
- * longer resolves is skipped, like `applySuites`. Mutates `apps` in place.
+ * Gives each app listed in `entries` its curated name. An entry follows
+ * its app when the app's id moves (`appFinder`); an id that no longer
+ * resolves is skipped, like `applySuites`. Mutates `apps` in place.
  */
 export function applyDisplayNames(apps: CatalogApp[], entries: DisplayNameEntry[]): void {
-  const byId = toMapByKey(apps, (app) => app.id);
+  const find = appFinder(apps);
   for (const entry of entries) {
-    const app = byId.get(entry.appId);
-    if (app) app.name = entry.name;
+    const app = find(entry.appId);
+    // A name its publisher stated isn't ours to correct (docs/publisher-pages.md).
+    if (app && !app.packages.some((pkg) => pkg.page?.named)) app.name = entry.name;
   }
 }

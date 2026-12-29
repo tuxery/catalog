@@ -24,6 +24,7 @@ import { fetchOpenSuseAppstream } from "./rpm-opensuse-appstream/fetch";
 import { fetchFedoraAppstream } from "./rpm-fedora-appstream/fetch";
 import { fetchRpmFusion } from "./rpm-rpmfusion/fetch";
 import { fetchPopOs } from "./deb-popos/fetch";
+import { fetchSlackBuilds } from "./slackbuilds/fetch";
 import { fetchSlackware } from "./slackware/fetch";
 import { fetchSnapcraft } from "./snap-snapcraft/fetch";
 import { fetchSolus } from "./eopkg-solus/fetch";
@@ -78,6 +79,7 @@ export const REFRESHERS: Record<string, (cachePath: string) => Promise<number>> 
   "apk-alpine": fetchAlpine,
   "xbps-void": fetchVoid,
   slackware: fetchSlackware,
+  slackbuilds: fetchSlackBuilds,
   "eopkg-solus": fetchSolus,
   "ebuild-gentoo": fetchGentoo,
   "deb-mint": fetchMint,

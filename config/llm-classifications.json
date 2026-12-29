@@ -170916,7 +170916,6 @@
 {"id":"pacman-aur:iroh-lan-bin","confidence":"high","reason":"P2P virtual LAN tool","model":"gemini-3.1-flash-lite","type":"app","category":"Networking"},
 {"id":"pacman-aur:iroh-view-git","confidence":"high","reason":"X11 window streaming over Iroh","model":"gemini-3.1-flash-lite","type":"app","category":"Networking"},
 {"id":"pacman-aur:iron-sensor-bin","confidence":"high","reason":"eBPF monitor for AI agents","model":"gemini-3.1-flash-lite","type":"app","category":"Security"},
-{"id":"pacman-aur:ironclad-bin","confidence":"high","reason":"Side-scrolling shoot 'em up","model":"gemini-3.1-flash-lite","type":"game","category":"Shooter"},
 {"id":"pacman-aur:isaiah-bin","confidence":"high","reason":"Web clone of lazydocker","model":"gemini-3.1-flash-lite","type":"app","category":"Developer Tools"},
 {"id":"pacman-aur:iso8583-bin","confidence":"high","reason":"ISO 8583 message tool","model":"gemini-3.1-flash-lite","type":"app","category":"Developer Tools"},
 {"id":"pacman-aur:isolated-vm-bin","confidence":"high","reason":"Isolated JS environment","model":"gemini-3.1-flash-lite","type":"app","category":"Developer Tools"},

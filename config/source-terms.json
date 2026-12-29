@@ -489,6 +489,36 @@
       "note": "Our connector (catalog.gog.com, then api.gog.com per game, about 1,400 requests a week) is exactly what §11.1(e) forbids. Fetch paused on 2026-11-10. Withheld from the dataset since 2026-11-15 (WITHHELD_SOURCES): no GOG package, description, screenshot or rating is published until GOG allows it. Private cache since 2026-11-09; earlier versions remain in this repository's git history.",
       "action": "Asked GOG's legal team on 2026-11-10 (only customer support answered, granting nothing), then its affiliate program on 2026-11-15, since its affiliate page invites affiliates to use the API as a product feed. We'd call api.gog.com/products only for new games, under 200 requests/hour. No answer recorded. Decided 2026-12-24: if there is none by 2027-01-15, remove the source and its cache; Wikidata (CC0) can still tell which games have a GOG page."
     },
+    "guix": {
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "allowed",
+      "attribution": "Keep the GPL-3 notice with any copy (src/sources/cache/LICENSES/GPL-3.0.txt, since 2026-12-29).",
+      "fieldLicense": "GPL-3.0-or-later on the package definitions, synopses included. packages.json is generated from them and states no license of its own.",
+      "evidence": [
+        {
+          "url": "https://guix.gnu.org/packages.json",
+          "read": true,
+          "finding": "Read 2026-12-29. One public JSON file (4.5 MB compressed, 33,676 entries, cached for 3 hours), rebuilt from Guix's package definitions. No license or terms in it. guix.gnu.org has no robots.txt (404)."
+        },
+        {
+          "url": "https://codeberg.org/guix/guix/src/branch/master/COPYING",
+          "read": true,
+          "finding": "Read 2026-12-29. GNU General Public License, version 3."
+        },
+        {
+          "url": "https://codeberg.org/guix/guix/src/branch/master/gnu/packages",
+          "read": true,
+          "finding": "Read 2026-12-29. All 595 gnu/packages/*.scm files, where names, versions, synopses and homepages are written, carry the header \"either version 3 of the License, or (at your option) any later version\"."
+        },
+        {
+          "url": "https://guix.gnu.org/",
+          "read": true,
+          "finding": "Read 2026-12-29. The website's own source code is under the GNU AGPL (footer). We take none of it, only the package data."
+        }
+      ],
+      "note": "One request a week. Kept: name, version, synopsis, homepage and the module a package is defined in. Dropped: source URLs and hashes."
+    },
     "lutris": {
       "verdict": "clear",
       "automatedFetch": "allowed",
@@ -732,6 +762,31 @@
           "finding": "Blocked by an anti-bot page, not read."
         }
       ]
+    },
+    "slackbuilds": {
+      "verdict": "clear",
+      "automatedFetch": "allowed",
+      "publicStorage": "public-index",
+      "attribution": null,
+      "fieldLicense": "Each build script carries its author's own open license (mostly BSD or MIT style), as the submission guidelines require. No license stated for the repository as a whole nor for its .info and slack-desc files.",
+      "evidence": [
+        {
+          "url": "https://slackbuilds.org/guidelines/",
+          "read": true,
+          "finding": "Read 2026-12-29. Submitters must add licensing information to their script: \"the license must be open-source and allow for modification and redistribution of the modified version\". The sentence is about the script; the .info and slack-desc files submitted with it aren't mentioned."
+        },
+        {
+          "url": "https://slackbuilds.org/robots.txt",
+          "read": true,
+          "finding": "Read 2026-12-29. Disallows /slackbuilds/, /pending, /images/ and /includes/ for everyone. We read none of the site's package pages or files."
+        },
+        {
+          "url": "https://github.com/SlackBuildsOrg/slackbuilds",
+          "read": true,
+          "finding": "Read 2026-12-29. The project's own mirror, listed in the repository's README among the ways to access it. No LICENSE file. Of 8,784 scripts, about 8,300 state open terms in their header (7,142 BSD style); 308 state none."
+        }
+      ],
+      "note": "Public index accepted under our own rule (docs/sources.md, \"When we ask a source\"): one light read a week, removal on request. One shallow clone of the mirror, of the .info, slack-desc and .desktop files only. Kept: name, version, homepage, one-line description, menu categories. Not kept: the scripts, the README texts, and the maintainers' names and emails."
     },
     "slackware": {
       "verdict": "clear",

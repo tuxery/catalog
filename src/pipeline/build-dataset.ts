@@ -4,6 +4,7 @@ import {
   enrichApps,
   filterPackages,
   groupPackages,
+  orphanPublisherPages,
   type CatalogApp,
 } from "../curator";
 import { applyDisplayNames, loadDisplayNames } from "../curator/enrich/display-name";
@@ -47,7 +48,8 @@ export interface BuildDatasetOptions {
 
 /**
  * Runs the sources + curator pipeline end to end: fetch (cached) ->
- * filter out non-app/game packages -> group the rest into unified apps ->
+ * filter out non-app/game packages -> group the rest into unified apps
+ * and put each publisher page on its product (docs/publisher-pages.md) ->
  * enrich each group into a display-ready `CatalogApp` -> attach
  * companions and relations (docs/product-families.md) -> give the apps
  * left their GitHub repository's stars (popularity) -> drop the ones
@@ -66,6 +68,13 @@ export async function buildDataset(options: BuildDatasetOptions = {}): Promise<D
   const kept = new Set(candidates);
   const filteredOut = packages.filter((pkg) => !kept.has(pkg));
   const matched = fixHomepages(groupPackages(candidates), loadHomepageFixes());
+  // A publisher page whose packages all left the catalog applies to
+  // nothing: say so, it is a page someone expects to see.
+  for (const page of orphanPublisherPages(candidates, matched)) {
+    console.warn(
+      `publisher page ${page.appId}: none of the packages it attaches to is in the catalog, left out`,
+    );
+  }
   const enriched = enrichApps(
     matched,
     undefined,

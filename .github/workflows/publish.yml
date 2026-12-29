@@ -76,13 +76,15 @@ jobs:
 
       # The private caches (src/sources/_shared/cache-path.ts): without
       # them `pnpm seed` refuses to publish rather than dropping their apps.
-      - name: Mint a token for the private source caches
+      - name: Mint a token for the private repositories
         id: pushinator
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.2.0 @ 2026-10-02
         with:
           client-id: ${{ vars.PUSHINATOR_ID || secrets.PUSHINATOR_ID }}
           private-key: ${{ secrets.PUSHINATOR_KEY }}
-          repositories: source-cache
+          repositories: |
+            source-cache
+            publisher-pages
           permission-contents: read
 
       - name: Check out the private source caches
@@ -93,9 +95,20 @@ jobs:
           path: source-cache-private
           persist-credentials: false
 
+      # The pages publishers wrote (docs/publisher-pages.md): without them
+      # `pnpm seed` refuses to publish rather than dropping what they say.
+      - name: Check out the publisher pages
+        uses: actions/checkout@v7
+        with:
+          repository: tuxery/publisher-pages
+          token: ${{ steps.pushinator.outputs.token }}
+          path: publisher-pages-private
+          persist-credentials: false
+
       - name: Seed Turso preview
         env:
           TUXERY_PRIVATE_CACHE_DIR: ${{ github.workspace }}/source-cache-private/cache
+          TUXERY_PUBLISHER_PAGES_DIR: ${{ github.workspace }}/publisher-pages-private/pages
           TURSO_DB_URL: ${{ secrets.PREVIEW_TURSO_DB_URL }}
           TURSO_DB_AUTH_TOKEN: ${{ secrets.PREVIEW_TURSO_DB_AUTH_TOKEN }}
         run: pnpm seed --preview ${{ inputs.full && '--full' || '' }}
@@ -117,13 +130,15 @@ jobs:
 
       # The private caches (src/sources/_shared/cache-path.ts): without
       # them `pnpm seed` refuses to publish rather than dropping their apps.
-      - name: Mint a token for the private source caches
+      - name: Mint a token for the private repositories
         id: pushinator
         uses: actions/create-github-app-token@acaece7d8da19e4b5d04e168913c70a76932682e # v3.2.0 @ 2026-10-02
         with:
           client-id: ${{ vars.PUSHINATOR_ID || secrets.PUSHINATOR_ID }}
           private-key: ${{ secrets.PUSHINATOR_KEY }}
-          repositories: source-cache
+          repositories: |
+            source-cache
+            publisher-pages
           permission-contents: read
 
       - name: Check out the private source caches
@@ -134,9 +149,20 @@ jobs:
           path: source-cache-private
           persist-credentials: false
 
+      # The pages publishers wrote (docs/publisher-pages.md): without them
+      # `pnpm seed` refuses to publish rather than dropping what they say.
+      - name: Check out the publisher pages
+        uses: actions/checkout@v7
+        with:
+          repository: tuxery/publisher-pages
+          token: ${{ steps.pushinator.outputs.token }}
+          path: publisher-pages-private
+          persist-credentials: false
+
       - name: Seed Turso prod
         env:
           TUXERY_PRIVATE_CACHE_DIR: ${{ github.workspace }}/source-cache-private/cache
+          TUXERY_PUBLISHER_PAGES_DIR: ${{ github.workspace }}/publisher-pages-private/pages
           TURSO_DB_URL: ${{ secrets.PROD_TURSO_DB_URL }}
           TURSO_DB_AUTH_TOKEN: ${{ secrets.PROD_TURSO_DB_AUTH_TOKEN }}
         run: pnpm seed --prod ${{ inputs.full && '--full' || '' }}

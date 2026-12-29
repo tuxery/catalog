@@ -41,7 +41,7 @@ tuxery.store shows on each source's page.
 | 3   | AppImage              | —                    | AppImage   | 2,165   | ⚠️          | Implemented | [4]   |
 | 3b  | Manual AppImage seed  | —                    | AppImage   | 1       | ✅          | Implemented | [25]  |
 | 3c  | AppImageHub           | —                    | AppImage   | 1,631   | ✅          | Implemented | [33]  |
-| 4   | GitHub Releases       | —                    | Any        | 498     | ❌          | Implemented | [5]   |
+| 4   | GitHub Releases       | —                    | Any        | 3,880   | ❌          | Implemented | [5]   |
 | 5a  | AUR (Arch, community) | —                    | Native     | 117,520 | ✅          | Implemented | [6]   |
 | 5b  | Arch official         | core                 | Native     | 296     | ✅          | Implemented | [7]   |
 | 5b  | Arch official         | extra                | Native     | 14,906  | ✅          | Implemented | [7]   |
@@ -181,31 +181,61 @@ because a paragraph per cell made the table unreadable.
    curation — not every AppImage publisher is listed.
    `src/sources/appimage/fetch.ts`.
 5. **GitHub Releases** (generic; `.deb`, `.rpm`, `.AppImage`, raw
-   binaries, ...) — no catalog exists, so this discovers candidates via
-   `api.github.com/search/repositories?q=topic:linux-app+archived:false`
-   (sorted by stars). GitHub's search API hard-caps any single query at
-   1,000 results regardless of the real `total_count` — verified live
-   2026-09-04 that this was silently truncating real results (1,278 repos
-   actually tagged `linux-app`, only 1,000 reachable), so the query is
-   recursively bisected on `created:<from>..<to>` date range whenever a
-   range's own `total_count` exceeds the cap (`searchDateRange`, same
-   "adaptive deepening around a hard result cap"), instead of trusting one
-   unbounded query.
-   Kept only if the repo also has a real tagged Release (necessary —
-   nothing to install otherwise — but not sufficient on its own: some
-   repos with the topic and a Release are packaging tooling, not an app
-   a user would launch, e.g. AppImage/AppImageKit itself, excluded via
-   `config/filter-exclude.json`). Verified live: 1,278 candidates in (up
-   from 1,000 pre-fix), 594 with a real Release after that one exclusion
-   (up from 498). `homepage` points at the Release page itself, not a
-   specific asset — no reliable per-project convention for picking "the
-   right download" across arbitrary repos.
-   Needs `GITHUB_TOKEN` (search API's own stricter 30 req/min limit is
-   still comfortably inside budget for ≤10 search pages + up to 1,000
-   per-repo Release lookups). Not exhaustive by nature (topic-tagging is
-   self-selected, and a real tagged Release undercounts too — some real
-   apps ship via a shell-installer instead, e.g. winapps-org/winapps).
+   binaries, ...) — no catalog exists, so this finds candidates with four
+   GitHub searches (GraphQL, the latest Release and its file names in the
+   same query). Measured on 2026-12-29, "absent" being repos no cache
+   pointed to:
+
+   | Search                                                  | Repos  | With a Linux file | Absent | Points | Time   |
+   | ------------------------------------------------------- | ------ | ----------------- | ------ | ------ | ------ |
+   | `topic:linux-app`                                       | 1,767  | 497               | 12     | 42     | ~4 min |
+   | `appimage in:readme`, 200 stars and up                  | 2,339  | 1,804             | 699    | 56     | ~7 min |
+   | `topic:appimage`, 20 stars and up                       | 221    | 153               | 58     | 5      | <1 min |
+   | star sweep: 2,000 stars and up, pushed in the last year | 22,199 | 1,469             | 385    | 529    | 51 min |
+
+   In samples of 50 absent repos, about 48 of the README search's were apps
+   someone would install, 38 of the topic's 58, and 33 of the sweep's (the
+   rest: servers, libraries, iPhone tweaks). `topic:appimage` below 20 stars
+   (1,300 more) is mostly personal projects and repackagings: left out.
+   The sweep is too long for one weekly run, so each run reads ~110 pages of
+   it (about 5,500 repos, ~12 minutes) by creation date, from where the
+   previous one stopped (`sweepCursor` in the metadata): all of it about
+   every month. What it found earlier is looked up again by name every week.
+   `GITHUB_SWEEP_PAGES=Infinity pnpm refresh github-releases` reads it all.
+   **Kept**: a repo with a latest Release holding an AppImage, a Flatpak
+   bundle, a `.deb` or an `.rpm`; a repo its owner tagged `linux-app` needs
+   the Release only (it may ship a tarball). **Left out**: archived repos,
+   forks, repos that only repackage someone else's app as an AppImage
+   (`isAppImageRepack`), `.deb` files for jailbroken iPhones or Termux
+   (`linux-files.ts`); packaging tools go in `config/filter-exclude.json`.
+   Servers and libraries are left to the filter and the LLM verdict, as for
+   every source. A repo with only a `.deb` or `.rpm` is listed like the
+   others: `homepage` points at the Release page, not a file (no reliable
+   per-project convention for picking "the right download"), and `files` in
+   the cache says which formats it has.
+   A repository joins an existing app only with evidence beyond its name
+   (`match/group.ts`, tier 2g): anyone can name a repo `wayland` or `code`.
+   One named for its role (`zen-browser/desktop`, `miniflux/v2`) is listed
+   under its owner's name too. First full run, 2026-12-29: 3,880 repos (959
+   before), 2,006 of the new ones joined to an app the catalog had, 874 new
+   cards.
+   GitHub serves 1,000 results per search at most, so a search above that is
+   split on `created:<from>..<to>`. Pages of 50, halved when GitHub finds
+   one too costly; requests go one at a time (two at once hit the secondary
+   rate limit within minutes). When GitHub keeps refusing, the rows not
+   reached stay as they were. A weekly run takes about 260 points of the
+   1,000 an hour CI's token has. Needs `GITHUB_TOKEN` or `GH_TOKEN`. Not
+   exhaustive by nature. The README search and the sweep are ideas from
+   uas (github.com/tylerundefined/uas, Apache-2.0), no code taken.
    `src/sources/github-releases/fetch.ts`.
+
+   **Codeberg: no connector** (read 2026-12-29). Its Terms of Use
+   (codeberg.org/Codeberg/org, `TermsOfUse.md`) say nothing about the API or
+   reuse of repository facts, beyond asking not to harm the service (§2 (5)),
+   but its robots.txt has `Disallow: /api/` for every agent, the only
+   practical way to list releases. By our own rule above, that means asking
+   first; not done. Expected gain: small (uas found 3 apps above 300 stars).
+
 6. **AUR** (Arch, community) — `aur.archlinux.org/packages-meta-ext-v1.json.gz`,
    a full metadata dump regenerated every ~5 min, single file, no auth.
    Full dump — the easiest native source to be exhaustive on.

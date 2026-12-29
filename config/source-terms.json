@@ -436,7 +436,8 @@
           "read": true,
           "finding": "\"Scraping does not refer to the collection of information through our API.\" Section 6 also says not to reproduce or copy \"any portion of the Service\"; D.8 of the terms above is what covers public repositories' contents."
         }
-      ]
+      ],
+      "note": "Since 2026-12-29 through the GraphQL API only: four repository searches and one lookup by name, one request at a time, about 260 points a week. We keep repository facts and the short description, no README text, no names of people."
     },
     "github-stars": {
       "verdict": "clear",

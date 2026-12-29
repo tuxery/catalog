@@ -88,7 +88,10 @@ export function applySteamLinks(
   for (const app of apps) {
     // The owner's choice is games: Krita, Godot and RetroArch are on Steam too.
     if (app.contentType !== "game") continue;
-    const ids = new Set(productKeys(app).flatMap((key) => [...(steamIds.get(key) ?? [])]));
+    const ids = new Set<string>();
+    for (const key of productKeys(app)) {
+      for (const id of steamIds.get(key) ?? []) ids.add(id);
+    }
     if (ids.size !== 1) continue;
     app.links = { ...app.links, steam: `https://store.steampowered.com/app/${[...ids][0]}/` };
     linked++;

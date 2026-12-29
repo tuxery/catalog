@@ -57,6 +57,26 @@ describe("enrichApps", () => {
     expect(app?.packages).toHaveLength(1);
   });
 
+  it("uses SlackBuilds.org's directory only when nothing else gives a category, and its names last", () => {
+    const [alone, shared] = enrichApps([
+      {
+        id: "slackbuilds:tapiir",
+        packages: [pkg({ source: "slackbuilds", name: "tapiir", section: "slackbuilds/audio" })],
+      },
+      {
+        id: "pacman-aur:zzz-example",
+        packages: [
+          pkg({ source: "pacman-aur", name: "zzz-example" }),
+          pkg({ source: "guix", name: "python-zzz-example", section: "guix/mail" }),
+        ],
+      },
+    ]);
+
+    expect(alone?.category).toBe("Music & Audio");
+    // Not "Developer Tools", what the `python-` name rule would say.
+    expect(shared?.category).toBe("Email");
+  });
+
   it("prefers Flathub over native sources for display fields", () => {
     const matched: MatchedApp[] = [
       {

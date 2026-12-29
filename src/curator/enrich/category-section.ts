@@ -605,6 +605,79 @@ export function categoryFromSlackwareSeries(pkg: SourcedPackage): AppCategoryLab
   return SLACKWARE_SERIES_TO_APP_CATEGORY[pkg.section];
 }
 
+// SlackBuilds.org's directories and Guix's modules
+// (`slackbuilds/<directory>`, `guix/<module>`), read on 2026-12-29 for the
+// packages no other source lists. Used below every other signal, the LLM's
+// category included (`enrichApps`). SlackBuilds' `misc` and `games` have
+// none; Guix has 576 modules, only those named after a category are here.
+const SLACKBUILDS_DIRECTORY_TO_APP_CATEGORY: Partial<Record<string, AppCategoryLabel>> = {
+  "slackbuilds/academic": "Science",
+  "slackbuilds/accessibility": "Desktop & Settings",
+  "slackbuilds/audio": "Music & Audio",
+  "slackbuilds/business": "Business",
+  "slackbuilds/desktop": "Desktop & Settings",
+  "slackbuilds/development": "Developer Tools",
+  "slackbuilds/gis": "Science",
+  "slackbuilds/graphics": "Graphics & Design",
+  "slackbuilds/ham": "Networking",
+  "slackbuilds/multimedia": "Photo & Video",
+  "slackbuilds/network": "Networking",
+  "slackbuilds/office": "Productivity",
+  "slackbuilds/system": "System Tools",
+};
+const GUIX_MODULE_TO_APP_CATEGORY: Partial<Record<string, AppCategoryLabel>> = {
+  "guix/admin": "System Tools",
+  "guix/algebra": "Science",
+  "guix/astronomy": "Science",
+  "guix/audio": "Music & Audio",
+  "guix/backup": "System Tools",
+  "guix/bioinformatics": "Science",
+  "guix/build-tools": "Developer Tools",
+  "guix/chemistry": "Science",
+  "guix/compression": "System Tools",
+  "guix/containers": "System Tools",
+  "guix/databases": "Developer Tools",
+  "guix/debug": "Developer Tools",
+  "guix/disk": "System Tools",
+  "guix/electronics": "Science",
+  "guix/emulators": "System Tools",
+  "guix/engineering": "Science",
+  "guix/esolangs": "Developer Tools",
+  "guix/file-systems": "System Tools",
+  "guix/finance": "Finance",
+  "guix/game-development": "Developer Tools",
+  "guix/geo": "Science",
+  "guix/graphics": "Graphics & Design",
+  "guix/linux": "System Tools",
+  "guix/machine-learning": "AI",
+  "guix/mail": "Email",
+  "guix/maths": "Science",
+  "guix/messaging": "Messaging & Calls",
+  "guix/monitoring": "System Tools",
+  "guix/music": "Music & Audio",
+  "guix/networking": "Networking",
+  "guix/package-management": "System Tools",
+  "guix/password-utils": "Security",
+  "guix/physics": "Science",
+  "guix/radio": "Networking",
+  "guix/statistics": "Science",
+  "guix/terminals": "System Tools",
+  "guix/text-editors": "Utilities",
+  "guix/textutils": "Utilities",
+  "guix/version-control": "Developer Tools",
+  "guix/video": "Photo & Video",
+  "guix/virtualization": "System Tools",
+  "guix/window-management": "Desktop & Settings",
+};
+
+/** A category inferred from the SlackBuilds.org directory or the Guix module a package is filed under. */
+export function categoryFromSlackBuildsOrGuix(pkg: SourcedPackage): AppCategoryLabel | undefined {
+  if (!pkg.section) return undefined;
+  return (
+    SLACKBUILDS_DIRECTORY_TO_APP_CATEGORY[pkg.section] ?? GUIX_MODULE_TO_APP_CATEGORY[pkg.section]
+  );
+}
+
 // Nixpkgs' own attribute-path prefix (`SourcedPackage.section` — the
 // first segment of the attribute path, e.g. "kdePackages",
 // "nltk-data"). Nixpkgs has no per-package category metadata, but its

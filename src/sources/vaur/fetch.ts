@@ -1,15 +1,11 @@
-import { execFile } from "node:child_process";
-import { existsSync, mkdtempSync, readdirSync, readFileSync, rmSync } from "node:fs";
-import { tmpdir } from "node:os";
+import { existsSync, readdirSync, readFileSync } from "node:fs";
 import { join } from "node:path";
-import { promisify } from "node:util";
 import { parse as parseToml } from "smol-toml";
 import { writeMetadata } from "../_shared/metadata";
 import { writeNdjson } from "../_shared/ndjson";
+import { withSparseClone } from "../_shared/sparse-clone";
 import type { PackageCheckStatus } from "../types";
 import type { VaurCacheEntry, VaurFetchMetadata } from "./types";
-
-const run = promisify(execFile);
 
 // VAUR's reviews live in its Git repository, ~122,000 folders of a
 // review.toml, the recipe and its history (~70,000 files at the first
@@ -24,7 +20,6 @@ const STATUSES: readonly PackageCheckStatus[] = ["unsafe", "safe", "held"];
 // Far below the ~122,000 reviews of 2026-12-21: fewer means a broken
 // clone or a moved layout, and the previous cache is better kept.
 const MIN_REVIEWS = 50_000;
-const GIT_TIMEOUT_MS = 20 * 60_000;
 
 /** A review as `review.toml` states it. */
 export interface Review {
@@ -206,27 +201,8 @@ function readReviews(checkout: string): { reviews: RawReview[]; skipped: string[
  * see `config/source-terms.json`).
  */
 export async function fetchVaur(cachePath: string): Promise<number> {
-  const dir = mkdtempSync(join(tmpdir(), "vaur-"));
-  try {
-    const git = (...args: string[]) =>
-      run("git", ["-C", dir, ...args], { timeout: GIT_TIMEOUT_MS, maxBuffer: 1 << 20 });
-    await git(
-      "clone",
-      "--quiet",
-      "--depth=1",
-      "--filter=blob:none",
-      "--no-checkout",
-      REPOSITORY_URL,
-      "repo",
-    );
-    const checkout = join(dir, "repo");
-    const inRepo = (...args: string[]) =>
-      run("git", ["-C", checkout, ...args], { timeout: GIT_TIMEOUT_MS, maxBuffer: 1 << 20 });
-    await inRepo("sparse-checkout", "set", "--no-cone", ...SPARSE_PATTERNS);
-    await inRepo("checkout", "--quiet");
-    const commit = (await inRepo("rev-parse", "HEAD")).stdout.trim();
-
-    const read = readReviews(checkout);
+  return withSparseClone(REPOSITORY_URL, SPARSE_PATTERNS, ({ path, commit }) => {
+    const read = readReviews(path);
     if (read.reviews.length < MIN_REVIEWS) {
       throw new Error(
         `VAUR: only ${read.reviews.length} reviews read, below ${MIN_REVIEWS}: layout changed or clone incomplete`,
@@ -245,7 +221,5 @@ export async function fetchVaur(cachePath: string): Promise<number> {
       skipped: [...read.skipped, ...skipped].toSorted(),
     });
     return entries.length;
-  } finally {
-    rmSync(dir, { recursive: true, force: true });
-  }
+  });
 }

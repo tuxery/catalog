@@ -1,7 +1,8 @@
 {
   "source": "github-releases",
-  "fetchedAt": "2026-12-26T22:00:06.269Z",
-  "url": "https://api.github.com/search/repositories",
-  "entryCount": 959,
-  "totalSearchResults": 1745
+  "fetchedAt": "2026-12-29T03:49:35.231Z",
+  "url": "https://api.github.com/graphql",
+  "entryCount": 3880,
+  "totalSearchResults": 25937,
+  "carriedOver": 2
 }

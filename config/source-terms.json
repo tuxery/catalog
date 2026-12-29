@@ -783,6 +783,15 @@
       "note": "The volume matters as much as the terms: an undocumented API. The weekly refresh went from about 134,000 requests to about 3,700 on 2026-11-09 (measured on the 2026-11-14 run: 4,174, of which 49 list pages and 4,124 per-snap details), see docs/sources.md. Cache private since 2026-11-16 (tuxery/source-cache), as our own precaution like GOG's and Flathub's: robots.txt disallows everything and Canonical hasn't answered. Earlier copies remain in this repository's git history.",
       "action": "Asked Canonical's legal team on 2026-11-15 whether our use is fine, for a sanctioned way to list snaps, and about the public copy; waiting for a reply."
     },
+    "tuxery": {
+      "verdict": "clear",
+      "automatedFetch": "not-applicable",
+      "publicStorage": "allowed",
+      "attribution": null,
+      "fieldLicense": "Written by each software's publisher, or by Tuxery.",
+      "evidence": [],
+      "note": "Pages publishers write on Tuxery itself, nothing fetched. Kept in a private repository by our own choice until the terms a publisher accepts when sending a page are written."
+    },
     "vaur": {
       "verdict": "clear",
       "automatedFetch": "allowed",

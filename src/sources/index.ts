@@ -7,6 +7,7 @@ export type {
   ProjectLinks,
   ProjectLinkType,
   Provenance,
+  PublisherPageInfo,
   ReleaseEntry,
   Risk,
   SourcedPackage,
@@ -45,5 +46,15 @@ export { searchGog } from "./gog";
 export { searchLutris } from "./lutris";
 export { searchGithubReleases } from "./github-releases";
 export { searchHomebrew } from "./brew-homebrew";
+export {
+  hasPublisherPagesDir,
+  publisherPagesDir,
+  readPublisherPages,
+  searchTuxery,
+  PAGE_ID_PATTERN,
+  PublisherPageSchema,
+  type KeyedPublisherPage,
+  type PublisherPage,
+} from "./tuxery";
 export { searchAllSources } from "./search";
 export { packageGithubRepos, readGithubStars, type GithubStarsCacheEntry } from "./github-stars";

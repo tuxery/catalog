@@ -31,6 +31,7 @@ import { searchPopOs } from "./deb-popos";
 import { searchSlackware } from "./slackware";
 import { searchSnapcraft } from "./snap-snapcraft";
 import { searchSolus } from "./eopkg-solus";
+import { searchTuxery } from "./tuxery";
 import type { SourcedPackage } from "./types";
 import { searchUbuntu } from "./deb-ubuntu";
 import { searchVoid } from "./xbps-void";
@@ -78,6 +79,8 @@ export async function searchAllSources(query: string): Promise<SourcedPackage[]>
     // After every Linux-native source: a group without a Snap or Flatpak
     // package takes its id and its display name from its first member.
     searchHomebrew(query),
+    // Last: a publisher page joins a group the others formed, it never starts one of theirs.
+    searchTuxery(query),
   ]);
 
   return results

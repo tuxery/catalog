@@ -18,6 +18,7 @@ import { SubcategoriesSchema } from "../src/curator/enrich/subcategory";
 import { CompatWarningsListSchema } from "../src/curator/enrich/compat-warnings";
 import { EnrichSuitesListSchema } from "../src/curator/enrich/suite";
 import { DisplayNamesListSchema } from "../src/curator/enrich/display-name";
+import { AgeOverridesListSchema } from "../src/curator/enrich/age-overrides";
 import { HomepageFixesListSchema } from "../src/curator/enrich/homepage-fixes";
 import { ScreenshotOverridesListSchema } from "../src/curator/enrich/screenshot-overrides";
 import { LlmClassificationsListSchema } from "../src/curator/enrich/llm-classifications";
@@ -78,6 +79,10 @@ const SCHEMAS: { schema: z.ZodType; outFile: string }[] = [
   {
     schema: DisplayNamesListSchema,
     outFile: "../src/curator/enrich/enrich-display-names.schema.json",
+  },
+  {
+    schema: AgeOverridesListSchema,
+    outFile: "../src/curator/enrich/enrich-age-ratings.schema.json",
   },
   {
     schema: HomepageFixesListSchema,

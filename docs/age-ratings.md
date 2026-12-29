@@ -57,8 +57,18 @@ checked: unrated. Both are read the same way by every AppStream parser
    15 for intense sexual themes reads "PEGI 12" there, and 16 here. 493
    rated products (2026-11-17) land in a higher bracket than GNOME
    Software's, almost all of them at 13 or 15 (16 here, 12 there).
-5. **No rating, no bracket.** Unrated products match no "suitable for"
-   filter, and nothing guesses an age from a category or a description.
+5. **Adult content no source rates: a curated age.**
+   `config/enrich-age-ratings.json` gives a minimum age, 18 for all of
+   them today, to apps that say themselves they hold adult content: a
+   description that says "NSFW (18+)", a client for a pornographic site
+   (`src/curator/enrich/age-overrides.ts`). Each entry was read and says
+   what it rests on. It can only raise an age, by the same "strictest
+   wins" rule, and its `system` is `tuxery` instead of `min-age` so the
+   page can say who set it. Image board clients that show all kinds of
+   pictures, and games that only hint at romance, are left alone.
+6. **No rating, no bracket.** Every other unrated product matches no
+   "suitable for" filter, and nothing guesses an age from a category or a
+   keyword.
 
 ## Store
 
@@ -133,3 +143,6 @@ under 3,327 (429), 12 and under 3,427 (481), 16 and under 3,839 (628).
   games have no rating; of the 19 products whose description says
   "hentai", "NSFW", "erotic", "porn" or "18+", 18 are unrated. Hiding 18+
   would hide 41 products (26 games, mostly shooters), not the adult ones.
+  Since 2026-12-29 a curated list rates the 78 found by reading what the
+  catalog says about them (rule 5). It isn't complete: a game whose page
+  doesn't mention its content is missed, and new ones need adding.

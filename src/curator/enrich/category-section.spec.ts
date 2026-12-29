@@ -5,6 +5,7 @@ import {
   categoryFromGentooSection,
   categoryFromNixScope,
   categoryFromOpenSuseGroup,
+  categoryFromSlackBuildsOrGuix,
   categoryFromSlackwareSeries,
   categoryFromSolusPartOf,
   gameGenreFromGentooSection,
@@ -625,6 +626,23 @@ describe("categoryFromSlackwareSeries", () => {
         pkg({ source: "slackware", name: "example", section: undefined }),
       ),
     ).toBeUndefined();
+  });
+});
+
+describe("categoryFromSlackBuildsOrGuix", () => {
+  it("maps a SlackBuilds.org directory or a Guix module, prefixed, to a category", () => {
+    const cases: [SourcedPackage["source"], string | undefined, string | undefined][] = [
+      ["slackbuilds", "slackbuilds/audio", "Music & Audio"],
+      ["guix", "guix/bioinformatics", "Science"],
+      ["slackbuilds", "slackbuilds/misc", undefined],
+      ["deb-debian", "audio", undefined],
+      ["guix", undefined, undefined],
+    ];
+    for (const [source, section, expected] of cases) {
+      expect(categoryFromSlackBuildsOrGuix(pkg({ source, name: "example", section }))).toBe(
+        expected,
+      );
+    }
   });
 });
 

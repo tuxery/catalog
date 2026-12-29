@@ -58,6 +58,7 @@ import {
   categoryFromGentooSection,
   categoryFromNixScope,
   categoryFromOpenSuseGroup,
+  categoryFromSlackBuildsOrGuix,
   categoryFromSlackwareSeries,
   categoryFromSolusPartOf,
   gameGenreFromGentooSection,
@@ -694,7 +695,11 @@ function pickCategoryLabel(
     );
   }
 
-  const names = packages.map((pkg) => pkg.name);
+  // Guix and SlackBuilds.org name a program after its language
+  // (`python3-offlineimap`), which the rules read as a developer's library:
+  // their names only count when no other source has the app.
+  const named = packages.filter((pkg) => pkg.source !== "guix" && pkg.source !== "slackbuilds");
+  const names = (named.length > 0 ? named : packages).map((pkg) => pkg.name);
   const nameMatch = matchCategoryRule(names, categoryRules);
   if (nameMatch) return nameMatch;
 
@@ -1068,9 +1073,15 @@ export function enrichApps(
     // and is never hidden as a library.
     const type = stated?.type ?? classified.type;
     const excluded = stated ? undefined : classified.excluded;
+    // Below everything else, the LLM's own category included: "network" also
+    // holds chat clients and download managers.
+    const broad =
+      type === "app" && classified.category === TO_CLASSIFY
+        ? (findMap(app.packages, categoryFromSlackBuildsOrGuix) ?? TO_CLASSIFY)
+        : classified.category;
     const refined = refineCategory(
       type,
-      classified.category,
+      broad,
       {
         name,
         shortDescription,

@@ -67,7 +67,16 @@ export async function buildDataset(options: BuildDatasetOptions = {}): Promise<D
   const candidates = filterPackages(packages);
   const kept = new Set(candidates);
   const filteredOut = packages.filter((pkg) => !kept.has(pkg));
-  const matched = fixHomepages(groupPackages(candidates), loadHomepageFixes());
+  const githubStars = options.githubStars ?? readGithubStars();
+  const canonicalRepos = new Map(
+    [...githubStars.values()].flatMap(({ repo, canonical }) =>
+      canonical ? [[repo, canonical] as const] : [],
+    ),
+  );
+  const matched = fixHomepages(
+    groupPackages(candidates, undefined, canonicalRepos),
+    loadHomepageFixes(),
+  );
   // A publisher page whose packages all left the catalog applies to
   // nothing: say so, it is a page someone expects to see.
   for (const page of orphanPublisherPages(candidates, matched)) {
@@ -94,7 +103,7 @@ export async function buildDataset(options: BuildDatasetOptions = {}): Promise<D
   // Only published apps get stars; everything else pointing to the same
   // repository (a library, an add-on, an unpublished app) makes it shared.
   const published = new Set(visible);
-  applyGithubStars(visible, options.githubStars ?? readGithubStars(), [
+  applyGithubStars(visible, githubStars, [
     ...families.filter((app) => !published.has(app)).flatMap((app) => app.packages),
     ...filteredOut,
     ...addons,

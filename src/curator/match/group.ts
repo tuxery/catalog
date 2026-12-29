@@ -4,6 +4,8 @@ import { createUnionFind, type UnionFind } from "helpers4/structure";
 import type { SourcedPackage } from "../../sources";
 import { MINIMAL_SUFFIX } from "../../sources/guix/normalize";
 import { isGameStoreBuild } from "../../sources/lutris/normalize";
+import { packageGithubRepos } from "../../sources/github-stars";
+import { isPackagingRepo } from "../enrich/github-stars";
 import { BUILD_SUFFIX } from "../../sources/slackbuilds/normalize";
 import { annotateMembers, dropInTargets, trackNames } from "./families";
 import { homepageKey } from "./homepage";
@@ -228,7 +230,6 @@ const TITLED_STORES = new Set<string>([
   "snap-snapcraft",
   "appimage",
   "gog",
-  "github-releases",
 ]);
 
 /**
@@ -597,6 +598,146 @@ function unionSameProjectHomepage(
   }
 }
 
+/** GitHub's current `owner/repo` for a former one, both lowercased — see `GithubStarsCacheEntry.canonical`. */
+export type CanonicalRepos = ReadonlyMap<string, string>;
+
+/** The GitHub repositories a package says its app is developed in, under their current name, a store's packaging repositories left out. */
+function claimedRepos(pkg: SourcedPackage, canonical: CanonicalRepos): string[] {
+  const repos = packageGithubRepos(pkg);
+  if ((pkg.source === "appimage" || pkg.source === "github-releases") && pkg.appId) {
+    repos.push(pkg.appId.toLowerCase());
+  }
+  return unique(repos.map((repo) => canonical.get(repo) ?? repo)).filter(
+    (repo) => !isPackagingRepo(repo),
+  );
+}
+
+const MIN_OWNER_LENGTH = 4;
+
+/** Whether two names are one, or one with something added (`xdm`, `xdman`), once normalized. */
+function namesOverlap(a: string, b: string): boolean {
+  const [short = "", long = ""] = [normalizeName(a), normalizeName(b)].toSorted(
+    (x, y) => x.length - y.length,
+  );
+  return short.length >= MIN_BASE_NAME_LENGTH && long.includes(short);
+}
+
+/** The words of a repository's own name, which say nothing when a description repeats them. */
+function repoWords(repo: string): string[] {
+  const name = repo.split("/")[1] ?? "";
+  return [name, ...name.split(/[^a-z\d]+/)];
+}
+
+/**
+ * Whether a group sharing a GitHub repository's name is about that
+ * repository though none of its packages points to it: they point to no
+ * repository at all, with a description about the same thing or a
+ * homepage named after the owner (`sparrowwallet/sparrow`,
+ * sparrowwallet.com); or to another one with the same description.
+ */
+function isAboutRepo(
+  pkg: SourcedPackage,
+  group: readonly SourcedPackage[],
+  canonical: CanonicalRepos,
+): boolean {
+  const repo = (pkg.appId ?? "").toLowerCase();
+  const description = normalizeDescription(pkg.description);
+  if (group.some((member) => claimedRepos(member, canonical).length > 0)) {
+    return (
+      description.length >= MIN_DESCRIPTION_LENGTH &&
+      group.some((member) =>
+        descriptionsAgree(description, normalizeDescription(member.description)),
+      )
+    );
+  }
+  const owner = normalizeName(repo.split("/")[0] ?? "");
+  return group.some(
+    (member) =>
+      describedAlike(pkg.description, member.description, repoWords(repo)) ||
+      (owner.length >= MIN_OWNER_LENGTH && normalizeName(member.homepage ?? "").includes(owner)),
+  );
+}
+
+function add(map: Map<string, SourcedPackage[]>, key: string, pkg: SourcedPackage): void {
+  const list = map.get(key);
+  if (list) list.push(pkg);
+  else map.set(key, [pkg]);
+}
+
+/**
+ * Tier 2g: GitHub repositories, after everything else and never on their
+ * name alone. Anyone can name a repository `code`, `wayland` or `crystal`:
+ * joined on the bare name like a distribution's package, about 100 of the
+ * 2,024 repositories that met an existing app on 2026-12-29 were another
+ * project (modrinth/code in VS Code, FerroxLabs/wayland in Wayland,
+ * stravu/crystal in the Crystal language). A repository joins, in order:
+ *
+ * 1. the only group whose packages point to it, whatever its name there
+ *    (hydralauncher/hydra and AUR's hydra-launcher), when the names overlap
+ *    or the descriptions are alike: a package can also be a side tool of
+ *    the repository it links to;
+ * 2. a group of that name with some evidence it is the same project
+ *    (`isAboutRepo`).
+ */
+function unionGithubRepos(
+  uf: UnionFind<string>,
+  packages: SourcedPackage[],
+  generic: ReadonlySet<string>,
+  denyPairs: Set<string>,
+  canonical: CanonicalRepos,
+): void {
+  const repos = packages.filter((pkg) => pkg.source === "github-releases");
+  if (repos.length === 0) return;
+  const names = new Set(repos.map((pkg) => normalizeName(pkg.name)));
+  const ids = new Set(repos.map((pkg) => (pkg.appId ?? "").toLowerCase()));
+
+  const named = new Map<string, SourcedPackage[]>();
+  const claiming = new Map<string, SourcedPackage[]>();
+  const members = new Map<string, SourcedPackage[]>();
+  for (const pkg of packages) {
+    add(members, uf.find(packageKey(pkg)), pkg);
+    const name = normalizeName(stripVariantSuffix(pkg));
+    if (names.has(name)) add(named, name, pkg);
+    if (pkg.source === "github-releases") continue;
+    for (const repo of claimedRepos(pkg, canonical)) if (ids.has(repo)) add(claiming, repo, pkg);
+  }
+
+  for (const pkg of repos) {
+    const pkgKey = packageKey(pkg);
+    const own = uf.find(pkgKey);
+    // Already with its app, through its homepage (tier 2f).
+    if ((members.get(own) ?? []).some((member) => member.source !== "github-releases")) continue;
+    const allowed = (other: SourcedPackage) =>
+      !denyPairs.has(unorderedPairKey(pkgKey, packageKey(other)));
+
+    const repo = (pkg.appId ?? "").toLowerCase();
+    const claimers = claiming.get(repo) ?? [];
+    const claimer = claimers.find(
+      (member) =>
+        allowed(member) &&
+        (namesOverlap(pkg.name, member.name) ||
+          describedAlike(pkg.description, member.description, repoWords(repo))),
+    );
+    if (claimer && new Set(claimers.map((member) => uf.find(packageKey(member)))).size === 1) {
+      uf.union(packageKey(claimer), pkgKey);
+      continue;
+    }
+
+    const name = normalizeName(pkg.name);
+    if (GENERIC_NAMES.has(name) || generic.has(name)) continue;
+    const target = (named.get(name) ?? []).find((member) => {
+      const root = uf.find(packageKey(member));
+      if (member === pkg || root === own || !allowed(member)) return false;
+      const group = members.get(root) ?? [];
+      return (
+        group.some((other) => claimedRepos(other, canonical).includes(repo)) ||
+        isAboutRepo(pkg, group, canonical)
+      );
+    });
+    if (target) uf.union(packageKey(target), pkgKey);
+  }
+}
+
 /**
  * Tier 0b: curated tracks (`config/match-tracks.json`) — every package
  * whose build-suffix-stripped name is one of a track's names joins the
@@ -817,6 +958,8 @@ function genericNameHomepageKey(
 function tier2Key(pkg: SourcedPackage, generic: ReadonlySet<string>): string | undefined {
   const normalized = normalizeName(stripVariantSuffix(pkg));
   if (GENERIC_NAMES.has(normalized)) return undefined;
+  // A repository's name alone proves nothing: tier 2g asks for more.
+  if (pkg.source === "github-releases") return undefined;
   return TITLED_STORES.has(pkg.source) && generic.has(normalized) ? undefined : normalized;
 }
 
@@ -956,6 +1099,7 @@ function freeAppId(pkg: SourcedPackage, taken: ReadonlySet<string>): string {
 export function groupPackages(
   allPackages: SourcedPackage[],
   overrides: MatchOverrides = loadMatchOverrides(),
+  canonicalRepos: CanonicalRepos = new Map(),
 ): MatchedApp[] {
   // Publisher pages stay out of every tier: they join a group by the
   // packages they name, once the groups are made (`attachPublisherPages`).
@@ -1033,6 +1177,9 @@ export function groupPackages(
 
   // Tier 2d: AUR/Arch drop-in builds (`provides`+`conflicts` on the project they're named after).
   unionDropInBuilds(typed, packages, overrides.denyPairs);
+
+  // Tier 2g: GitHub repositories named like an app, with evidence they are it.
+  unionGithubRepos(typed, packages, generic, overrides.denyPairs, canonicalRepos);
 
   // Collect final groups — id is picked from every member at once (see
   // `buildAppId`), not just the first package seen for each root, since

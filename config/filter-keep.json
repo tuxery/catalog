@@ -328,13 +328,14 @@
   },
   {
     "sources": [
+      "apk-alpine",
       "deb-debian",
       "deb-ubuntu",
-      "pacman-arch",
+      "eopkg-solus",
       "nix-nixpkgs",
+      "pacman-arch",
       "rpm-opensuse",
-      "apk-alpine",
-      "eopkg-solus"
+      "slackbuilds"
     ],
     "name": "font-manager",
     "reason": "Real standalone GTK font-management app (Font Manager) despite the font- noise prefix — see filter/rules.ts's font- comment"
@@ -498,5 +499,1080 @@
     "sources": ["brew-homebrew"],
     "name": "Sentinel",
     "reason": "Real standalone CLI (the cask installs HashiCorp's sentinel command) despite the 'framework for' phrase of its description — see filter/rules.ts's SUPPORT_DESCRIPTION_PATTERNS comment"
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "blink-qt",
+    "reason": "Program (\"SIP client using Python3 and Qt\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "thonny",
+    "reason": "Program (\"simple Python IDE\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "esptool",
+    "reason": "Program (\"Python utility to communicate with ESP8266 and ESP32 chips\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "git-fame",
+    "reason": "Program (\"Pretty-print git repository collaborators\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "rst2pdf",
+    "reason": "Program (\"PDF from Text\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "PyPy",
+    "reason": "Program (\"implementation of Python 2 written in Python\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "PyPy3",
+    "reason": "Program (\"implementation of Python 3 written in Python\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pypy",
+    "reason": "Program (\"implementation of Python 2 written in Python\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pypy3",
+    "reason": "Program (\"implementation of Python 3 written in Python\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "buildbot",
+    "reason": "Program (\"automated compile/test cycle\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "buildbot-worker",
+    "reason": "Program (\"worker to buildbot\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "doit",
+    "reason": "Program (\"task management & automation tool\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "DVR-Scan",
+    "reason": "Program (\"Motion Events Detector\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "html2text",
+    "reason": "Program (\"turn HTML into equivalent Markdown-structured text\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "i3-layouts",
+    "reason": "Program (\"enforces dynamic layout on i3 workspace\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "i3expo-ng",
+    "reason": "Program (\"visual impression of all your current virtual desktops\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "instaloader",
+    "reason": "Program (\"Tool for manipulate Instagram\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ipython",
+    "reason": "Program (\"an enhanced Python shell\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "mypy",
+    "reason": "Program (\"an optional static type checker for python\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "nyx",
+    "reason": "Program (\"Terminal status monitor for Tor\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "odoo",
+    "reason": "Program (\"CRM Application\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pelican",
+    "reason": "Program (\"static site generator, written in Python\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pipdeptree",
+    "reason": "Program (\"show dependency tree of packages\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ps_mem",
+    "reason": "Program (\"list processes by memory usage\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ptpython",
+    "reason": "Program (\"Python REPL\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "subliminal",
+    "reason": "Program (\"Subtitles, faster than your thoughts\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ty-bin",
+    "reason": "Program (\"Python type checker and language server\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gi-docgen",
+    "reason": "Program (\"Document Generator\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gunicorn",
+    "reason": "Program (\"WSGI HTTP Server for UNIX\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "hachoir",
+    "reason": "Program (\"library to view and edit binary stream field by field\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "hachoir-metadata",
+    "reason": "Program (\"metadata extractor\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pycodestyle",
+    "reason": "Program (\"Python style guide checker\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "flake8",
+    "reason": "Program (\"Wrapper tool\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "internetarchive",
+    "reason": "Program (\"Python and command-Line interface to Archive.org\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "vanguards",
+    "reason": "Program (\"Tor Onion Service Addon\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "autopep8",
+    "reason": "Program (\"automatically formats Python code\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "yapf",
+    "reason": "Program (\"A formatter for Python code.\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "audible-cli",
+    "reason": "Program (\"Audible Command Line Interface\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "sphinx-autobuild",
+    "reason": "Program (\"Rebuild Sphinx documentation on changes\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pytest",
+    "reason": "Program (\"simple powerful testing with Python\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "uv-bin",
+    "reason": "Program (\"Python package and project manager\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ruff-bin",
+    "reason": "Program (\"Python linter and code formatter\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "Kallithea",
+    "reason": "Program (\"Source Code Management System\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "euca2ools",
+    "reason": "Program (\"Amazon & OpenStack Command Line Tools\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "piprot",
+    "reason": "Program (\"Command line utility to show requirements\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "cx_Freeze",
+    "reason": "Program (\"python script freezer\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "frosted",
+    "reason": "Program (\"A passive Python syntax checker\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "Paver",
+    "reason": "Program (\"Python-based project scripting\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pyfiglet",
+    "reason": "Program (\"Python port of figlet\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-nvchecker",
+    "reason": "Program (\"New version checker for software releases\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-virtualenv",
+    "reason": "Program (\"python containers\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-pdm",
+    "reason": "Program (\"Python manager supporting the latest PEP standards\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-maturin",
+    "reason": "Program (\"Build and publish crates as python packages\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-cogapp",
+    "reason": "Program (\"content generation tool\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-isort",
+    "reason": "Program (\"sort imports alphabetically\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-pylint",
+    "reason": "Program (\"python code checker\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-pipx",
+    "reason": "Program (\"execute python binaries in isolated environments\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-icoextract",
+    "reason": "Program (\"Icon Extraction Tool\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "python3-pdfCropMargins",
+    "reason": "Program (\"crop pdf files\") filed among SlackBuilds.org's python, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "kaidan",
+    "reason": "Program (\"XMPP client for KDE\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "jbig2enc",
+    "reason": "Program (\"encoder for JBIG2\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "openbabel",
+    "reason": "Program (\"Open Babel 3D Library\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "cuneiform",
+    "reason": "Program (\"an OCR system\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "dovi_tool",
+    "reason": "Program (\"Dolby Vision Library and Tool\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gamemode",
+    "reason": "Program (\"Optimise Linux system performance on demand\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "antlr4",
+    "reason": "Program (\"language tool\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "bluez-alsa",
+    "reason": "Program (\"Bluetooth Audio ALSA Backend\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "lxqt-notificationd",
+    "reason": "Program (\"LXQt notification daemon and library\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "lxqt-sudo",
+    "reason": "Program (\"GUI frontend for sudo/su\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ospray_studio",
+    "reason": "Program (\"application to showcase OSPRay rendering capabilities\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "pam_usb",
+    "reason": "Program (\"Hardware Auth via Memory Sticks\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "seatd",
+    "reason": "Program (\"universal seat management library and daemon\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "shairplay",
+    "reason": "Program (\"AirPlay server\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "tsocks",
+    "reason": "Program (\"transparent SOCKS proxying library\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "udunits",
+    "reason": "Program (\"Unidata unit conversion library\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "vmaf",
+    "reason": "Program (\"Video Multi Method Assessment Fusion\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "xevd",
+    "reason": "Program (\"MPEG-5 Decoder\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "xeve",
+    "reason": "Program (\"MPEG-5 EVC\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "enca",
+    "reason": "Program (\"Extremely Naive Charset Analyser\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gcab",
+    "reason": "Program (\"A GObject library to create cabinet files\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gtk3-nocsd",
+    "reason": "Program (\"A hack to disable gtk+ 3 client side decoration\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "jbig2dec",
+    "reason": "Program (\"a JBIG2 decoder\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "lksctp-tools",
+    "reason": "Program (\"Linux Kernel SCTP Tools\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "rrdtool",
+    "reason": "Program (\"RRDTool Logging and Graphing\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "wv",
+    "reason": "Program (\"MS Word document import library\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "zint",
+    "reason": "Program (\"Zint Barcode Generator\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "aubio",
+    "reason": "Program (\"audio labelling library\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ytnef",
+    "reason": "Program (\"Yerase's TNEF Stream Reader\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "oath-toolkit",
+    "reason": "Program (\"OTP Authentication System\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "exiftool",
+    "reason": "Program (\"read, write, and edit EXIF and other meta information\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "flatbuffers",
+    "reason": "Program (\"Serialization Library\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "bsddialog",
+    "reason": "Program (\"short description\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "tolua++",
+    "reason": "Program (\"tool to integrate C/C++ code with Lua\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gallerize",
+    "reason": "Program (\"Web image gallery generator\") filed among SlackBuilds.org's libraries, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "MoarVM",
+    "reason": "Program (\"virtual machine for Rakudo and NQP\") filed among SlackBuilds.org's perl, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "nqp",
+    "reason": "Program (\"compiler toolchain for MoarVM\") filed among SlackBuilds.org's perl, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "rakudo",
+    "reason": "Program (\"compiler for the Raku programming language\") filed among SlackBuilds.org's perl, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "txt2html",
+    "reason": "Program (\"Text to HTML converter\") filed among SlackBuilds.org's perl, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "zef",
+    "reason": "Program (\"module management for the Raku programming language\") filed among SlackBuilds.org's perl, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "cpanminus",
+    "reason": "Program (\"App::cpanminus\") filed among SlackBuilds.org's perl, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "perlbrew",
+    "reason": "Program (\"Manage perl installations in your $HOME\") filed among SlackBuilds.org's perl, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "cabal-install",
+    "reason": "Program (\"Common Architecture Building Applications Libraries\") filed among SlackBuilds.org's haskell, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ghc",
+    "reason": "Program (\"The Glasgow Haskell Compiler\") filed among SlackBuilds.org's haskell, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "hscolour",
+    "reason": "Program (\"Haskell code colouriser\") filed among SlackBuilds.org's haskell, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ghcup",
+    "reason": "Program (\"Glasgow Haskell Compiler version manager\") filed among SlackBuilds.org's haskell, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "rbenv",
+    "reason": "Program (\"Groom your app's Ruby environment\") filed among SlackBuilds.org's ruby, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "ruby-build",
+    "reason": "Program (\"Compile and install Ruby\") filed among SlackBuilds.org's ruby, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "passenger",
+    "reason": "Program (\"A web server and application server for your web apps\") filed among SlackBuilds.org's ruby, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "rubygem-pry",
+    "reason": "Program (\"Alternative IRB shell for Ruby\") filed among SlackBuilds.org's ruby, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gem2tgz",
+    "reason": "Program (\"create Slackware packages from Rubygems\") filed among SlackBuilds.org's ruby, a directory filter/rules.ts drops."
+  },
+  {
+    "sources": ["slackbuilds"],
+    "name": "gnome-font-viewer",
+    "reason": "Font tool (\"GNOME Fonts\") despite the font name rule."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-argostranslate",
+    "reason": "Program (\"Offline translation library and CLI tool\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-autoflake",
+    "reason": "Program (\"Removes unused imports and unused variables\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-autopep8",
+    "reason": "Program (\"Format Python code according to the PEP 8 style guide\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-black",
+    "reason": "Program (\"The uncompromising code formatter\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-cantools",
+    "reason": "Program (\"Tools for the Controller Area Network (CAN) bus protocol\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-cfn-lint",
+    "reason": "Program (\"Validate CloudFormation templates\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-doc8",
+    "reason": "Program (\"Style checker for Sphinx (or other) RST documentation\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-ginga",
+    "reason": "Program (\"Scientific image viewer and toolkit for FITS files\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-green",
+    "reason": "Program (\"Clean, colorful, fast Python test runner\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-hdlmake",
+    "reason": "Program (\"Generate multi-purpose makefiles for HDL projects\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-ipdb",
+    "reason": "Program (\"IPython-enhanced Python debugger (pdb)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-jupytext",
+    "reason": "Program (\"Jupyter notebooks as Markdown documents, Julia, Python or R scripts\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-line-profiler",
+    "reason": "Program (\"Line-by-line profiler for Python\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-livereload",
+    "reason": "Program (\"Python LiveReload\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-locust",
+    "reason": "Program (\"Distributed load testing framework\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-nb-clean",
+    "reason": "Program (\"Clean Jupyter notebooks for versioning\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-nbstripout",
+    "reason": "Program (\"Strips outputs from Jupyter and IPython notebooks\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pip",
+    "reason": "Program (\"Package manager for Python software\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pudb",
+    "reason": "Program (\"Console-based Python debugger\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pyfiglet",
+    "reason": "Program (\"Draw ASCII art big letters in Python\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pyflakes",
+    "reason": "Program (\"Passive checker of Python programs\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pyinstrument",
+    "reason": "Program (\"Call stack profiler for Python\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pystack",
+    "reason": "Program (\"Python stack trace analyzer for core dumps and live processes\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pywal",
+    "reason": "Program (\"Color palette generator and applicator\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pywal16",
+    "reason": "Program (\"16 colors fork of pywal\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-qtconsole",
+    "reason": "Program (\"Jupyter Qt console\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-radon",
+    "reason": "Program (\"Code Metrics in Python\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-sphinx",
+    "reason": "Program (\"Python documentation generator\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-trezor-agent",
+    "reason": "Program (\"Use hardware wallets as SSH and GPG agent\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-vsg",
+    "reason": "Program (\"Coding style enforcement for VHDL\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-doit",
+    "reason": "Program (\"Automation tool to execute any kind of task in a build-tools fashion\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-internetarchive",
+    "reason": "Program (\"Command-line interface to archive.org\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-isort",
+    "reason": "Program (\"Python utility/library to sort python imports\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-nkdfu",
+    "reason": "Program (\"Firmware upgrade tool\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-nodeenv",
+    "reason": "Program (\"Create isolated node.js environments\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-nox",
+    "reason": "Program (\"Flexible test automation\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-papermill",
+    "reason": "Program (\"Parameterize and run Jupyter and nteract Notebooks\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pylint",
+    "reason": "Program (\"Advanced Python code static checker\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pynitrokey",
+    "reason": "Program (\"Python client for Nitrokey devices\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-pytest",
+    "reason": "Program (\"Python testing library\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-tox",
+    "reason": "Program (\"Virtualenv-based automation of test activities\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-virtualenv",
+    "reason": "Program (\"Virtual Python environment builder\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-voila",
+    "reason": "Program (\"Render live Jupyter notebooks with interactive widgets\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-ipython",
+    "reason": "Program (\"IPython is a tool for interactive computing in Python\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-mypy",
+    "reason": "Program (\"Static type checker for Python\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-nbconvert",
+    "reason": "Program (\"Converting Jupyter Notebooks\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-notebook",
+    "reason": "Program (\"Web-based notebook environment for interactive computing\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-yq",
+    "reason": "Program (\"Command-line YAML/XML processor\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-screenkey",
+    "reason": "Program (\"Screencast tool to display pressed keys\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-yubikey-manager",
+    "reason": "Program (\"Command line tool and library for configuring a YubiKey\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-meshtastic",
+    "reason": "Program (\"Python library and CLI for talking to Meshtastic devices\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-vncdotool",
+    "reason": "Program (\"Command line VNC client\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "python-minimal",
+    "reason": "Program (\"High-level, dynamically-typed programming language\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "emacs-lucid",
+    "reason": "Program (\"The extensible, customizable, self-documenting text editor (with Lucid toolkit)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "emacs-no-x",
+    "reason": "Program (\"The extensible, customizable, self-documenting text editor (console only)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "emacs-pgtk",
+    "reason": "Program (\"Emacs text editor with pgtk frames\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "emacs-motif",
+    "reason": "Program (\"The extensible, customizable, self-documenting text editor (with Motif toolkit)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "emacs-next",
+    "reason": "Program (\"The extensible, customizable, self-documenting text editor\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "emacs-next-pgtk",
+    "reason": "Program (\"Emacs text editor with pgtk frames\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "emacs-minimal",
+    "reason": "Program (\"The extensible text editor (minimal build for byte-compilation)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-md2man",
+    "reason": "Program (\"Convert markdown into roff\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-staticcheck",
+    "reason": "Program (\"Staticcheck advanced Go linter\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-tools",
+    "reason": "Program (\"Tools that support the Go programming language\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-mtree",
+    "reason": "Program (\"File systems verification utility and library\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-testdox",
+    "reason": "Program (\"Format Go test results as readable documentation\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-wrap",
+    "reason": "Program (\"Format Fountain screenplays\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-modifytags",
+    "reason": "Program (\"Tool to modify struct field tags in Golang\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-chroma",
+    "reason": "Program (\"General purpose syntax highlighter\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "go-jfmt",
+    "reason": "Program (\"JSON formatter written in Go\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "luanti-server",
+    "reason": "Program (\"Infinite-world block sandbox game (server)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "luanti-voxelibre",
+    "reason": "Program (\"Voxel-based sandbox game for Luanti\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-pry",
+    "reason": "Program (\"Ruby REPL\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-yard",
+    "reason": "Program (\"Documentation generation tool for Ruby\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-rubocop",
+    "reason": "Program (\"Ruby code style checking tool\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-guard",
+    "reason": "Program (\"Tool to handle events on file system modifications\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-byebug",
+    "reason": "Program (\"Debugger for Ruby 2\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-irb",
+    "reason": "Program (\"Ruby command-line tool for REPL (Read Eval Print Loop)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-taskjuggler",
+    "reason": "Program (\"Project management command line tool with a domain specific language\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "ruby-solargraph",
+    "reason": "Program (\"IDE tools for code completion, inline documentation, and static analysis\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "node-typescript",
+    "reason": "Program (\"TypeScript language for application scale JavaScript development\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "guile-emacs",
+    "reason": "Program (\"Emacs text editor powered by Guile('s elisp implementation)\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "guile-hall",
+    "reason": "Program (\"Guile project tooling\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "guile-lsp-server",
+    "reason": "Program (\"LSP (Language Server Protocol) server for Guile\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "guile-hoot",
+    "reason": "Program (\"WebAssembly compiler backend for Guile\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "rust-analyzer",
+    "reason": "Program (\"Experimental Rust compiler front-end for IDEs\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "rust-cbindgen",
+    "reason": "Program (\"Tool for generating C bindings to Rust code\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "rust-cargo-edit",
+    "reason": "Program (\"Add and remove dependencies from the command line\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "rust-grass",
+    "reason": "Program (\"Sass to CSS compiler\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "rust-swc",
+    "reason": "Program (\"Typescript/javascript compiler\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "coq-ide",
+    "reason": "Program (\"Proof assistant for higher-order logic\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "tree-sitter-cli",
+    "reason": "Program (\"Incremental parsing system for programming tools\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "u-boot-tools",
+    "reason": "Program (\"ARM bootloader\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "vim-full",
+    "reason": "Program (\"Text editor based on vi\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "neovim-qt",
+    "reason": "Program (\"Neovim client library and GUI, in Qt\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "js-of-ocaml",
+    "reason": "Program (\"Compiler from OCaml bytecode to Javascript\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "groovy-console",
+    "reason": "Program (\"Groovy graphical interface\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "clojure-tools",
+    "reason": "Program (\"CLI tools for the Clojure programming language\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "clasp-cl",
+    "reason": "Program (\"Common Lisp implementation based on LLVM and C++\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "chez-scheme",
+    "reason": "Program (\"R6RS Scheme compiler and run-time\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "zig-zls",
+    "reason": "Program (\"Zig language server\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "perl-image-exiftool",
+    "reason": "Program (\"Program and Perl library to manipulate EXIF and other metadata\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "lua-language-server",
+    "reason": "Program (\"Lua language server\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "oils-for-unix",
+    "reason": "Program (\"Programming language and Bash-compatible Unix shell\") under a name filter/rules.ts reads as a library's or build input's on Guix."
+  },
+  {
+    "sources": ["guix"],
+    "name": "r-littler",
+    "reason": "Program (\"R at the command-line via r\") under a name filter/rules.ts reads as a library's or build input's on Guix."
   }
 ]

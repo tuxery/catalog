@@ -7230,5 +7230,31 @@
       }
     ],
     "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "github-releases",
+      "appId": "Carlos-CDM/Keibo-MoneyTracker"
+    },
+    "sources": [
+      {
+        "source": "appimagehub",
+        "appId": "1413120"
+      }
+    ],
+    "reason": "The same app under the same name and description; AppImageHub gives no repository, so the automatic tier (group.ts, 2g) can't tell. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "github-releases",
+      "appId": "edipox/wunderlistux"
+    },
+    "sources": [
+      {
+        "source": "appimagehub",
+        "appId": "1236375"
+      }
+    ],
+    "reason": "The same app under the same name and description; AppImageHub gives no repository, so the automatic tier (group.ts, 2g) can't tell. Found 2026-12-29."
   }
 ]

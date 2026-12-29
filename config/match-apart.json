@@ -6313,5 +6313,138 @@
       }
     ],
     "reason": "Homonyms: Guix's \"go-wrap\" and Nixpkgs' \"wrap\" are eprovst/wrap, which formats Fountain screenplays; the AUR's \"wrap-git\" is paul-j-lucas/wrap, a filter that rewraps text. 2026-12-29."
+  },
+  {
+    "a": [
+      {
+        "source": "appimagehub",
+        "appId": "1361146"
+      },
+      {
+        "source": "pacman-aur",
+        "appId": "orca-git"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "orca"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "orca"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "orca"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "orca"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "orca"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "orca"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "orca"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "orca"
+      },
+      {
+        "source": "eopkg-solus",
+        "appId": "orca"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "app-accessibility/orca"
+      }
+    ],
+    "b": [
+      {
+        "source": "github-releases",
+        "appId": "stablyai/orca"
+      }
+    ],
+    "reason": "stablyai/orca runs coding agents side by side; it is neither GNOME's Orca screen reader nor Plotly's Orca. Found reviewing the wider GitHub search's merges (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "pacman-aur",
+        "appId": "openbox-git"
+      },
+      {
+        "source": "deb-debian",
+        "appId": "openbox"
+      },
+      {
+        "source": "deb-ubuntu",
+        "appId": "openbox"
+      },
+      {
+        "source": "rpm-fedora",
+        "appId": "openbox"
+      },
+      {
+        "source": "pacman-arch",
+        "appId": "openbox"
+      },
+      {
+        "source": "nix-nixpkgs",
+        "appId": "openbox"
+      },
+      {
+        "source": "rpm-opensuse",
+        "appId": "openbox"
+      },
+      {
+        "source": "apk-alpine",
+        "appId": "openbox"
+      },
+      {
+        "source": "xbps-void",
+        "appId": "openbox"
+      },
+      {
+        "source": "eopkg-solus",
+        "appId": "openbox"
+      },
+      {
+        "source": "ebuild-gentoo",
+        "appId": "x11-wm/openbox"
+      }
+    ],
+    "b": [
+      {
+        "source": "github-releases",
+        "appId": "liandu2024/Open-Box"
+      }
+    ],
+    "reason": "liandu2024/Open-Box is a proxy client, not the Openbox window manager. Found reviewing the wider GitHub search's merges (2026-12-29)."
+  },
+  {
+    "a": [
+      {
+        "source": "snap-snapcraft",
+        "appId": "dockit"
+      }
+    ],
+    "b": [
+      {
+        "source": "pacman-aur",
+        "appId": "dockit-bin"
+      },
+      {
+        "source": "github-releases",
+        "appId": "geek-fun/dockit"
+      }
+    ],
+    "reason": "The snap is Amanbig's Docker and Podman manager; geek-fun's DocKit is a client for Elasticsearch and OpenSearch. Found reviewing the wider GitHub search's merges (2026-12-29)."
   }
 ]

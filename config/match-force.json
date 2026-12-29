@@ -6827,5 +6827,265 @@
       }
     ],
     "reason": "Same software under another name: SlackBuilds.org's \"notepad++\" (\"A powerful text editor from the Windows universe\", notepad-plus-plus.org). Checked by hand against the project's homepage when the source was added, 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "rpm-fedora",
+      "appId": "clamav"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "Cisco-Talos/clamav"
+      }
+    ],
+    "reason": "ClamAV, its own repository. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "chat2db"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "OtterMind/Chat2DB"
+      }
+    ],
+    "reason": "Chat2DB; the AUR package describes it in Chinese and links to its old website. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "algermusicplayer-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "algerkong/AlgerMusicPlayer"
+      }
+    ],
+    "reason": "AlgerMusicPlayer; Chinese description on GitHub, English on the AUR, homepage alger.fun. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "musicfree-desktop"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "maotoumao/MusicFreeDesktop"
+      }
+    ],
+    "reason": "MusicFree; Chinese description on GitHub, English elsewhere. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "boxplayer-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "gaozhangmin/boxplayer"
+      }
+    ],
+    "reason": "BoxPlayer, cloud drives and media library; Chinese description on GitHub. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "aigcpanel-git"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "modstart-lib/aigcpanel"
+      }
+    ],
+    "reason": "AigcPanel; Chinese text without spaces, no common word. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "happ-desktop-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "Happ-proxy/happ-desktop"
+      }
+    ],
+    "reason": "Happ's desktop client; the repository has no description. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "munder-difflin-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "HarnessMD/munder-difflin"
+      }
+    ],
+    "reason": "Munder Difflin, a harness running an office of agents. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "oxideterm-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "AnalyseDeCircuit/oxideterm"
+      }
+    ],
+    "reason": "OxideTerm, a terminal and SSH client. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "veloxdb-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "veloxbase/veloxdb"
+      }
+    ],
+    "reason": "VeloxDB, an SQL client. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "aurral"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "lklynet/aurral"
+      }
+    ],
+    "reason": "Aurral, self-hosted music discovery. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "nexterm"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "gnmyt/Nexterm"
+      }
+    ],
+    "reason": "Nexterm; the snap's description is \"Nexterm On Linux\". A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "video-hub-app-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "whyboris/Video-Hub-App"
+      }
+    ],
+    "reason": "Video Hub App; the repository only says it is the official one. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "winegui"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "winegui/WineGUI"
+      }
+    ],
+    "reason": "WineGUI, the GitHub mirror of its GitLab repository. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "pomatez"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "zidoro/pomatez"
+      }
+    ],
+    "reason": "Pomatez, the Pomodoro timer. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-arch",
+      "appId": "tectonic"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "tectonic-typesetting/tectonic"
+      }
+    ],
+    "reason": "The Tectonic TeX engine. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-arch",
+      "appId": "surge-xt"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "surge-synthesizer/surge"
+      }
+    ],
+    "reason": "Surge XT, the synthesizer (its releases are named surge-xt). A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "snap-snapcraft",
+      "appId": "voicestudio"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "VoiceStudio-Labs/VoiceStudio"
+      }
+    ],
+    "reason": "VoiceStudio; the repository says it mirrors debpalash/VoiceStudio. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "nix-nixpkgs",
+      "appId": "charm-freeze"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "charmbracelet/freeze"
+      }
+    ],
+    "reason": "Charm's Freeze. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "re.sonny.Workbench"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "sonnyp/Workbench"
+      }
+    ],
+    "reason": "Workbench, code playground for GNOME, under its author's account. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
   }
 ]

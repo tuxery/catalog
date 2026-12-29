@@ -1083,3 +1083,81 @@ describe("store-generic names", () => {
     expect(groups).toHaveLength(2);
   });
 });
+
+const githubRepo = (appId: string, description: string) =>
+  pkg({
+    source: "github-releases",
+    name: appId.split("/")[1] ?? "",
+    appId,
+    description,
+    homepage: `https://github.com/${appId}/releases/tag/v1`,
+  });
+const aurPackage = (name: string, description: string, homepage?: string) =>
+  pkg({ source: "pacman-aur", name, appId: name, description, homepage });
+const countGroups = (packages: SourcedPackage[], canonical?: Map<string, string>) =>
+  groupPackages(packages, NO_OVERRIDES, canonical).length;
+
+describe("GitHub repositories (tier 2g)", () => {
+  it("doesn't join an app on the repository's bare name", () => {
+    expect(
+      countGroups([
+        githubRepo("FerroxLabs/wayland", "The AI agent that perceives, reasons and acts"),
+        aurPackage(
+          "wayland",
+          "A computer display server protocol",
+          "https://wayland.freedesktop.org",
+        ),
+      ]),
+    ).toBe(2);
+  });
+
+  it("doesn't join an app developed in another repository, even with a word in common", () => {
+    expect(
+      countGroups([
+        githubRepo("antwny/aura", "A native, open-source wallpaper engine for Linux"),
+        aurPackage("aura", "A package manager for Arch Linux", "https://github.com/fosskers/aura"),
+      ]),
+    ).toBe(2);
+  });
+
+  it("joins an app of its name with an alike description, or a homepage named after the owner", () => {
+    expect(
+      countGroups([
+        githubRepo("pawelsalawa/letos", "A free, multi-platform SQLite database manager."),
+        aurPackage("letos", "Database manager for SQLite", "https://letos.org"),
+      ]),
+    ).toBe(1);
+    expect(
+      countGroups([
+        githubRepo("navidrome/navidrome", "Your Personal Streaming Service"),
+        aurPackage("navidrome", "Music server for Subsonic clients", "https://www.navidrome.org"),
+      ]),
+    ).toBe(1);
+  });
+
+  it("joins the one app that points to it under another name", () => {
+    const hydra = githubRepo("hydralauncher/hydra", "An open-source gaming platform");
+    const launcher = aurPackage(
+      "hydra-launcher",
+      "Game launcher with a torrent client",
+      "https://github.com/hydralauncher/hydra",
+    );
+    expect(countGroups([hydra, launcher])).toBe(1);
+    // Two apps point to it: nothing says which one it is.
+    const cli = aurPackage(
+      "hydra-cli",
+      "Command line tool",
+      "https://github.com/hydralauncher/hydra",
+    );
+    expect(countGroups([hydra, launcher, cli])).toBe(3);
+  });
+
+  it("follows a renamed repository", () => {
+    const packages = [
+      githubRepo("d2lang/d2", "Turns text to diagrams"),
+      aurPackage("d2", "Modern scripting language", "https://github.com/terrastruct/d2"),
+    ];
+    expect(countGroups(packages)).toBe(2);
+    expect(countGroups(packages, new Map([["terrastruct/d2", "d2lang/d2"]]))).toBe(1);
+  });
+});

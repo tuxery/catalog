@@ -33,6 +33,7 @@ export type PackageSourceId =
   | "xbps-void"
   | "slackware"
   | "slackbuilds"
+  | "guix"
   | "eopkg-solus"
   | "ebuild-gentoo"
   | "deb-mint"

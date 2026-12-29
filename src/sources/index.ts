@@ -33,6 +33,7 @@ export { searchFedoraAppstream } from "./rpm-fedora-appstream";
 export { searchRpmFusion } from "./rpm-rpmfusion";
 export { searchVoid } from "./xbps-void";
 export { searchSlackBuilds } from "./slackbuilds";
+export { searchGuix } from "./guix";
 export { searchSlackware } from "./slackware";
 export { searchSolus } from "./eopkg-solus";
 export { searchGentoo } from "./ebuild-gentoo";

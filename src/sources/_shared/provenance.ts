@@ -25,6 +25,7 @@ const DEFAULT_PROVENANCE: Partial<Record<PackageSourceId, Provenance>> = {
   "apk-alpine": "distro",
   "xbps-void": "distro",
   slackware: "distro",
+  guix: "distro",
   "eopkg-solus": "distro",
   "ebuild-gentoo": "distro",
   // Formulae: Homebrew builds its own bottles from source. Casks set their own.

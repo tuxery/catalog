@@ -1,5 +1,5 @@
 import { describe, expect, it } from "vitest";
-import { normalize } from "./normalize";
+import { appName, normalize } from "./normalize";
 import type { GithubReleasesCacheEntry } from "./types";
 
 describe("github-releases normalize", () => {
@@ -32,5 +32,13 @@ describe("github-releases normalize", () => {
         lastUpdated: "2026-09-30T12:00:00Z",
       },
     ]);
+  });
+});
+
+describe("appName", () => {
+  it("adds the owner to a name that says no more than the repository's role", () => {
+    expect(appName("zen-browser/desktop", "desktop")).toBe("zen-browser desktop");
+    expect(appName("miniflux/v2", "v2")).toBe("miniflux v2");
+    expect(appName("tiddly-gittly/TidGi-Desktop", "TidGi-Desktop")).toBe("TidGi-Desktop");
   });
 });

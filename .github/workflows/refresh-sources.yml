@@ -28,8 +28,9 @@ jobs:
     # at ~30min, then mostly in snap-snapcraft's old sweep (replaced on
     # 2026-11-09, see docs/sources.md). Runs of 2026-10-24 to 2026-11-14
     # took 25 to 47 minutes, before github-stars' ~15 (its per-run query
-    # budget, MAX_QUERIES_PER_RUN in src/sources/github-stars/fetch.ts).
-    timeout-minutes: 75
+    # budget, MAX_QUERIES_PER_RUN in src/sources/github-stars/fetch.ts) and
+    # github-releases' ~25 (SWEEP_MAX_PAGES in its fetch.ts).
+    timeout-minutes: 105
     # The default GITHUB_TOKEN only reads here: this org forbids it from
     # creating pull requests ("GitHub Actions is not permitted to create or
     # approve pull requests", every scheduled run since 2026-09-05), and the

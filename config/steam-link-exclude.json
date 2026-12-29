@@ -1,0 +1,12 @@
+[
+  {
+    "qid": "Q20031743",
+    "name": "Rocket League",
+    "reason": "Psyonix ended Linux support in March 2020: the Linux version no longer connects to the game's servers. Source: en.wikipedia.org/wiki/Rocket_League, read 2026-12-29."
+  },
+  {
+    "qid": "Q15967616",
+    "name": "2048",
+    "reason": "The 2048 products we list are free remakes (GNOME 2048, 2048-qt): the 2048 sold on Steam is not a copy of them. Read 2026-12-29."
+  }
+]

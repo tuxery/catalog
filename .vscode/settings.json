@@ -61,6 +61,10 @@
       "url": "./src/pipeline/search-keywords.schema.json"
     },
     {
+      "fileMatch": ["/config/steam-link-exclude.json"],
+      "url": "./src/pipeline/steam-link-exclude.schema.json"
+    },
+    {
       "fileMatch": ["/config/enrich-compat-warnings.json"],
       "url": "./src/curator/enrich/enrich-compat-warnings.schema.json"
     },

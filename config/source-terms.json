@@ -888,7 +888,7 @@
       "automatedFetch": "allowed",
       "publicStorage": "allowed",
       "attribution": null,
-      "fieldLicense": "CC0 1.0 for Wikidata's structured data (package ids, labels, websites, repositories). A P154 logo is a file on Wikimedia Commons under its own license: only its file name is kept, never the image.",
+      "fieldLicense": "CC0 1.0 for Wikidata's structured data (package ids, labels, websites, repositories, Steam, Lutris and GOG ids). A P154 logo is a file on Wikimedia Commons under its own license: only its file name is kept, never the image.",
       "evidence": [
         {
           "url": "https://www.wikidata.org/wiki/Wikidata:Licensing",
@@ -898,7 +898,7 @@
         {
           "url": "https://www.mediawiki.org/wiki/Wikidata_Query_Service/User_Manual",
           "read": true,
-          "finding": "The public SPARQL endpoint is offered for querying: 60 s per query, 60 s of processing time per minute per client (User-Agent + IP), 30 error queries per minute, 5 parallel queries per IP; HTTP 429 with Retry-After above that. Our refresh runs five queries of 1-2 s each, one at a time."
+          "finding": "The public SPARQL endpoint is offered for querying: 60 s per query, 60 s of processing time per minute per client (User-Agent + IP), 30 error queries per minute, 5 parallel queries per IP; HTTP 429 with Retry-After above that. Our refresh runs eight queries of 1-6 s each, one at a time."
         },
         {
           "url": "https://foundation.wikimedia.org/wiki/Policy:Wikimedia_Foundation_User-Agent_Policy",
@@ -906,7 +906,7 @@
           "finding": "Automated clients must send a descriptive User-Agent with contact information (an email address, a website or a wiki user). Ours names the project and its repository URL."
         }
       ],
-      "note": "Not a package source: Wikidata links one software item to its package ids on other repositories. Used by `pnpm wikidata-suggest` to propose match-force/match-apart entries for review, never applied automatically. Repology's project name (P6931) isn't read."
+      "note": "Not a package source: Wikidata links one software item to its package ids on other repositories. Used by `pnpm wikidata-suggest` to propose match-force/match-apart entries for review, never applied automatically. Since 2026-12-29 it also gives the games we already list a link to their Steam page, when Wikidata says they have a Linux version there; that statement was mostly imported from Steam by Wikidata's editors and is shown as Wikidata's. Nothing is requested from Steam or Valve, and no page is created from it. Repology's project name (P6931) isn't read."
     },
     "xbps-void": {
       "verdict": "clear",

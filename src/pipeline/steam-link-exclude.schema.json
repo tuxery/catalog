@@ -1,0 +1,26 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "properties": {
+      "qid": {
+        "type": "string",
+        "pattern": "^Q\\d+$",
+        "description": "The game's Wikidata item, e.g. \"Q20031743\"."
+      },
+      "name": {
+        "type": "string",
+        "description": "The game's name, for whoever reads this list."
+      },
+      "reason": {
+        "type": "string",
+        "description": "Why the link would mislead, the source and when it was read."
+      }
+    },
+    "required": ["qid", "name", "reason"],
+    "additionalProperties": false
+  },
+  "title": "Steam links: games left out",
+  "description": "Wikidata items that give no Steam link: the Linux version isn't on Steam or no longer works, or the products we list under that item aren't the game sold there."
+}

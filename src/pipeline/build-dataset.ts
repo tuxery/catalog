@@ -21,7 +21,9 @@ import {
   type GithubStarsCacheEntry,
   type SourcedPackage,
 } from "../sources";
+import { readWikidataItems } from "../sources/wikidata";
 import { readBuildInfo, type BuildInfo } from "./build-info";
+import { applySteamLinks } from "./steam-links";
 
 export interface Dataset {
   generatedAt: string;
@@ -53,7 +55,8 @@ export interface BuildDatasetOptions {
  * and put each publisher page on its product (docs/publisher-pages.md) ->
  * enrich each group into a display-ready `CatalogApp` -> attach
  * companions and relations (docs/product-families.md) -> give the apps
- * left their GitHub repository's stars (popularity) -> drop the ones
+ * left their GitHub repository's stars (popularity) and the games their
+ * Steam page (`applySteamLinks`) -> drop the ones
  * the LLM marked `excluded` and the companions, so the published dataset
  * (and the site) only ever holds apps and games. Every source reads real cached data (see the
  * sources module) — see docs/sources.md in tuxery/catalog for status per
@@ -110,6 +113,7 @@ export async function buildDataset(options: BuildDatasetOptions = {}): Promise<D
     ...filteredOut,
     ...addons,
   ]);
+  applySteamLinks(visible, readWikidataItems());
   const apps = options.includeExcluded ? families : visible;
 
   return { generatedAt: new Date().toISOString(), buildInfo: readBuildInfo(), apps };

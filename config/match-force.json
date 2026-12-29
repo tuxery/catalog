@@ -7087,5 +7087,148 @@
       }
     ],
     "reason": "Workbench, code playground for GNOME, under its author's account. A GitHub repository only joins an app on its name with some evidence (group.ts, tier 2g), and here no package links to it. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "miniflux-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "miniflux/v2"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "dsh-tauri-desktop-appimage"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "dsh-tauri/deepseek-harness-desktop"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "procdump"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "microsoft/ProcDump-Linux"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "com.modrinth.ModrinthApp"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "modrinth/code"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "emerald-legacy-launcher"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "LCE-Hub/LCE-Emerald-Launcher"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "flow-tube-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "Flow-Tube/Flow-Desktop"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "cc.craftos_pc.CraftOS-PC"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "MCJack123/craftos2"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "wootomation-appimage"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "WootingKb/wooting-macros"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "dm-appimage"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "pranavo72bex/Easy-Download-Manager"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "flatpak-flathub",
+      "appId": "pl.suve.colorful"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "suve/LD25"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
+  },
+  {
+    "destination": {
+      "source": "pacman-aur",
+      "appId": "chengla-linux-unofficial-bin"
+    },
+    "sources": [
+      {
+        "source": "github-releases",
+        "appId": "pokon548/chengla-for-linux"
+      }
+    ],
+    "reason": "The app's packages link to this repository, but neither its name nor its description says so, which the automatic tier (group.ts, 2g) asks for. Found 2026-12-29."
   }
 ]

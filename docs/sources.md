@@ -217,7 +217,7 @@ because a paragraph per cell made the table unreadable.
    (`match/group.ts`, tier 2g): anyone can name a repo `wayland` or `code`.
    One named for its role (`zen-browser/desktop`, `miniflux/v2`) is listed
    under its owner's name too. First full run, 2026-12-29: 3,880 repos (959
-   before), 2,006 of the new ones joined to an app the catalog had, 874 new
+   before), 2,015 of the new ones joined to an app the catalog had, 865 new
    cards.
    GitHub serves 1,000 results per search at most, so a search above that is
    split on `created:<from>..<to>`. Pages of 50, halved when GitHub finds

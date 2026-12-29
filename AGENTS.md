@@ -108,6 +108,14 @@ homepage, never its description. Moving
 a source doesn't clean what is already public: its file stays in this
 repository's git history, and hand-written `config/` reasons may quote it.
 
+**Publisher pages.** The `tuxery` source has no cache: it reads the pages
+publishers wrote for their own software, from the private
+`tuxery/publisher-pages` repository (a checkout next to this one, or
+`TUXERY_PUBLISHER_PAGES_DIR`). A page corrects a product's page or makes
+one of its own, and may choose the product's id. The pipeline reads git
+only, never the database a draft is kept in. Rules and format:
+[`docs/publisher-pages.md`](docs/publisher-pages.md).
+
 Every `fetch.ts` also writes a `cache/<source>.meta.json` sidecar (via
 `_shared/metadata.ts`) recording when and from where the data was fetched —
 `fetchedAt`, `url`, `entryCount`, plus whatever else is relevant per source

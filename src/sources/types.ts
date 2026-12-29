@@ -44,7 +44,10 @@ export type PackageSourceId =
   | "lutris"
   | "github-releases"
   | "vendor-repos"
-  | "brew-homebrew";
+  | "brew-homebrew"
+  // Not a package source: the pages publishers write on Tuxery itself
+  // (tuxery/publisher-pages), see `PublisherPageInfo`.
+  | "tuxery";
 
 /**
  * A single package as reported by one source, before deduplication.
@@ -337,6 +340,28 @@ export interface SourcedPackage {
    * which says nothing either way.
    */
   checks?: PackageCheck[];
+  /** Set on a publisher page only (the `tuxery` source) — see `PublisherPageInfo`. */
+  page?: PublisherPageInfo;
+}
+
+/**
+ * What a publisher page says about itself, beyond the fields it fills like
+ * any package (docs/publisher-pages.md). Carried by its `tuxery` package:
+ * the match stage reads `attachTo` and `id`, the enrich stage the rest.
+ */
+export interface PublisherPageInfo {
+  /** The software's own publisher, or Tuxery correcting a page nobody claimed: the site only says "kept by its publisher" for the first. */
+  writtenBy: "publisher" | "tuxery";
+  /** The packages whose page this one corrects (`source` + `appId`). Absent: the page stands alone. Never matched by name. */
+  attachTo?: { source: string; appId: string }[];
+  /** The id the page asks for, in place of the one picked from its packages. */
+  id?: string;
+  /** `true` when the page states a name; otherwise `name` is borrowed from the package it attaches to and names nothing. */
+  named?: true;
+  /** Stated outright, so the page is never left to the heuristics or the LLM. */
+  type?: "app" | "game";
+  /** One of Tuxery's own category labels for `type`. */
+  category?: string;
 }
 
 /** Who ran a `PackageCheck`: one id per checker. */

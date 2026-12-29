@@ -50,7 +50,18 @@ export const WITHHELD_SOURCES: ReadonlySet<string> = new Set(["gog"]);
  * fields out of the pipeline, or log them publicly, skip the whole app.
  */
 export function hasRestrictedPackage(packages: readonly { source: string }[]): boolean {
-  return packages.some((pkg) => RESTRICTED_SOURCES.has(pkg.source));
+  return packages.some((pkg) => isRestrictedSource(pkg.source));
+}
+
+/**
+ * Whether `source`'s text must stay inside the pipeline: a restricted
+ * source, or the publisher pages (`tuxery`). Those are kept in the private
+ * tuxery/publisher-pages repository until the terms a publisher accepts
+ * when sending a page are written; they aren't in `RESTRICTED_SOURCES`
+ * only because they have no cache file to locate.
+ */
+export function isRestrictedSource(source: string): boolean {
+  return RESTRICTED_SOURCES.has(source) || source === "tuxery";
 }
 
 const PUBLIC_CACHE_DIR = fileURLToPath(new URL("../cache/", import.meta.url));

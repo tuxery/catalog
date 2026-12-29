@@ -882,6 +882,14 @@ research writeup.
     `https://vaur.butterfly.so/packages/<name>`.
     `src/sources/vaur/fetch.ts`.
 
+## Publisher pages: written on Tuxery, not fetched
+
+The `tuxery` source is not a catalog we read: it is what a software's
+publisher (or Tuxery, on a page nobody claimed) wrote about it, kept in the
+private tuxery/publisher-pages repository. A page corrects an existing
+product's page or makes one of its own; it has no row in the matrix above
+and no cache file. See [`publisher-pages.md`](publisher-pages.md).
+
 ## Wikidata: identity links, not packages
 
 `src/sources/wikidata/` reads no packages. Wikidata (CC0) links one

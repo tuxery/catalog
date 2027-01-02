@@ -1,6 +1,6 @@
 {
   "source": "deb-debian",
-  "fetchedAt": "2026-12-26T21:50:28.110Z",
+  "fetchedAt": "2027-01-02T11:12:51.609Z",
   "url": "https://deb.debian.org/debian/dists/stable/main/binary-amd64/Packages.gz, https://deb.debian.org/debian/dists/stable/contrib/binary-amd64/Packages.gz, https://deb.debian.org/debian/dists/stable/non-free/binary-amd64/Packages.gz, https://deb.debian.org/debian/dists/stable/non-free-firmware/binary-amd64/Packages.gz",
   "entryCount": 69917,
   "suite": "stable",

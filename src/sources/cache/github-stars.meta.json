@@ -1,10 +1,10 @@
 {
   "source": "github-stars",
-  "fetchedAt": "2026-12-26T22:26:10.098Z",
+  "fetchedAt": "2027-01-02T11:48:41.988Z",
   "url": "https://api.github.com/graphql",
-  "entryCount": 106953,
-  "repositoriesReferenced": 108686,
+  "entryCount": 113446,
+  "repositoriesReferenced": 115268,
   "repositoriesQueried": 40000,
-  "repositoriesMissing": 1733,
-  "cursor": "jet1oeil/opendbviewer"
+  "repositoriesMissing": 1822,
+  "cursor": "puppetlabs/puppet-strings"
 }

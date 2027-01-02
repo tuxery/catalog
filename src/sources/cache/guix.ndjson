@@ -582,7 +582,7 @@
 {"name":"bluez-alsa","version":"4.3.1","synopsis":"Bluetooth ALSA backend","homepage":"https://github.com/Arkq/bluez-alsa","module":"audio"}
 {"name":"bluez-qt","version":"6.24.0","synopsis":"QML wrapper for BlueZ","homepage":"https://community.kde.org/Frameworks","module":"kde-frameworks"}
 {"name":"blurhash","version":"0.2.0","synopsis":"C++ blurhash encoder/decoder","homepage":"https://github.com/Nheko-Reborn/blurhash","module":"image"}
-{"name":"bmake","version":"20260912","synopsis":"BSD's make","homepage":"http://www.crufty.net/help/sjg/bmake.htm","module":"build-tools"}
+{"name":"bmake","version":"20261221","synopsis":"BSD's make","homepage":"http://www.crufty.net/help/sjg/bmake.htm","module":"build-tools"}
 {"name":"bmon","version":"5.0","synopsis":"Bandwidth monitor","homepage":"https://github.com/Jafaral/bmon","module":"networking"}
 {"name":"bochs","version":"3.0","synopsis":"IA-32 (x86) PC emulator","homepage":"https://bochs.sourceforge.io/","module":"virtualization"}
 {"name":"bogofilter","version":"1.2.5-0.e264b66","synopsis":"Mail classifier based on a Bayesian filter","homepage":"https://bogofilter.sourceforge.io/","module":"mail"}
@@ -1906,12 +1906,12 @@
 {"name":"clac","version":"0.3.4","synopsis":"Command-line, stack-based calculator with postfix notation","homepage":"https://github.com/soveran/clac","module":"algebra"}
 {"name":"clalsadrv","version":"2.0.0","synopsis":"C++ wrapper around the ALSA API","homepage":"https://kokkinizita.linuxaudio.org","module":"audio"}
 {"name":"clamav","version":"1.4.3","synopsis":"Antivirus engine","homepage":"https://www.clamav.net","module":"antivirus"}
-{"name":"clang","version":"23.1.1","synopsis":"C language family frontend for LLVM","homepage":"https://clang.llvm.org","module":"llvm"}
+{"name":"clang","version":"23.1.8","synopsis":"C language family frontend for LLVM","homepage":"https://clang.llvm.org","module":"llvm"}
 {"name":"clang-rocm","version":"7.1.1","synopsis":"C language family frontend for LLVM","homepage":"https://clang.llvm.org","module":"llvm"}
 {"name":"clang-rocm-toolchain","version":"7.1.1","synopsis":"Complete Clang toolchain for C/C++ development","homepage":"https://clang.llvm.org","module":"llvm"}
-{"name":"clang-runtime","version":"23.1.1","synopsis":"Runtime library for Clang/LLVM","homepage":"https://compiler-rt.llvm.org","module":"llvm"}
+{"name":"clang-runtime","version":"23.1.8","synopsis":"Runtime library for Clang/LLVM","homepage":"https://compiler-rt.llvm.org","module":"llvm"}
 {"name":"clang-runtime-rocm","version":"7.1.1","synopsis":"Runtime library for Clang/LLVM","homepage":"https://compiler-rt.llvm.org","module":"llvm"}
-{"name":"clang-toolchain","version":"23.1.1","synopsis":"Complete Clang toolchain for C/C++ development","homepage":"https://clang.llvm.org","module":"llvm"}
+{"name":"clang-toolchain","version":"23.1.8","synopsis":"Complete Clang toolchain for C/C++ development","homepage":"https://clang.llvm.org","module":"llvm"}
 {"name":"clap","version":"1.2.10","synopsis":"Audio Plugin API","homepage":"https://cleveraudio.org/","module":"audio"}
 {"name":"clapack","version":"3.2.1","synopsis":"Numerical linear algebra library for C","homepage":"https://www.netlib.org/clapack/","module":"maths"}
 {"name":"clasp","version":"3.4.1","synopsis":"Answer set solver","homepage":"https://potassco.org/","module":"potassco"}
@@ -5810,7 +5810,7 @@
 {"name":"exercism-cli","version":"3.5.8","synopsis":"Mentored learning for programming languages","homepage":"https://exercism.org/","module":"education"}
 {"name":"exfat-utils","version":"1.4.0","synopsis":"Utilities to manipulate exFAT file systems","homepage":"https://github.com/relan/exfat","module":"file-systems"}
 {"name":"exfatprogs","version":"1.2.9","synopsis":"Tools to create, check, and repair exFAT file systems","homepage":"https://github.com/exfatprogs/exfatprogs","module":"file-systems"}
-{"name":"exim","version":"4.100.2","synopsis":"Message Transfer Agent (MTA) developed at the University of Cambridge","homepage":"https://www.exim.org/","module":"mail"}
+{"name":"exim","version":"4.100.4","synopsis":"Message Transfer Agent (MTA) developed at the University of Cambridge","homepage":"https://www.exim.org/","module":"mail"}
 {"name":"exiv2","version":"0.28.8","synopsis":"Library and command-line utility to manage image metadata","homepage":"https://www.exiv2.org/","module":"image"}
 {"name":"exo","version":"4.20.0","synopsis":"Extension library for Xfce","homepage":"https://docs.xfce.org/xfce/exo/","module":"xfce"}
 {"name":"exomizer","version":"3.1.2","synopsis":"Compressor for use on Commodore home computers","homepage":"https://bitbucket.org/magli143/exomizer/wiki/Home","module":"emulators"}
@@ -6040,8 +6040,6 @@
 {"name":"fluxbox","version":"1.3.7","synopsis":"Small and fast window manager","homepage":"http://fluxbox.org/","module":"window-management"}
 {"name":"flwrap","version":"1.3.6","synopsis":"File encapsulation program","homepage":"http://www.w1hkj.com/","module":"radio"}
 {"name":"flycast","version":"2.5-0.33833cf","synopsis":"Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator","homepage":"https://github.com/flyinghead/flycast","module":"emulators"}
-{"name":"flyer-composer","version":"1.0","synopsis":"Rearrange PDF pages to print as flyers on one sheet","homepage":"http://crazy-compilers.com/flyer-composer","module":"pdf"}
-{"name":"flyer-composer-cli","version":"1.0","synopsis":"Rearrange PDF pages to print as flyers on one sheet","homepage":"http://crazy-compilers.com/flyer-composer","module":"pdf"}
 {"name":"fmit","version":"1.2.14","synopsis":"Musical instrument tuner","homepage":"https://gillesdegottex.github.io/fmit/","module":"music"}
 {"name":"fmsynth-lv2","version":"0.0.0-0.b989b5c","synopsis":"Frequency modulation synthesizer plugin","homepage":"https://github.com/Themaister/libfmsynth","module":"audio"}
 {"name":"fmt","version":"12.1.0","synopsis":"Small and fast C++ formatting library","homepage":"https://fmt.dev","module":"pretty-print"}
@@ -7420,7 +7418,7 @@
 {"name":"ginga","version":"7.6.0","synopsis":"Scientific image viewer and toolkit for FITS files","homepage":"https://ejeschke.github.io/ginga/","module":"astronomy"}
 {"name":"ginkgo","version":"2.28.1","synopsis":"BDD-style testing framework for Go","homepage":"https://github.com/onsi/ginkgo","module":"golang-check"}
 {"name":"girara","version":"2026.02.04","synopsis":"Library for minimalistic gtk+3 user interfaces","homepage":"https://pwmt.org/projects/girara/","module":"gtk"}
-{"name":"git","version":"2.55.0","synopsis":"Distributed version control system","homepage":"https://git-scm.com/","module":"version-control"}
+{"name":"git","version":"2.56.1","synopsis":"Distributed version control system","homepage":"https://git-scm.com/","module":"version-control"}
 {"name":"git-absorb","version":"0.9.0","synopsis":"Git tool for making automatic fixup commits","homepage":"https://github.com/tummychow/git-absorb","module":"rust-apps"}
 {"name":"git-ai","version":"1.1.18","synopsis":"Git extension for tracking LLM-generated code","homepage":"https://usegitai.com/","module":"machine-learning"}
 {"name":"git-annex","version":"10.20250721","synopsis":"Manage files with Git, without checking in their contents","homepage":"https://git-annex.branchable.com/","module":"haskell-apps"}
@@ -7438,7 +7436,7 @@
 {"name":"git-interactive-rebase-tool","version":"2.4.1","synopsis":"Terminal based sequence editor for git interactive rebase","homepage":"https://gitrebasetool.mitmaro.ca/","module":"rust-apps"}
 {"name":"git-issue","version":"0-0.d056998","synopsis":"Git-based decentralized issue management","homepage":"https://github.com/dspinellis/git-issue","module":"version-control"}
 {"name":"git-lfs","version":"3.8.0","synopsis":"Git extension for versioning large files","homepage":"https://git-lfs.com/","module":"version-control"}
-{"name":"git-minimal","version":"2.55.0","synopsis":"Distributed version control system","homepage":"https://git-scm.com/","module":"version-control"}
+{"name":"git-minimal","version":"2.56.1","synopsis":"Distributed version control system","homepage":"https://git-scm.com/","module":"version-control"}
 {"name":"git-open","version":"2.1.0","synopsis":"Open a Git repository's homepage from the command-line","homepage":"https://github.com/paulirish/git-open","module":"version-control"}
 {"name":"git-pages","version":"0.10.2","synopsis":"Scalable static site server for Git forges","homepage":"https://codeberg.org/git-pages/git-pages","module":"version-control"}
 {"name":"git-pages-cli","version":"1.13.2","synopsis":"Command-line tool for publishing a site to a git-pages server","homepage":"https://codeberg.org/git-pages/git-pages-cli","module":"version-control"}
@@ -11870,12 +11868,12 @@
 {"name":"jfs_fsck-static","version":"1.1.15","synopsis":"Statically-linked jfs_fsck command from jfsutils","homepage":"https://jfs.sourceforge.net/home.html","module":"file-systems"}
 {"name":"jfsutils","version":"1.1.15","synopsis":"Utilities for managing JFS file systems","homepage":"https://jfs.sourceforge.net/home.html","module":"file-systems"}
 {"name":"jfsutils-static","version":"1.1.15","synopsis":"Utilities for managing JFS file systems","homepage":"https://jfs.sourceforge.net/home.html","module":"guix/build-system/gnu"}
-{"name":"jg-api","version":"1.0.0","synopsis":"Emulators Plugin API","homepage":"https://gitlab.com/jgemu/jg","module":"emulators"}
-{"name":"jg-bsnes","version":"2.0.2","synopsis":"Jolly Good Fork of bsnes","homepage":"https://gitlab.com/jgemu/bsnes","module":"emulators"}
-{"name":"jg-cega","version":"0.6.1","synopsis":"Jolly Good SG-1000, SMS, Game Gear, and Mega Drive/Genesis emulator","homepage":"https://gitlab.com/jgemu/cega","module":"emulators"}
-{"name":"jg-nestopia","version":"1.53.1","synopsis":"Jolly Good Fork of Nestopia","homepage":"https://gitlab.com/jgemu/nestopia","module":"emulators"}
+{"name":"jg-api","version":"2.0.0","synopsis":"Emulators Plugin API","homepage":"https://gitlab.com/jgemu/jg","module":"emulators"}
+{"name":"jg-bsnes","version":"2.1.3","synopsis":"Jolly Good Fork of bsnes","homepage":"https://gitlab.com/jgemu/bsnes","module":"emulators"}
+{"name":"jg-cega","version":"0.7.0","synopsis":"Jolly Good SG-1000, SMS, Game Gear, and Mega Drive/Genesis emulator","homepage":"https://gitlab.com/jgemu/cega","module":"emulators"}
+{"name":"jg-nestopia","version":"2.0.0","synopsis":"Jolly Good Fork of Nestopia","homepage":"https://gitlab.com/jgemu/nestopia","module":"emulators"}
 {"name":"jgmenu","version":"4.7.1","synopsis":"Simple X11 menu","homepage":"https://jgmenu.github.io/","module":"xdisorg"}
-{"name":"jgrf","version":"1.2.1","synopsis":"Jolly Good Reference Frontend","homepage":"https://gitlab.com/jgemu/jgrf","module":"emulators"}
+{"name":"jgrf","version":"2.0.2","synopsis":"Jolly Good Reference Frontend","homepage":"https://gitlab.com/jgemu/jgrf","module":"emulators"}
 {"name":"jhead","version":"3.08","synopsis":"Displays and manipulates EXIF header of JPEG files","homepage":"https://github.com/Matthias-Wandel/jhead","module":"image"}
 {"name":"jikes","version":"1.22","synopsis":"Compiler for the Java language","homepage":"https://jikes.sourceforge.net/","module":"java-bootstrap"}
 {"name":"jimtcl","version":"0.84","synopsis":"Small footprint Tcl implementation","homepage":"http://jim.tcl.tk/index.html","module":"tcl"}
@@ -13145,7 +13143,7 @@
 {"name":"libogg","version":"1.3.6","synopsis":"Library for manipulating the ogg multimedia format","homepage":"https://xiph.org/ogg/","module":"xiph"}
 {"name":"libomemo","version":"0.7.1","synopsis":"OMEMO C library","homepage":"https://github.com/gkdr/libomemo","module":"messaging"}
 {"name":"libomemo-c","version":"0.5.1","synopsis":"Implementation of a ratcheting forward secrecy protocol","homepage":"https://github.com/dino/libomemo-c","module":"messaging"}
-{"name":"libomp","version":"23.1.1","synopsis":"OpenMP run-time support library","homepage":"https://openmp.llvm.org","module":"llvm"}
+{"name":"libomp","version":"23.1.8","synopsis":"OpenMP run-time support library","homepage":"https://openmp.llvm.org","module":"llvm"}
 {"name":"libomp-rocm","version":"7.1.1","synopsis":"OpenMP run-time support library","homepage":"https://openmp.llvm.org","module":"llvm"}
 {"name":"liboop","version":"1.0.1","synopsis":"Event loop library","homepage":"https://www.lysator.liu.se/liboop/","module":"ssh"}
 {"name":"libopenglrecorder","version":"0.1.0","synopsis":"Async readback OpenGL frame buffer with audio recording","homepage":"https://github.com/Benau/libopenglrecorder","module":"gl"}
@@ -13237,6 +13235,7 @@
 {"name":"libretro-beetle-psx-hw","version":"0.9.44.1-0.80d3eba","synopsis":"Standalone port of Mednafen PSX to libretro","homepage":"https://github.com/libretro/beetle-psx-libretro","module":"emulators"}
 {"name":"libretro-bsnes-hd","version":"10.6-1.fc26b25","synopsis":"Libretro port of bsnes-hd","homepage":"https://github.com/DerKoun/bsnes-hd/","module":"emulators"}
 {"name":"libretro-bsnes-jg","version":"0-1.6400024","synopsis":"Libretro port of bsnes-jg","homepage":"https://git.libretro.com/libretro/bsnes-jg","module":"emulators"}
+{"name":"libretro-cemu","version":"2.6-0.36993c0","synopsis":"Cemu (Wii U emulator) as a libretro core for RetroArch","homepage":"https://github.com/WizzardSK/cemu-libretro","module":"emulators"}
 {"name":"libretro-core-info","version":"1.22.2","synopsis":"Libretro core info files","homepage":"https://github.com/libretro/libretro-core-info","module":"emulators"}
 {"name":"libretro-database","version":"1.22.1","synopsis":"Cheat codes and content data files for RetroArch","homepage":"https://github.com/libretro/libretro-database/","module":"emulators"}
 {"name":"libretro-dolphin-emu","version":"2606-0.e1e6d25","synopsis":"Libretro core for Dolphin, the Nintendo Wii/GameCube emulator","homepage":"https://dolphin-emu.org/","module":"emulators"}
@@ -13244,8 +13243,9 @@
 {"name":"libretro-flycast","version":"2.5-0.33833cf","synopsis":"Sega Dreamcast, Naomi, Naomi 2, and Atomiswave emulator","homepage":"https://github.com/flyinghead/flycast","module":"emulators"}
 {"name":"libretro-lowresnx","version":"1.2","synopsis":"Libretro core for LowRES NX","homepage":"https://lowresnx.inutilis.com/","module":"emulators"}
 {"name":"libretro-mgba","version":"0.10.5-0.c6aa8f5","synopsis":"Libretro core for the MGBA emulator","homepage":"https://mgba.io","module":"emulators"}
-{"name":"libretro-mupen64plus-nx","version":"0-1.3a67619","synopsis":"Improved Mupen64Plus libretro core","homepage":"https://github.com/libretro/mupen64plus-libretro-nx","module":"emulators"}
+{"name":"libretro-mupen64plus-nx","version":"0-2.6752836","synopsis":"Improved Mupen64Plus libretro core","homepage":"https://github.com/libretro/mupen64plus-libretro-nx","module":"emulators"}
 {"name":"libretro-nestopia","version":"2.0-0.473d307","synopsis":"Libretro port of Nestopia NES/Famicom emulator","homepage":"https://gitlab.com/jgemu/nestopia","module":"emulators"}
+{"name":"libretro-parallel-n64","version":"0.0.0-0.8c8bb5a","synopsis":"Nintendo 64 emulator for libretro","homepage":"https://github.com/libretro/parallel-n64","module":"emulators"}
 {"name":"libretro-slang-shaders","version":"0-1.82d91f7","synopsis":"Vulkan GLSL shader collections for RetroArch","homepage":"https://github.com/libretro/slang-shaders","module":"emulators"}
 {"name":"librevenge","version":"0.0.5","synopsis":"Document importer for office suites","homepage":"https://sourceforge.net/p/libwpd/wiki/librevenge/","module":"libreoffice"}
 {"name":"librewolf","version":"162.0.1-1","synopsis":"Custom version of Firefox, focused on privacy, security and freedom","homepage":"https://librewolf.net/","module":"librewolf"}
@@ -13527,17 +13527,17 @@
 {"name":"llama-cpp","version":"1.1.1","synopsis":"Port of Facebook's LLaMA model in C/C++","homepage":"https://github.com/ggml-org/llama.cpp","module":"machine-learning"}
 {"name":"llama-cpp-for-whisper","version":"0.6.0","synopsis":"Port of Facebook's LLaMA model in C/C++","homepage":"https://github.com/ggml-org/llama.cpp","module":"machine-learning"}
 {"name":"llama-cpp-scripts","version":"0.0.0","synopsis":"Scripts that ship with llama.cpp","homepage":"https://github.com/ggml-org/llama.cpp","module":"machine-learning"}
-{"name":"lld","version":"23.1.1","synopsis":"Linker from the LLVM project","homepage":"https://lld.llvm.org/","module":"llvm"}
+{"name":"lld","version":"23.1.8","synopsis":"Linker from the LLVM project","homepage":"https://lld.llvm.org/","module":"llvm"}
 {"name":"lld-as-ld-wrapper","version":"22.1.8","synopsis":"LLD linker wrapper","homepage":"https://lld.llvm.org/","module":"llvm"}
 {"name":"lld-rocm","version":"7.1.1","synopsis":"Linker from the LLVM project","homepage":"https://lld.llvm.org/","module":"llvm"}
 {"name":"lld-wrapper","version":"22.1.8","synopsis":"LLD linker wrapper","homepage":"https://lld.llvm.org/","module":"llvm"}
 {"name":"lld-wrapper-rocm","version":"7.1.1","synopsis":"LLD linker wrapper","homepage":"https://lld.llvm.org/","module":"llvm"}
-{"name":"lldb","version":"23.1.1","synopsis":"Low level debugger","homepage":"https://lldb.llvm.org/","module":"llvm"}
+{"name":"lldb","version":"23.1.8","synopsis":"Low level debugger","homepage":"https://lldb.llvm.org/","module":"llvm"}
 {"name":"lldpd","version":"1.0.19","synopsis":"Locate neighbors of your network equipment","homepage":"https://lldpd.github.io/","module":"networking"}
 {"name":"llhttp","version":"9.1.3","synopsis":"Port of http_parser to llparse","homepage":"https://github.com/nodejs/llhttp","module":"web"}
 {"name":"llhttpish","version":"9.4.3","synopsis":"Parser for HTTP messages","homepage":"https://codeberg.org/jlicht/llhttpish","module":"node"}
 {"name":"llm-proxy","version":"0.31.1","synopsis":"Network proxy for LLM API vendors","homepage":"https://jbousquie.codeberg.page/llm-proxy/","module":"machine-learning"}
-{"name":"llvm","version":"23.1.1","synopsis":"Optimizing compiler infrastructure","homepage":"https://www.llvm.org","module":"llvm"}
+{"name":"llvm","version":"23.1.8","synopsis":"Optimizing compiler infrastructure","homepage":"https://www.llvm.org","module":"llvm"}
 {"name":"llvm-for-mesa","version":"22.1.8","synopsis":"Optimizing compiler infrastructure","homepage":"https://www.llvm.org","module":"llvm"}
 {"name":"llvm-rocm","version":"7.1.1","synopsis":"Optimizing compiler infrastructure (AMD fork)","homepage":"https://github.com/ROCm/llvm-project","module":"llvm"}
 {"name":"lm-sensors","version":"3.6.2","synopsis":"Utilities to read temperature/voltage/fan sensors","homepage":"https://hwmon.wiki.kernel.org/lm_sensors","module":"linux"}
@@ -14063,7 +14063,7 @@
 {"name":"metamath","version":"0.193","synopsis":"Proof verifier based on a minimalistic formalism","homepage":"https://us.metamath.org/","module":"maths"}
 {"name":"metapixel","version":"1.0.2-1.98ee9da","synopsis":"Photomosaics generator","homepage":"https://www.complang.tuwien.ac.at/schani/metapixel/","module":"image-processing"}
 {"name":"meteo-qt","version":"4.3","synopsis":"Weather application for the system tray","homepage":"https://github.com/dglent/meteo-qt","module":"weather"}
-{"name":"methyldackel","version":"0.6.1","synopsis":"Universal methylation extractor for BS-seq experiments","homepage":"https://github.com/dpryan79/MethylDackel","module":"bioinformatics"}
+{"name":"methyldackel","version":"0.6.2","synopsis":"Universal methylation extractor for BS-seq experiments","homepage":"https://github.com/dpryan79/MethylDackel","module":"bioinformatics"}
 {"name":"metis","version":"5.2.1","synopsis":"Graph partitioning and fill-reducing matrix ordering library","homepage":"http://glaros.dtc.umn.edu/gkhome/metis/metis/overview","module":"maths"}
 {"name":"metis-suitesparse","version":"5.2.1","synopsis":"Graph partitioning and fill-reducing matrix ordering library","homepage":"http://glaros.dtc.umn.edu/gkhome/metis/metis/overview","module":"maths"}
 {"name":"mg","version":"20260719","synopsis":"Microscopic GNU Emacs clone","homepage":"https://homepage.boetes.org/software/mg/","module":"text-editors"}
@@ -14099,7 +14099,7 @@
 {"name":"minicom","version":"2.11.1","synopsis":"Serial terminal emulator","homepage":"https://salsa.debian.org/minicom-team/minicom","module":"engineering"}
 {"name":"minidjvu","version":"0.8","synopsis":"Black and white DjVu encoder","homepage":"https://sourceforge.net/projects/minidjvu/","module":"djvu"}
 {"name":"minifb","version":"0-1.43f8c13","synopsis":"Small library for rendering pixels to a framebuffer","homepage":"https://github.com/emoon/minifb","module":"graphics"}
-{"name":"miniflux","version":"2.3.6","synopsis":"Minimalist and opinionated feed reader","homepage":"https://miniflux.app/","module":"web"}
+{"name":"miniflux","version":"2.3.7","synopsis":"Minimalist and opinionated feed reader","homepage":"https://miniflux.app/","module":"web"}
 {"name":"minimap2","version":"2.28","synopsis":"Pairwise aligner for genomic and spliced nucleotide sequences","homepage":"https://lh3.github.io/minimap2/","module":"bioinformatics"}
 {"name":"minimodem","version":"0.24","synopsis":"Software audio FSK modem","homepage":"http://www.whence.com/minimodem/","module":"radio"}
 {"name":"minimp3","version":"0.0.0-0.afb604c","synopsis":"Minimalistic MP3 decoder header library","homepage":"https://github.com/lieff/minimp3","module":"mp3"}
@@ -14437,9 +14437,9 @@
 {"name":"nftables","version":"1.0.8","synopsis":"Userspace utility for Linux packet filtering","homepage":"https://www.nftables.org","module":"linux"}
 {"name":"nghttp2","version":"1.69.0","synopsis":"HTTP/2 protocol client, proxy, server, and library","homepage":"https://nghttp2.org/","module":"web"}
 {"name":"nghttp3","version":"1.11.0","synopsis":"HTTP/3 protocol library","homepage":"https://nghttp2.org/nghttp3/","module":"web"}
-{"name":"nginx","version":"1.31.9","synopsis":"HTTP and reverse proxy server","homepage":"https://nginx.org","module":"web"}
+{"name":"nginx","version":"1.31.11","synopsis":"HTTP and reverse proxy server","homepage":"https://nginx.org","module":"web"}
 {"name":"nginx-accept-language-module","version":"0.0.0-1.2f69842","synopsis":"Nginx module for parsing the Accept-Language HTTP header","homepage":"https://www.nginx.com/resources/wiki/modules/accept_language/","module":"web"}
-{"name":"nginx-documentation","version":"1.31.9-0.3496a9b","synopsis":"Documentation for the nginx web server","homepage":"https://nginx.org","module":"web"}
+{"name":"nginx-documentation","version":"1.31.11-0.663bba7","synopsis":"Documentation for the nginx web server","homepage":"https://nginx.org","module":"web"}
 {"name":"nginx-headers-more-module","version":"0.38","synopsis":"Set, add, and clear input and output headers in NGINX http servers","homepage":"https://github.com/openresty/headers-more-nginx-module","module":"web"}
 {"name":"nginx-lua-module","version":"0.10.29","synopsis":"NGINX module for Lua programming language support","homepage":"https://nginx.org","module":"web"}
 {"name":"nginx-module-vts","version":"0.2.1","synopsis":"NGINX module for monitoring virtual host traffic status","homepage":"https://github.com/vozlt/nginx-module-vts","module":"web"}
@@ -16486,7 +16486,7 @@
 {"name":"piet-toolchain","version":"0.0.0-0.f002ff6","synopsis":"Piet compiler and assembler","homepage":"https://www.toothycat.net/wiki/wiki.pl?MoonShadow/Piet","module":"esolangs"}
 {"name":"piglit","version":"0.0.0-2.040ed91","synopsis":"Test OpenGL implementations","homepage":"https://piglit.freedesktop.org/","module":"gl"}
 {"name":"pigx","version":"0.0.3","synopsis":"Analysis pipelines for genomics","homepage":"https://bioinformatics.mdc-berlin.de/pigx/","module":"bioinformatics"}
-{"name":"pigx-bsseq","version":"0.1.10-0.1b3a69b","synopsis":"Bisulfite sequencing pipeline from fastq to methylation reports","homepage":"https://bioinformatics.mdc-berlin.de/pigx/","module":"bioinformatics"}
+{"name":"pigx-bsseq","version":"0.2.1","synopsis":"Bisulfite sequencing pipeline from fastq to methylation reports","homepage":"https://bioinformatics.mdc-berlin.de/pigx/","module":"bioinformatics"}
 {"name":"pigx-chipseq","version":"0.2.0","synopsis":"Analysis pipeline for ChIP sequencing experiments","homepage":"https://bioinformatics.mdc-berlin.de/pigx/","module":"bioinformatics"}
 {"name":"pigx-rnaseq","version":"0.1.1-0.1605b54","synopsis":"Analysis pipeline for RNA sequencing experiments","homepage":"https://bioinformatics.mdc-berlin.de/pigx/","module":"bioinformatics"}
 {"name":"pigx-sars-cov-2","version":"0.0.9","synopsis":"Analysis pipeline for wastewater sequencing","homepage":"https://bioinformatics.mdc-berlin.de/pigx/","module":"bioinformatics"}
@@ -18864,7 +18864,6 @@
 {"name":"python-polyfactory","version":"3.3.0","synopsis":"Mock data generation factories","homepage":"https://polyfactory.litestar.dev/latest/","module":"python-check"}
 {"name":"python-pomegranate","version":"1.1.0","synopsis":"Graphical models library for Python","homepage":"https://pypi.python.org/pypi/pomegranate/","module":"machine-learning"}
 {"name":"python-pooch","version":"1.9.0","synopsis":"Manage your Python library's sample data files","homepage":"https://github.com/fatiando/pooch","module":"python-xyz"}
-{"name":"python-poppler-qt5","version":"21.3.0","synopsis":"Python binding to Poppler-Qt5","homepage":"https://github.com/frescobaldi/python-poppler-qt5","module":"pdf"}
 {"name":"python-poppy","version":"1.2.0","synopsis":"Physical Optics Propagation in Python","homepage":"https://poppy-optics.readthedocs.io/","module":"astronomy"}
 {"name":"python-port-for","version":"0.7.4","synopsis":"TCP localhost port finder and association manager","homepage":"https://github.com/kmike/port-for/","module":"python-web"}
 {"name":"python-portalocker","version":"2.7.0","synopsis":"Python library for file locking","homepage":"https://github.com/WoLpH/portalocker","module":"python-xyz"}
@@ -19104,7 +19103,7 @@
 {"name":"python-pylibacl","version":"0.7.3","synopsis":"POSIX.1e ACLs for Python","homepage":"https://pylibacl.k1024.org/","module":"acl"}
 {"name":"python-pyliblo3","version":"0.16.3","synopsis":"Python bindings for liblo","homepage":"https://github.com/gesellkammer/pyliblo3","module":"audio"}
 {"name":"python-pylibscrypt","version":"2.0.0","synopsis":"Scrypt for Python","homepage":"https://github.com/jvarho/pylibscrypt","module":"python-crypto"}
-{"name":"python-pyliftover","version":"0.4","synopsis":"Python implementation of UCSC liftOver genome coordinate conversion","homepage":"https://github.com/konstantint/pyliftover","module":"bioinformatics"}
+{"name":"python-pyliftover","version":"0.4.1","synopsis":"Python implementation of UCSC liftOver genome coordinate conversion","homepage":"https://github.com/konstantint/pyliftover","module":"bioinformatics"}
 {"name":"python-pylint","version":"4.0.8","synopsis":"Advanced Python code static checker","homepage":"https://github.com/pylint-dev/pylint","module":"check"}
 {"name":"python-pylint-pytest","version":"2.0.0a1","synopsis":"Pytest plugin pylint","homepage":"https://github.com/pylint-dev/pylint-pytest","module":"python-check"}
 {"name":"python-pylint-venv","version":"3.0.4","synopsis":"Pylint init-hook to share a Pylint installation across virtualenvs","homepage":"https://github.com/jgosmann/pylint-venv/","module":"python-check"}
@@ -31243,7 +31242,7 @@
 {"name":"trash-cli","version":"0.24.5.26","synopsis":"Trash can management tool","homepage":"https://github.com/andreafrancia/trash-cli","module":"shellutils"}
 {"name":"trayer-srg","version":"1.1.8","synopsis":"Minimal GTK based system tray","homepage":"https://github.com/sargon/trayer-srg","module":"window-management"}
 {"name":"tre","version":"0.9.0","synopsis":"Approximate regex matching library and agrep utility","homepage":"https://laurikari.net/tre","module":"regex"}
-{"name":"trealla","version":"4.2.12","synopsis":"Compact and efficient Prolog interpreter","homepage":"https://trealla-prolog.org/","module":"prolog"}
+{"name":"trealla-prolog","version":"4.2.16","synopsis":"Compact and efficient Prolog interpreter","homepage":"https://trealla-prolog.github.io/trealla-prolog/","module":"prolog"}
 {"name":"tree","version":"2.3.2","synopsis":"Recursively list the contents of a directory","homepage":"https://oldmanprogrammer.net/source.php?dir=projects/tree","module":"admin"}
 {"name":"tree-sitter","version":"0.25.3","synopsis":"Incremental parsing system for programming tools","homepage":"https://tree-sitter.github.io/tree-sitter/","module":"tree-sitter"}
 {"name":"tree-sitter-actionscript","version":"0.1.0-0.2491903","synopsis":"Tree-sitter ActionScript grammar","homepage":"https://github.com/Rileran/tree-sitter-actionscript","module":"tree-sitter"}
@@ -31798,7 +31797,7 @@
 {"name":"umi-tools","version":"1.1.6","synopsis":"Tools for analyzing unique modular identifiers","homepage":"https://github.com/CGATOxford/UMI-tools","module":"bioinformatics"}
 {"name":"umoci","version":"0.6.0-0.f5d1219","synopsis":"Tool for modifying Open Container images","homepage":"https://umo.ci/","module":"containers"}
 {"name":"umockdev","version":"0.19.7","synopsis":"Mock hardware devices for creating unit tests","homepage":"https://github.com/martinpitt/umockdev/","module":"check"}
-{"name":"unbound","version":"1.26.2","synopsis":"Validating, recursive, and caching DNS resolver","homepage":"https://www.unbound.net","module":"dns"}
+{"name":"unbound","version":"1.26.3","synopsis":"Validating, recursive, and caching DNS resolver","homepage":"https://www.unbound.net","module":"dns"}
 {"name":"unclutter","version":"8","synopsis":"Hide idle mouse cursor","homepage":"http://ftp.x.org/contrib/utilities/","module":"xdisorg"}
 {"name":"unclutter-xfixes","version":"1.5","synopsis":"Hide idle mouse cursor","homepage":"https://github.com/Airblader/unclutter-xfixes","module":"xdisorg"}
 {"name":"uncrustify","version":"0.83.0","synopsis":"Code formatter for C and other related languages","homepage":"https://uncrustify.sourceforge.net/","module":"code"}
@@ -32618,6 +32617,7 @@
 {"name":"zam-plugins","version":"4.5","synopsis":"Collection of audio processing plugins","homepage":"https://www.zamaudio.com/?p=976","module":"music"}
 {"name":"zanshin","version":"26.04.1","synopsis":"TO-do management application","homepage":"https://apps.kde.org/zanshin/","module":"kde-pim"}
 {"name":"zapret2","version":"1.0.5.2","synopsis":"DPI bypass platform configured in Lua","homepage":"https://github.com/bol-van/zapret2","module":"networking"}
+{"name":"zarchive","version":"0.1.2-0.965b66c","synopsis":"Library for creating and reading zstd-compressed file archives","homepage":"https://github.com/Exzap/ZArchive","module":"compression"}
 {"name":"zathura","version":"2026.03.27","synopsis":"Lightweight keyboard-driven PDF viewer","homepage":"https://pwmt.org/projects/zathura/","module":"pdf"}
 {"name":"zathura-cb","version":"2026.02.03","synopsis":"Comic book support for zathura (libarchive backend)","homepage":"https://pwmt.org/projects/zathura-cb/","module":"pdf"}
 {"name":"zathura-djvu","version":"2026.02.03","synopsis":"DjVu support for zathura (DjVuLibre backend)","homepage":"https://pwmt.org/projects/zathura-djvu/","module":"pdf"}

@@ -1,8 +1,8 @@
 {
   "source": "wikidata",
-  "fetchedAt": "2026-12-29T20:44:44.473Z",
+  "fetchedAt": "2027-01-02T11:32:20.524Z",
   "url": "https://query.wikidata.org/sparql",
-  "entryCount": 19003,
+  "entryCount": 19016,
   "queries": {
     "packages": "SELECT ?item ?property ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property ?value .\n}",
     "label": "SELECT DISTINCT ?item ?value WHERE {\n  VALUES ?property { wdt:P4655 wdt:P4435 wdt:P4162 wdt:P3454 wdt:P3442 wdt:P3473 wdt:P3463 wdt:P7788 wdt:P3499 wdt:P9045 wdt:P12433 wdt:P8443 }\n  ?item ?property [] .\n  ?item rdfs:label ?value . FILTER(LANG(?value) = \"en\")\n}",
@@ -21,11 +21,11 @@
     "P3442": 4458,
     "P3473": 2761,
     "P3463": 1568,
-    "P7788": 3499,
+    "P7788": 3895,
     "P3499": 4506,
     "P9045": 631,
     "P12433": 387,
     "P8443": 1885
   },
-  "steamGames": 9119
+  "steamGames": 9118
 }

@@ -1,6 +1,6 @@
 {
   "source": "apk-alpine",
-  "fetchedAt": "2026-12-26T21:52:36.106Z",
+  "fetchedAt": "2027-01-02T11:16:34.093Z",
   "url": "https://dl-cdn.alpinelinux.org/alpine/latest-stable/{main,community}/x86_64/APKINDEX.tar.gz",
   "entryCount": 28645,
   "reposFetched": [

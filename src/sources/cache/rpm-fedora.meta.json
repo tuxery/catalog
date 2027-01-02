@@ -1,8 +1,8 @@
 {
   "source": "rpm-fedora",
-  "fetchedAt": "2026-12-26T21:50:51.811Z",
+  "fetchedAt": "2027-01-02T11:13:56.718Z",
   "url": "https://dl.fedoraproject.org/pub/fedora/linux/releases/45/Everything/x86_64/os, https://dl.fedoraproject.org/pub/fedora/linux/updates/45/Everything/x86_64",
-  "entryCount": 68610,
+  "entryCount": 68725,
   "release": "45",
   "arch": "x86_64"
 }
